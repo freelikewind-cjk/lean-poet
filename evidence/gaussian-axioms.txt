@@ -1,0 +1,10 @@
+PoetFormal.gaussian_psi2.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {X : Ω → ℝ} {v V : NNReal}
+  (hX : ProbabilityTheory.HasLaw X (ProbabilityTheory.gaussianReal 0 v) μ) (hV : 0 < V) (hv : v ≤ V) :
+  HasOrliczPsi2Bound X μ (2 * √(2 * ↑V))
+PoetFormal.gaussian_mean_zero.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω} {X : Ω → ℝ}
+  {v : NNReal} (hX : ProbabilityTheory.HasLaw X (ProbabilityTheory.gaussianReal 0 v) μ) : ∫ (ω : Ω), X ω ∂μ = 0
+'PoetFormal.gaussian_psi2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.gaussian_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.gaussian_subGaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.gaussian_vector_psi2' depends on axioms: [propext, Classical.choice, Quot.sound]

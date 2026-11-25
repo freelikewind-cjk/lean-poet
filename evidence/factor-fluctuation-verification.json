@@ -1,0 +1,37 @@
+{
+  "verified_at": "2026-11-10T13:59:06.6591340+08:00",
+  "scope": "C.8(ii) actual PCA residual fluctuation finite outer-measure tail",
+  "root_build_exit_code": 0,
+  "audit_exit_code": 0,
+  "axiom_checks": 6,
+  "same_data_model": "two equally weighted atoms 0 and 1, both times identical, Y=U",
+  "raw_fourth_moment": "1/16",
+  "tail_bound": "1/16",
+  "full_poet_milestones_achieved": false,
+  "hashes": [
+    {
+      "path": "PoetFormal/FactorFluctuation.lean",
+      "sha256": "7D5A9C35805B9980536646AA6C253AA40D64B80692B639ABC648532F783E4F55"
+    },
+    {
+      "path": "PoetFormal/FactorPCA.lean",
+      "sha256": "0E8B3B488969C20F52ACDB1EE6E8B56AFF9618334524C91A18FAAD5E47A329C4"
+    },
+    {
+      "path": "PoetFormal/FactorMoments.lean",
+      "sha256": "D006E29E6F42E7A5B7688C517130D1CC93C601869082BF12F447904C25467351"
+    },
+    {
+      "path": "Audit/FactorFluctuation.lean",
+      "sha256": "9C837CB74D37C875BEC281B3D0C5039D5D37EF601BCD631CD88C3384ACE4B837"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "64C34A86AD7DFAFDA3B037CB5C95B7301DB5F2F5E7FF97D9943E43CA0C7C2A92"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "A2E9D364D42B3B9883044ACFA69705AE73249DE71A81340D756F28778ADBE789"
+    }
+  ]
+}

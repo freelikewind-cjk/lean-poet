@@ -1,0 +1,57 @@
+⚠ [3294/3458] Replayed PoetFormal.FactorCrossMoments
+warning: PoetFormal/FactorCrossMoments.lean:146:0: automatically included section variable(s) unused in theorem `PoetFormal.loading_noise_inner`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3385/3567] Replayed PoetFormal.FactorUniformSource
+warning: PoetFormal/FactorUniformSource.lean:85:20: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PoetFormal/FactorUniformSource.lean:85:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3525/3567] Built PoetFormal.StationaryMixingShift (11s)
+✔ [3526/3567] Built PoetFormal.MatrixTraceWords (12s)
+✔ [3527/3567] Built PoetFormal.SeparatedProcessBlocks (12s)
+✔ [3528/3567] Built PoetFormal.MatrixTraceMixing (12s)
+✔ [3529/3567] Built PoetFormal.MatrixMixingMoments (12s)
+✔ [3530/3567] Built PoetFormal.OuterBlockAssembly (13s)
+✔ [3531/3567] Built PoetFormal.OuterSourceLaplace (11s)
+✔ [3532/3567] Built PoetFormal.MatrixMixingTail (11s)
+✔ [3533/3567] Built PoetFormal.PrefactorBlockTail (12s)
+✔ [3534/3567] Built PoetFormal.OuterSourceTail (12s)
+✔ [3535/3567] Built PoetFormal.MatrixBlockTruncation (12s)
+✔ [3536/3567] Built PoetFormal.OuterSourceEnvelope (10s)
+✔ [3537/3567] Built PoetFormal.OuterBlockChoice (12s)
+✔ [3538/3567] Built PoetFormal.PrefactorOuterEnvelope (12s)
+✔ [3539/3567] Built PoetFormal.OuterGaussianWindow (9.6s)
+✔ [3540/3567] Built PoetFormal.OuterConfidenceTail (12s)
+✔ [3541/3567] Built PoetFormal.PrefactorConfidence (12s)
+✔ [3542/3567] Built PoetFormal.OuterBlockAsymptotic (9.8s)
+✔ [3543/3567] Built PoetFormal.PoetGrowthConcentration (13s)
+✔ [3544/3567] Built PoetFormal.PrefactorGrowth (13s)
+✔ [3545/3567] Built PoetFormal.ProductPrefactorTail (13s)
+✔ [3546/3567] Built PoetFormal.NoiseBlockAsymptotic (14s)
+✔ [3547/3567] Built PoetFormal.NoiseSpatialBlocks (11s)
+✔ [3548/3567] Built PoetFormal.CenteredProductConcentration (12s)
+✔ [3549/3567] Built PoetFormal.ProductUniformConcentration (12s)
+✔ [3550/3567] Built PoetFormal.NoiseBlockMixing (12s)
+✔ [3551/3567] Built PoetFormal.ProductLogConfidence (12s)
+✔ [3552/3567] Built PoetFormal.SeparatedNoiseBlocks (12s)
+✔ [3553/3567] Built PoetFormal.SourceProductRates (9.8s)
+✔ [3554/3567] Built PoetFormal.LoadingBounds (10s)
+✔ [3555/3567] Built PoetFormal.LoadingSource (9.8s)
+✔ [3556/3567] Built PoetFormal.LoadingRateAlgebra (9.6s)
+✔ [3557/3567] Built PoetFormal.SelectionLossUpper (12s)
+✔ [3558/3567] Built PoetFormal.LoadingAsymptotic (13s)
+✔ [3559/3567] Built PoetFormal.SelectionNoUnderfit (12s)
+✔ [3560/3567] Built PoetFormal.ResidualRecoveryBounds (13s)
+✔ [3561/3567] Built PoetFormal.ResidualRecoverySource (9.7s)
+✔ [3562/3567] Built PoetFormal.ResidualRecoveryAsymptotic (9.9s)
+✔ [3563/3567] Built PoetFormal.SelectionLossLower (10s)
+✔ [3564/3567] Built PoetFormal.SelectionConsistencyReduction (9.5s)
+✔ [3565/3567] Built PoetFormal.NoiseLargeDimension (10s)
+✔ [3566/3567] Built PoetFormal (8.8s)
+Build completed successfully (3567 jobs).

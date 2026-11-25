@@ -1,0 +1,34 @@
+'PoetFormal.residualSampleCovariance_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.residualSampleCovariance_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_sample_covariance_error_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.residual_energy_of_sample_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_covariance_entry_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_covariance_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedResidualCovarianceError_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_covariance_event_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.residual_covariance_radius_rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_covariance_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_covariance_entries_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectedResidualCovarianceExample.actual_covariance_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectedResidualCovarianceExample.covariance_perturbation_from_actual_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectedResidualCovarianceExample.empty_window_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,56 @@
+'PoetFormal.FactorSourceParameters.precisionRadius_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FactorSourceParameters.precisionRadius_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FactorSourceParameters.precisionRadius_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.population_loading_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.population_loading_opNorm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.population_noise_opNorm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.population_loading_gram_coercive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_thresholded_residual_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_full_precision_on_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedPOETCovariance_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedPOETInverseError_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_singular_event_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_full_precision_joint_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.joint_tail_rate_conclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_full_precision_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_precision_approximate_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_precision_exact_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_theorem_3_2_approximate_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_theorem_3_2_exact_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FullPrecisionExample.singular_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPrecisionExample.actual_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPrecisionExample.joint_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPrecisionExample.rate_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPrecisionExample.rare_singular_inverse_conclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullPrecisionExample.actual_hard_threshold_inverse_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FullPrecisionExample.actual_hard_threshold_singularity_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

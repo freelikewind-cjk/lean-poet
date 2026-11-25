@@ -1,0 +1,148 @@
+{
+  "proof_commit": "95956a6b9ddfa550a9258c72ae93c5fa55897b91",
+  "verification_completed_at": "2026-11-10T12:19:34.1300386+08:00",
+  "command": "./Verify.ps1 -IncludeStats",
+  "exit_code": 0,
+  "files": [
+    {
+      "path": "Audit/BickelLevinaProbe.lean",
+      "sha256": "fcdd7f0a3381de9fac4d73de53578d807d4c88537f870ac02b09bc0eb2276a13"
+    },
+    {
+      "path": "Audit/ConcentrationProbe.lean",
+      "sha256": "96a80fa4af1f80e2ffabe8059851b0ad7a14ce31227a534fef4d1a250ae826e5"
+    },
+    {
+      "path": "Audit/CoreProbe.lean",
+      "sha256": "4209975fae3fc1d9c94054b420041c8dea031bf6ace517f0fa4c110c1808dcbf"
+    },
+    {
+      "path": "Audit/CorrelatedGaussian.lean",
+      "sha256": "24b7707fa6012c2b3fc84330d16d01b24b0daabecb0e2066dec79b6f244aa8fa"
+    },
+    {
+      "path": "Audit/CovarianceDecision.lean",
+      "sha256": "1d1e79768469fbcdf73ea064cf7b095099919dc41e3c36b1a7c6a1978d586c71"
+    },
+    {
+      "path": "Audit/Examples.lean",
+      "sha256": "443653e173299299be578961265f4086554a271b15162df9a870becaa648ec77"
+    },
+    {
+      "path": "Audit/ExtensionFeasibility.lean",
+      "sha256": "d2dbeb187a8ea27515fa23f85f82cce5085211943e16741d9f61e8112d1a873d"
+    },
+    {
+      "path": "Audit/GaussianProbe.lean",
+      "sha256": "72c2a626ac41b2133ccaf6a236969925c1abe36622b2ae8d7654650be89c7323"
+    },
+    {
+      "path": "Audit/SampleCovarianceProbe.lean",
+      "sha256": "69fecef43f42f08029040f0b5c512ade055dc552ffd23c10eb35f1a0735f1f16"
+    },
+    {
+      "path": "Audit/SourceProbe.lean",
+      "sha256": "d3b2e8309c774a18702ba2306c186910d8dd01421f935006050ad49a8c04c8fd"
+    },
+    {
+      "path": "Audit/StatsProbe.lean",
+      "sha256": "699ac755d34fc44a80c0298b91b95e40cfaa53af18e9434fedab7c2a92e6eec7"
+    },
+    {
+      "path": "Audit/ThresholdProbe.lean",
+      "sha256": "1aaad962848e90b9286c3beaed76844b1e8385f04616843739d7049d220206c0"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "40941084fdb7eeb8e831ac551bc3a8dfa04bb1e3652e3c8a17fd308a80f91111"
+    },
+    {
+      "path": "lakefile.lean",
+      "sha256": "cfdf2b97578ea49d8dbeb84d81978ecdd72c2be757bdc1a8f0feacb4bc89a79d"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "511e8b7fdf90cb6acb69dfc22f74656c6790e2a2f4dd297eec786eed9a6aef7f"
+    },
+    {
+      "path": "PoetFormal/BickelLevina.lean",
+      "sha256": "736380a75cfdc6e476f66e09c7f3f89a5d552ce40b7740432417759bb469acc5"
+    },
+    {
+      "path": "PoetFormal/Concentration.lean",
+      "sha256": "5ee90f9f10250d5444460625da30c67e4f5a87e23bc4c48c6a77b6ee6223b9e8"
+    },
+    {
+      "path": "PoetFormal/Consistency.lean",
+      "sha256": "4926790e1c9ccc1bf42ddc63b4a253292b75105215f58c48fff7334fa4da0db6"
+    },
+    {
+      "path": "PoetFormal/DecisionRisk.lean",
+      "sha256": "f55402f52dc6b8d78b5fc67ee0de5ca0772f9d0b4aa6e056ed1740ec6a83a325"
+    },
+    {
+      "path": "PoetFormal/Diagonal.lean",
+      "sha256": "c5d6e916e56a7fa92c9c741d91e640b3ec54671262998038f74e387be42e7590"
+    },
+    {
+      "path": "PoetFormal/Gaussian.lean",
+      "sha256": "4500f8f877fcebb2e20def3791a6a0ddcfa6e162a0b34c67a8f3b9c2c36b5628"
+    },
+    {
+      "path": "PoetFormal/InclusiveThreshold.lean",
+      "sha256": "b8dc4cf91e2187e875c2b83bb0b73098c9c23d57e9af066505e469e5b58df9b3"
+    },
+    {
+      "path": "PoetFormal/Inverse.lean",
+      "sha256": "b1054c665e1abe25a98cc1431f3655c9f41598168fb282807cad51a78b3f9252"
+    },
+    {
+      "path": "PoetFormal/MatrixNorm.lean",
+      "sha256": "dfecd3efc38779cc80b5720f37ed34f67fd54e0c5e347634cf120cf39db07a9a"
+    },
+    {
+      "path": "PoetFormal/ObservationError.lean",
+      "sha256": "79e2a55bfcc7fd3955d24d42c014b2fdfe7337633f482e26a286ad086555efcb"
+    },
+    {
+      "path": "PoetFormal/Probability.lean",
+      "sha256": "79036f54f1ed92c43ecc2c6686ae165f59458b697f6790e44ec967431075ccbf"
+    },
+    {
+      "path": "PoetFormal/Rates.lean",
+      "sha256": "85ee6e981a20ea1617e8ad75fafba376504333bc69af8ddbb549f79554685640"
+    },
+    {
+      "path": "PoetFormal/Residual.lean",
+      "sha256": "1c271db6fc7f70605b5ad586bfe45101ed0997e6b144ff8098f3a585e62a45c7"
+    },
+    {
+      "path": "PoetFormal/SampleCovariance.lean",
+      "sha256": "3f3b8b04354d7213d67c4c9a85258371fbc6e731f9e2ea0adf0bbf636e2e340e"
+    },
+    {
+      "path": "PoetFormal/SampleCovarianceBasic.lean",
+      "sha256": "d4884a62eb37c3068276eb7a47ceb26741f2a17691b9f4f321086bef332032cc"
+    },
+    {
+      "path": "PoetFormal/SourceTheorem.lean",
+      "sha256": "6710ee3d2c588afb50a319d5fabb54eb0ad6ba72a8a561323c617c6f38ad4bab"
+    },
+    {
+      "path": "PoetFormal/Threshold.lean",
+      "sha256": "383a110c25320774f84b8c62836fa1f3e478e1188e835f508b393f653f69cb56"
+    },
+    {
+      "path": "repository-lock.json",
+      "sha256": "f11ebbfc1820d8be1338166fa6447be0b958c9912cb6267faf3b2e5cbe7c8414"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "b0e2df20abce8f816b20b4d57224ebcfcec4293f0b37ac942ebdb657ad99f003"
+    }
+  ]
+}

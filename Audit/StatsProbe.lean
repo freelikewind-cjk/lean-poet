@@ -1,0 +1,10 @@
+import StatsMLlib.LinearAlgebra.Matrix.Perturbation
+
+#check LinearMap.IsSymmetric.davisKahan_spectralProjection_hdp
+#print axioms LinearMap.IsSymmetric.davisKahan_spectralProjection_hdp
+#check LinearMap.IsSymmetric.abs_eigenvalues_sub_le_opNorm
+#print axioms LinearMap.IsSymmetric.abs_eigenvalues_sub_le_opNorm
+#check LinearMap.IsSymmetric.davisKahan_eigenvector_angle_of_gap_le
+#print axioms LinearMap.IsSymmetric.davisKahan_eigenvector_angle_of_gap_le
+#check LinearMap.abs_singularValues_sub_le_opNorm
+#print axioms LinearMap.abs_singularValues_sub_le_opNorm

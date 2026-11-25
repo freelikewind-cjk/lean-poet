@@ -1,0 +1,46 @@
+{
+  "verified_at": "2026-11-10T13:50:11.4111806+08:00",
+  "scope": "POET estimator algebra and C.8 fourth-moment primitive, not full POET theorems",
+  "root_build_exit_code": 0,
+  "pca_audit_exit_code": 0,
+  "pca_axiom_checks": 11,
+  "pca_examples": 4,
+  "moment_audit_exit_code": 0,
+  "moment_axiom_checks": 3,
+  "moment_examples": 2,
+  "full_milestone_achieved": false,
+  "hashes": [
+    {
+      "path": "PoetFormal/FactorPCA.lean",
+      "sha256": "0E8B3B488969C20F52ACDB1EE6E8B56AFF9618334524C91A18FAAD5E47A329C4"
+    },
+    {
+      "path": "PoetFormal/FactorMoments.lean",
+      "sha256": "D006E29E6F42E7A5B7688C517130D1CC93C601869082BF12F447904C25467351"
+    },
+    {
+      "path": "Audit/FactorPCA.lean",
+      "sha256": "C5A1E0968EFA211ED44B062A23B67C3DA359530DEC6D721A6009AB12EA421992"
+    },
+    {
+      "path": "Audit/FactorMoments.lean",
+      "sha256": "6DAD62358F732B0ABB4D5D8E7843079FAC8B4EA29F4C6C197C71A4434A328459"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "CE3517F48CE96DEFFB4BDE7FC690B203FA5E10346F7DC0986686CA1DC4F749BC"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "7D11174FE9300D9F60E8EDC9F8ABCA564A0A2DC3B1DCA4BAD3FFDFDCF58201BE"
+    },
+    {
+      "path": "lakefile.lean",
+      "sha256": "CFDF2B97578EA49D8DBEB84D81978ECDD72C2BE757BDC1A8F0FEACB4BC89A79D"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "CA5F1F601D34C49079E38D7E7041EB0F2A9C227FBC1DF0F404820069A052330C"
+    }
+  ]
+}

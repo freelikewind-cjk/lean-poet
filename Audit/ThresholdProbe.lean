@@ -1,0 +1,6 @@
+import PoetFormal.Threshold
+
+#check PoetFormal.threshold_exact_row_bound
+#print axioms PoetFormal.threshold_exact_row_bound
+#check PoetFormal.threshold_weighted_row_bound
+#print axioms PoetFormal.threshold_weighted_row_bound

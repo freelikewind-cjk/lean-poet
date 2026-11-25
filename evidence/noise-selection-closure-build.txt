@@ -1,0 +1,23 @@
+⚠ [3283/3379] Replayed PoetFormal.FactorCrossMoments
+warning: PoetFormal/FactorCrossMoments.lean:146:0: automatically included section variable(s) unused in theorem `PoetFormal.loading_noise_inner`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3345/3574] Replayed PoetFormal.FactorUniformSource
+warning: PoetFormal/FactorUniformSource.lean:85:20: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PoetFormal/FactorUniformSource.lean:85:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3566/3574] Built PoetFormal.NoiseWindowAssembly (9.1s)
+✔ [3567/3574] Built PoetFormal.NoiseWindowTail (10s)
+✔ [3568/3574] Built PoetFormal.NoiseMomentOptimization (10s)
+✔ [3569/3574] Built PoetFormal.NoiseLogParameters (9.6s)
+✔ [3570/3574] Built PoetFormal.NoiseLogTail (9.5s)
+✔ [3571/3574] Built PoetFormal.NoiseLogAsymptotic (9.6s)
+✔ [3572/3574] Built PoetFormal.NoiseSelectionAsymptotic (9.5s)
+✔ [3573/3574] Built PoetFormal (8.9s)
+Build completed successfully (3574 jobs).

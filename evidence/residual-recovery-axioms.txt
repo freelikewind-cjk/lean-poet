@@ -1,0 +1,41 @@
+'PoetFormal.rowMeanEnergy_product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.rowMeanEnergy_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_residual_error_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.sum_row_sq_le_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_residual_row_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residualRowError_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.factor_total_energy_of_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_row_error_of_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_row_error_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.residual_row_radius_rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_rows_mean_square_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.residual_rows_mean_square_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.matrix_average_energy_le_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.matrix_average_energy_ge_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.residual_energy_lower_of_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaResidualLoss_lower_of_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_total_energy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selection_loss_lower_of_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_count_le_of_source_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_count_overfit_source_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.residual_sample_diagonal_tail_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selection_overfit_tendsto_of_noise_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selection_original_IC_consistency_of_noise_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ResidualRecoveryExample.scalar_actual_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualRecoveryExample.rectangular_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualRecoveryExample.nonzero_recovery_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResidualRecoveryExample.no_factor_radius' depends on axioms: [propext, Classical.choice, Quot.sound]

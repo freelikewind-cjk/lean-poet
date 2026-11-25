@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-10",
+  "scope": "Bounded prior-art search, not proof of global absence.",
+  "targets": [
+    "noisy_threshold_covariance_confidence",
+    "noisy_decision_excess_confidence"
+  ],
+  "local_pins": "../repository-lock.json",
+  "queries": [
+    {
+      "repositories": [
+        "formal-applied-math/formal-mathfin",
+        "leanprover-community/mathlib4",
+        "bjbraams/lean-CKSD"
+      ],
+      "query": "covariance observation error threshold",
+      "result": "Broad matches; inspect sources, not a negative search certificate."
+    },
+    {
+      "repositories": [
+        "formal-applied-math/formal-mathfin",
+        "leanprover-community/mathlib4"
+      ],
+      "query": "portfolio estimation risk gross exposure",
+      "result": "No returned matches."
+    },
+    {
+      "repositories": [
+        "bjbraams/lean-CKSD"
+      ],
+      "query": "norm_thresholded_covariance_sub_le",
+      "result": "Known deterministic exact-sparsity bound found; full current file read."
+    }
+  ],
+  "inspected_sources": [
+    {
+      "repo": "bjbraams/lean-CKSD",
+      "ref": "c76789da162679323bf7c8bd4ab2da2d041e91c9",
+      "path": "CKSD/Nonparametric/CovarianceThresholding.lean",
+      "finding": "Only deterministic bound assuming entry accuracy; no noisy-sample concentration or decision probability theorem in this file."
+    },
+    {
+      "repo": "formal-applied-math/formal-mathfin",
+      "ref": "406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf",
+      "path": "MathFin/Choice/Portfolio/MarkowitzLagrangian.lean",
+      "finding": "Existing covariance/portfolio optimization machinery; no matching noisy-sample-to-decision probability proof in the inspected file."
+    }
+  ],
+  "conclusion": "No matching complete A-to-B chain found within the audited scope. Generic deterministic perturbation or optimization lemmas are not claimed new."
+}

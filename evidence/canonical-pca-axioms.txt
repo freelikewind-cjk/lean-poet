@@ -1,0 +1,59 @@
+'PoetFormal.gramSchmidt_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.gramSchmidtNormed_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.nonzeroGS_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.orderedGSBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.orderedGSBasis_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.spectralProjector_apply_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.spectralProjector_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.spectralProjector_idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.spectralProjector_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.gramSchmidt_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.gramSchmidtNormed_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.eigenvalues_eq_of_ordered_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.spectralColumns_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.canonicalEigenbasis_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.canonicalEigenbasis_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactors_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactors_eigen_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.timeEigenbasis_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactors_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaLoadings_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaResidual_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.selectedPcaFactors_sigma_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.selectedPcaLoadings_sigma_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.selectedPcaResidual_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaRectangularAlignment_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactorMaxErrorAt_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaLoadingMaxErrorAt_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.selectedFactorMaxError_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.selectedLoadingMaxError_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedFactorError_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedLoadingError_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedResidualRowError_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_recovery_events_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_joint_recovery_original_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_rows_mean_square_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_count_correct_probability_tendsto_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanonicalPCAExample.repeated_zero_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.plus_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.minus_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.non_diagonal_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.repeated_nonzero_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.zero_prefix_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.dependent_family_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.empty_pca_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.crossingData_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.crossing_basis_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CanonicalPCAExample.crossing_selected_factors_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]

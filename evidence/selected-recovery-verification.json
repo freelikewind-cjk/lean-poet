@@ -1,0 +1,69 @@
+{
+  "verified_at": "2026-11-11T05:01:52.9290629+08:00",
+  "baseline_commit": "c0a6af903fc827a2afe5c87afc4137d2e95c08be",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3578,
+  "audit_exit_code": 0,
+  "axiom_checks": 34,
+  "core_declarations": 26,
+  "example_checks": 8,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "unchanged_old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "actual_random_dimension_estimators": true,
+  "rectangular_alignment_on_selection_errors": true,
+  "wrong_dimension_errors_retained": true,
+  "random_K_factor_and_loading_outer_recovery": true,
+  "random_K_residual_row_mean_square_outer_recovery": true,
+  "selected_count_measurable": true,
+  "correct_count_probability_tends_to_one": true,
+  "assumed_selection_consistency": false,
+  "measurable_eigenbasis": false,
+  "full_theorem_3_3": false,
+  "corollary_3_1": false,
+  "full_theorem_3_2": false,
+  "full_nontrivial_source_instance": false,
+  "global_Lean_firstness_verified": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "diff_check_passed": true,
+  "unchanged_old_audits_rerun": false,
+  "source_hashes": [
+    {
+      "path": "PoetFormal/SelectedPCA.lean",
+      "sha256": "2C5640DF0CA711BE943058B65481B448945093F1D768567E960D4CB78BDDFF23"
+    },
+    {
+      "path": "PoetFormal/ProbabilityTransfer.lean",
+      "sha256": "79A8E97E0399F73361394C1B660699F89FB6B10239E82EF67D7C4231190D9296"
+    },
+    {
+      "path": "PoetFormal/SelectedRecovery.lean",
+      "sha256": "ED68998A38F501D0B0C777F419DDC43147DEA4DDB4882D8D7FFC26EF06F07340"
+    },
+    {
+      "path": "PoetFormal/SelectionMeasurable.lean",
+      "sha256": "27BCEA6CD16340574B3E9B835C1F2A3D6C64BB579DD5A4A91F4CF3B9305D47AD"
+    },
+    {
+      "path": "Audit/SelectedRecovery.lean",
+      "sha256": "B90C4040C7D3A8D0B5FE9C7ABFC14CFB9EB280D2582DDDAC9D06B6B49E43DFFB"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "302F82BC96550F79178926428FDF6D32D4CBFB15B35A0976E9B1A40EC4C140F0"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "DE48E90D21C60A6DC1AC0BD1F6F32EC4BBF9E81FA703124BD117156D2485E8BA"
+    }
+  ]
+}

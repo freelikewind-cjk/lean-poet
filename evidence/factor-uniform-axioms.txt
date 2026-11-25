@@ -1,0 +1,34 @@
+'PoetFormal.norm_add_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_factor_error_norm_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.four_uniform_contribution_outer_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_factor_uniform_error_outer_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_factor_uniform_error_closed_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactorCoordinateMeanError_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactorCoordinateMeanError_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactorMaxCoordinateMeanError_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactorMaxError_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.lt_pcaFactorMaxError_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.inverse_square_budget_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.isBigOInProbability_of_tunable_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.factor_mean_radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.factor_uniform_radius_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.factorUniformRate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FactorSourceParameters.spectralFailure_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FactorSourceParameters.large_dimension_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.meanError_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.maxError_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.mean_error_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.uniform_error_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.mean_error_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.max_coordinate_mean_error_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.uniform_error_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.uniform_error_isBigO_original_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniformRecoveryExample.nonzero_actual_max_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformRecoveryExample.correlated_uniform_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformRecoveryExample.correlated_uniform_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]

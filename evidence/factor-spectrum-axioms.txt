@@ -1,0 +1,33 @@
+'PoetFormal.factor_pair_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.orderedMatrixEigenvalues_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.orderedMatrixEigenvalues_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.ordered_eigenvalues_padded_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.ordered_eigenvalues_eq_of_padded_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.scaled_spatial_gram_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.scaled_time_gram_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.scaled_gram_ordered_eigenvalues_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.spatial_eigenvalue_eq_pcaEigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.factor_population_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.strong_factor_population_eigenvalue_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.observed_pca_bad_spectrum_tail_of_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_factor_mean_error_closed_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit/FactorSpectrum.lean:97:16: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit/FactorSpectrum.lean:97:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit/FactorSpectrum.lean:99:16: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Audit/FactorSpectrum.lean:97:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit/FactorSpectrum.lean:97:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Audit/FactorSpectrum.lean:99:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'FactorSpectrumExample.population_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorSpectrumExample.population_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,386 @@
+{
+  "verified_at": "2026-11-10T21:41:56.7992826+08:00",
+  "scope": "Constructed finite-time embeddings, actual finite-subset Laplace endpoint and exact iterative coverage with terminal remainder",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3379,
+  "audit_exit_code": 0,
+  "axiom_checks": 40,
+  "examples_count": 13,
+  "examples": [
+    "Irregular finite map is strictly increasing",
+    "Seven extension boundary values",
+    "Irregular extension strict monotonicity",
+    "Reindexed square sum 458",
+    "Empty embedding identity",
+    "256 spaced original times",
+    "First remainder 48",
+    "Second remainder 4",
+    "Third remainder empty",
+    "All three depth budgets",
+    "Three-stage geometric bound",
+    "Exact three-piece sum for every function",
+    "First two pieces disjoint"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "finite_time_order_extension_proved": true,
+  "finite_complement_embedding_construction_proved": true,
+  "original_time_sum_and_gap_preservation_proved": true,
+  "actual_finite_subset_logLaplace_endpoint_proved": true,
+  "subset_and_half_cardinality_proved": true,
+  "iterative_pieces_pairwise_disjoint_proved": true,
+  "exact_full_sample_sum_decomposition_with_remainder_proved": true,
+  "iterative_geometric_cardinality_bound_proved": true,
+  "terminal_remainder_silently_discarded": false,
+  "subsequence_stationarity_assumed": false,
+  "common_analytic_depth_and_stopping_schedule_proved": false,
+  "clipping_level_alignment_across_pieces_proved": false,
+  "full_sample_logLaplace_combination_proved": false,
+  "original_POET_admissible_rate_verified": false,
+  "full_MPR_concentration_proved": false,
+  "C3_exponential_concentration_complete": false,
+  "full_poet_milestones_achieved": false,
+  "source_nonvacuity_full_model_verified": false,
+  "all_old_independent_statistical_audits_rerun": false,
+  "dependency_pins_and_tracked_sources_checked": true,
+  "verifier_powershell_syntax_checked": true,
+  "new_module_or_audit_warnings": false,
+  "root_replays_existing_warnings": true,
+  "source_hashes": [
+    {
+      "path": "Audit/CantorCoverage.lean",
+      "sha256": "C295392FD9994973F80C9D98E6222430C520BC876F190AE6B0A1E3D6F1C5D8C8"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "D25648AEDA3924F7E06C4B4FFAD465AA7D4AAA82DDD90FC2D9D7D9EE3DEFB821"
+    },
+    {
+      "path": "PoetFormal/AlignmentAsymptotic.lean",
+      "sha256": "3704BDF28C07192A1875D3975E0F2158EA09D90E4770665CC0FBFDC0946A6EFE"
+    },
+    {
+      "path": "PoetFormal/AlignmentDefect.lean",
+      "sha256": "B4E20247696021CE03FA3F21DC41BDF62715310AE83ADDE80745B639EFE9B8F7"
+    },
+    {
+      "path": "PoetFormal/AlignmentEnergy.lean",
+      "sha256": "323CF8905780BC7C32654FB3AF94EF4992AAC6633BA003FA0AF66C8493C66A43"
+    },
+    {
+      "path": "PoetFormal/AlignmentProbability.lean",
+      "sha256": "1A86591581A1E63101E0EBD8D0F8318AE57995F76B076E042A918773BECD5736"
+    },
+    {
+      "path": "PoetFormal/AverageLinear.lean",
+      "sha256": "A3EFF0FF8ACBBE9CA0B10CDBAC0E34FD3FC2F8A142B0792D20B7FD5C935D8ADF"
+    },
+    {
+      "path": "PoetFormal/BickelLevina.lean",
+      "sha256": "736380A75CFDC6E476F66E09C7F3F89A5D552CE40B7740432417759BB469ACC5"
+    },
+    {
+      "path": "PoetFormal/BlockLaplaceProcess.lean",
+      "sha256": "17D95D577088398FF29674004683C8CB24A80AF8CB5DC86D8BE10C3BA3F4AB68"
+    },
+    {
+      "path": "PoetFormal/CantorAbsorbedLaplace.lean",
+      "sha256": "004944B7C860ECD570F4AEB745C83C079DA2909EB90A744EA26528100242BEDD"
+    },
+    {
+      "path": "PoetFormal/CantorBlocks.lean",
+      "sha256": "67E7A87678567282FDAEA7221E89ABAB4B5BFB7EA9D2CEDDB7F3430AA0C8B067"
+    },
+    {
+      "path": "PoetFormal/CantorCoverage.lean",
+      "sha256": "68C020806180D4D5CAAC5886A1809F59E3401F01B4B3D86D5D762321A33906A0"
+    },
+    {
+      "path": "PoetFormal/CantorErrorAbsorption.lean",
+      "sha256": "13A0E554B8F7E4F1DB6F4D64AF42B057C5058BC5B936970E57F961673E7DE137"
+    },
+    {
+      "path": "PoetFormal/CantorGapSchedule.lean",
+      "sha256": "E32CFCB34992D3F683858ED0E8EF1793C431EE596F9311FF6947E75A5BA9825C"
+    },
+    {
+      "path": "PoetFormal/CantorLaplace.lean",
+      "sha256": "110E1C0065C6D7DD1C3B6BAC51D8DA93CA28DE4007A1EE582C2415DA72A5A984"
+    },
+    {
+      "path": "PoetFormal/CantorLeafWindow.lean",
+      "sha256": "B532FD303AF2636D3F10B97A082F7AEA1C45D1156CD5D78B585A5BFEBFCDE4DD"
+    },
+    {
+      "path": "PoetFormal/CantorScheduleAbsorption.lean",
+      "sha256": "4952BF91BB4D95AE5F315EF41E48E65E505C0804366C0F9D76809AD257A18ED7"
+    },
+    {
+      "path": "PoetFormal/CantorSource.lean",
+      "sha256": "A1C604069E434C4631E65A4EF3DED2400AFB7FEEFD27E08EA5AA2C052EE326C6"
+    },
+    {
+      "path": "PoetFormal/CantorSubsequence.lean",
+      "sha256": "645C15307E9D7362C140F4769D544BD1CF63B07B08FED6C883FD57520A6CAC55"
+    },
+    {
+      "path": "PoetFormal/CantorWindow.lean",
+      "sha256": "A2656DFA3C95CD23514E784BEF3214AFCBB0B5C5710BF574614246C036653750"
+    },
+    {
+      "path": "PoetFormal/CenteredLaplaceChange.lean",
+      "sha256": "DEDD15D01B2F877FBE3FF8DC962813FC344877393A92454D1570C51344E23D55"
+    },
+    {
+      "path": "PoetFormal/ClippedBlockSplit.lean",
+      "sha256": "C2BC24B8493994E474A1BF4912378D648B800FB0402417D3D11329692F0CF85E"
+    },
+    {
+      "path": "PoetFormal/ClippedLaplace.lean",
+      "sha256": "0853765CACB8B86E69E9C685FB25B176CEB5DD063923E2C036BA4025E46D3152"
+    },
+    {
+      "path": "PoetFormal/Clipping.lean",
+      "sha256": "448C19B2961657495C23980F68F6D04B4331A9C6DD655703F27F7DF938096D6C"
+    },
+    {
+      "path": "PoetFormal/ClippingProcess.lean",
+      "sha256": "F862BDA63F0B4D7CF384F52C9454910E1C44296549B0D533629660C28B79161F"
+    },
+    {
+      "path": "PoetFormal/ClippingTail.lean",
+      "sha256": "2E4777080EE971F40EAA4407DE3742A40E6FCA25C7351629789F2D0BEA3F59CD"
+    },
+    {
+      "path": "PoetFormal/ClippingTransfer.lean",
+      "sha256": "44D2D53F5E3E64981DFE29D28531AF857A53189CA95DD13E1A4BAF49E9A49B37"
+    },
+    {
+      "path": "PoetFormal/Concentration.lean",
+      "sha256": "5EE90F9F10250D5444460625DA30C67E4F5A87E23BC4C48C6A77B6EE6223B9E8"
+    },
+    {
+      "path": "PoetFormal/Consistency.lean",
+      "sha256": "4926790E1C9CCC1BF42DDC63B4A253292B75105215F58C48FFF7334FA4DA0DB6"
+    },
+    {
+      "path": "PoetFormal/DecisionRisk.lean",
+      "sha256": "F55402F52DC6B8D78B5FC67EE0DE5CA0772F9D0B4AA6E056ED1740EC6A83A325"
+    },
+    {
+      "path": "PoetFormal/Diagonal.lean",
+      "sha256": "C5D6E916E56A7FA92C9C741D91E640B3EC54671262998038F74E387BE42E7590"
+    },
+    {
+      "path": "PoetFormal/FactorCrossMoments.lean",
+      "sha256": "73974A03EDC10C1FA4DFC6CD3E90975D784134FA58B7FACB9FB49CDC7DA54EFF"
+    },
+    {
+      "path": "PoetFormal/FactorFluctuation.lean",
+      "sha256": "7D5A9C35805B9980536646AA6C253AA40D64B80692B639ABC648532F783E4F55"
+    },
+    {
+      "path": "PoetFormal/FactorGramSampling.lean",
+      "sha256": "E685B00A9CC7B9D4F015D4925C67B513FA1DF22A683B5204D1711503AAE9D5BD"
+    },
+    {
+      "path": "PoetFormal/FactorMeanSquare.lean",
+      "sha256": "1D5BDA4B2837DA78743B2E5FAEC17499E67CD9E8401B7B5024DAB691B38BB79D"
+    },
+    {
+      "path": "PoetFormal/FactorMeanSquareSource.lean",
+      "sha256": "95809D82BA38186A44BD2F17A4F6934FC0DADA3E7526EC08401FBFE6D601CC55"
+    },
+    {
+      "path": "PoetFormal/FactorMoments.lean",
+      "sha256": "D006E29E6F42E7A5B7688C517130D1CC93C601869082BF12F447904C25467351"
+    },
+    {
+      "path": "PoetFormal/FactorPCA.lean",
+      "sha256": "0E8B3B488969C20F52ACDB1EE6E8B56AFF9618334524C91A18FAAD5E47A329C4"
+    },
+    {
+      "path": "PoetFormal/FactorRecoveryAsymptotic.lean",
+      "sha256": "031CC87D7E79F377FE5ACB2692C6886BBC7F1CE1603572A80BA77CA8A888D975"
+    },
+    {
+      "path": "PoetFormal/FactorRecoveryBounds.lean",
+      "sha256": "60D8AB8545AA199541AE830FC5E052183306B33B144D32F532F1450C83ECF8E4"
+    },
+    {
+      "path": "PoetFormal/FactorRecoveryClosed.lean",
+      "sha256": "796B90949856FCCE524E5E1E2A958931DE790883F06A482216982E2B73C76C1D"
+    },
+    {
+      "path": "PoetFormal/FactorRecoveryIdentity.lean",
+      "sha256": "CA2D361851FE00C9E0FE0420ED4B3C939AD8E2C0CDF1CCCBC25CC575EBCC80F2"
+    },
+    {
+      "path": "PoetFormal/FactorRecoveryProbability.lean",
+      "sha256": "EFD3DD50F6CC8CD352F278454084D5B303C3C7CE04CC7E7891CC9D07FB8F1DCA"
+    },
+    {
+      "path": "PoetFormal/FactorRecoveryRates.lean",
+      "sha256": "50569E2E5E8F7C5AF5542F7816AAA6F78E1DC4EE68AC687936D4D450B726EED7"
+    },
+    {
+      "path": "PoetFormal/FactorRecoverySource.lean",
+      "sha256": "5C8FBB6B2F67CE3FFA52902BF67963C945E7224B0E88F11CFA7FA802A1248C1E"
+    },
+    {
+      "path": "PoetFormal/FactorSpectrumSource.lean",
+      "sha256": "E28EA3D7CEB263452D160C06B60B757C0DAEC89B045F9FF9CD94B059EC78212B"
+    },
+    {
+      "path": "PoetFormal/FactorTailBounds.lean",
+      "sha256": "9318C550253BAD17BB1B8B3EE78161C5762197EDC32EBD010CB3BB2A5E10FDBF"
+    },
+    {
+      "path": "PoetFormal/FactorTemporal.lean",
+      "sha256": "C45B7845F32B828873AE6C9264CA84FF223E5EC97F18667D17D85F6F77F0F654"
+    },
+    {
+      "path": "PoetFormal/FactorUniformRecovery.lean",
+      "sha256": "8587783F3C0E41677CA71C27BF64F0F83F7DA6BF40CFF4CA68F5946A0D0C4210"
+    },
+    {
+      "path": "PoetFormal/FactorUniformSource.lean",
+      "sha256": "5F720C209241B415C41DFF5C9B4B0886BF5A3C9E2FAD6AC34A1E3E211AE7463E"
+    },
+    {
+      "path": "PoetFormal/FiniteCantorSelection.lean",
+      "sha256": "A469ABCE24E7EB2E81F9F14E4D9D14D9B5B13A65B6014DCD12359F59820219C1"
+    },
+    {
+      "path": "PoetFormal/FiniteTimeEmbedding.lean",
+      "sha256": "D9E88D7F723D2BE2AB2A05907A79B27448ED1E02D7706A452303767B3BFE4BE3"
+    },
+    {
+      "path": "PoetFormal/FixedFactorSource.lean",
+      "sha256": "64A968244536CCF741017102AE271109FDAA67EAE7E487D41AB800CE21DCECBC"
+    },
+    {
+      "path": "PoetFormal/FrobeniusEnergy.lean",
+      "sha256": "168CD6428F2DC50D8A305C30E5653A2969F31C4B7643AF34D88831EE7978B304"
+    },
+    {
+      "path": "PoetFormal/Gaussian.lean",
+      "sha256": "4500F8F877FCEBB2E20DEF3791A6A0DDCFA6E162A0B34C67A8F3B9C2C36B5628"
+    },
+    {
+      "path": "PoetFormal/GeometricScaleControl.lean",
+      "sha256": "6BA7A83CB13CC5D68B184FC2A85A2762DD7F991B0CFF4D01D94F82271D5DED24"
+    },
+    {
+      "path": "PoetFormal/GramSpectrum.lean",
+      "sha256": "417B502A678922E07BFF235E7CCFBA880AE25E37B9B50C200A2302868266F8CB"
+    },
+    {
+      "path": "PoetFormal/InclusiveThreshold.lean",
+      "sha256": "B8DC4CF91E2187E875C2B83BB0B73098C9C23D57E9AF066505E469E5B58DF9B3"
+    },
+    {
+      "path": "PoetFormal/Inverse.lean",
+      "sha256": "B1054C665E1ABE25A98CC1431F3655C9F41598168FB282807CAD51A78B3F9252"
+    },
+    {
+      "path": "PoetFormal/LaplaceBounds.lean",
+      "sha256": "878FB848324DB08485429CF06694F83C3D9316395EBE7F41AF24503CA75E5457"
+    },
+    {
+      "path": "PoetFormal/MatrixMeanSquare.lean",
+      "sha256": "FAD028C0277C7406E45132466678750D54700DA575C88D032E9D9665BC8E7EA6"
+    },
+    {
+      "path": "PoetFormal/MatrixNorm.lean",
+      "sha256": "DFECD3EFC38779CC80B5720F37ED34F67FD54E0C5E347634CF120CF39DB07A9A"
+    },
+    {
+      "path": "PoetFormal/MixingCovariance.lean",
+      "sha256": "6D186F935B1884072D599EB8992608AFE180A7FFA333AECA60358F2A61FBCEC9"
+    },
+    {
+      "path": "PoetFormal/MixingLaplace.lean",
+      "sha256": "B046BF63A12E3C1008AADF41080F8176372C02494BCF2904E0D19EFEA5E958FE"
+    },
+    {
+      "path": "PoetFormal/MixingProcess.lean",
+      "sha256": "7296D0D8297A83CA074F4B3CDD7065BB7B47CC8134BFE07FA5E0302AE0FDAA59"
+    },
+    {
+      "path": "PoetFormal/MixingSampleMean.lean",
+      "sha256": "C516A0C03C6DFF4C7DC3FF77A1966F0BA8503EF3C129F2C16F252D2A82DD49DF"
+    },
+    {
+      "path": "PoetFormal/MixingSummability.lean",
+      "sha256": "CF1D0CF544D884C30D616CF75355E0DDD16C82EDDBA75D2372AE72E5F4A0404B"
+    },
+    {
+      "path": "PoetFormal/ObservationCovarianceBounds.lean",
+      "sha256": "2A2064021C47092BEAC0D53C0BC9707E0847E9FE15004A454DD0E84235D77508"
+    },
+    {
+      "path": "PoetFormal/ObservationCovarianceIdentity.lean",
+      "sha256": "199CB271BBCCA53B038A4088F0E6D983216508FAD2FEC3C4C92614307B68ECC4"
+    },
+    {
+      "path": "PoetFormal/ObservationError.lean",
+      "sha256": "79E2A55BFCC7FD3955D24D42C014B2FDFE7337633F482E26A286AD086555EFCB"
+    },
+    {
+      "path": "PoetFormal/PopulationSpectrum.lean",
+      "sha256": "9C73DBB0C484E58BC2DB5FE8B2A54FF1C82FDF9301212159AB690411EE28EDCC"
+    },
+    {
+      "path": "PoetFormal/Probability.lean",
+      "sha256": "79036F54F1ED92C43ECC2C6686AE165F59458B697F6790E44EC967431075CCBF"
+    },
+    {
+      "path": "PoetFormal/ProductMoments.lean",
+      "sha256": "7EABD5327AC2D8B884226717CF52D32A9B0D404359E64C483E102943A2F297A4"
+    },
+    {
+      "path": "PoetFormal/ProductSampling.lean",
+      "sha256": "D202DDBFC00975E02F415F493E4C34DE8C9FE4B411331651653EA218A943E275"
+    },
+    {
+      "path": "PoetFormal/Rates.lean",
+      "sha256": "85EE6E981A20EA1617E8AD75FAFBA376504333BC69AF8DDBB549F79554685640"
+    },
+    {
+      "path": "PoetFormal/Residual.lean",
+      "sha256": "1C271DB6FC7F70605B5AD586BFE45101ED0997E6B144FF8098F3A585E62A45C7"
+    },
+    {
+      "path": "PoetFormal/SampleCovariance.lean",
+      "sha256": "3F3B8B04354D7213D67C4C9A85258371FBC6E731F9E2EA0ADF0BBF636E2E340E"
+    },
+    {
+      "path": "PoetFormal/SampleCovarianceBasic.lean",
+      "sha256": "D4884A62EB37C3068276EB7A47CEB26741F2A17691B9F4F321086BEF332032CC"
+    },
+    {
+      "path": "PoetFormal/SampleCovarianceSpectrum.lean",
+      "sha256": "AAAF845565D52A2A80C1024AA446A4FB146E070D6C34A0266907F17EE3F21F10"
+    },
+    {
+      "path": "PoetFormal/SourceTheorem.lean",
+      "sha256": "6710EE3D2C588AFB50A319D5FABB54EB0AD6BA72A8A561323C617C6F38AD4BAB"
+    },
+    {
+      "path": "PoetFormal/TailMoments.lean",
+      "sha256": "BCB584CE0225008F6DF9C3716ACB4ABF8309C7E9A4B680808BEAEB44364EE8E6"
+    },
+    {
+      "path": "PoetFormal/Threshold.lean",
+      "sha256": "383A110C25320774F84B8C62836FA1F3E478E1188E835F508B393F653F69CB56"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "E9D69A53C121E6284714DA449A8E5756633BF280C9A7481402001CDF1BB11DBE"
+    }
+  ]
+}

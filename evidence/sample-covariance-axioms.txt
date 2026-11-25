@@ -1,0 +1,13 @@
+PoetFormal.sampleCovariance_entry_failure_le.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : Measure Ω}
+  [IsProbabilityMeasure μ] {n p : ℕ} (hn : 0 < n) (X : Fin n → Ω → Fin p → ℝ) (Sigma : Matrix (Fin p) (Fin p) ℝ)
+  (hXm : ∀ (k : Fin n), Measurable (X k)) (hInd : iIndepFun X μ) {K r s : ℝ} (hKpos : 0 < K)
+  (hK : ∀ (k : Fin n) (i : Fin p), HasOrliczPsi2Bound (fun ω => X k ω i) μ K)
+  (hmean : ∀ (k : Fin n) (i : Fin p), ∫ (ω : Ω), X k ω i ∂μ = 0)
+  (hcov : ∀ (k : Fin n) (i j : Fin p), ∫ (ω : Ω), X k ω i * X k ω j ∂μ = Sigma i j) (hr : 0 ≤ r) (hs : 0 ≤ s) :
+  μ.real {ω | ∃ i j, r + s ^ 2 < |sampleCovariance X ω i j - Sigma i j|} ≤
+    ↑p ^ 2 * bernsteinTail n (centeredPsi1Scale (K ^ 2)) r + ↑p * bernsteinTail n (K / √(Real.log 2)) s
+'PoetFormal.sampleCovariance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.sampleCovariance_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.sampleSecondMoment_entry_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.sampleMean_entry_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.sampleCovariance_entry_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]

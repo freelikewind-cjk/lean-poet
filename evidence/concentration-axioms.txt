@@ -1,0 +1,17 @@
+PoetFormal.psi1_centered.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {X : Ω → ℝ} {K : ℝ} (hXm : AEMeasurable X μ) (hK : HasOrliczPsi1Bound X μ K) :
+  HasOrliczPsi1Bound (fun ω => X ω - ∫ (z : Ω), X z ∂μ) μ (PoetFormal.centeredPsi1Scale K)
+PoetFormal.psi2_as_psi1.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {X : Ω → ℝ} {K : ℝ} (hXm : AEMeasurable X μ) (hK : HasOrliczPsi2Bound X μ K) :
+  HasOrliczPsi1Bound X μ (K / √(Real.log 2))
+PoetFormal.mean_bernstein.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {n : ℕ} (hn : 0 < n) {X : Fin n → Ω → ℝ} {K t : ℝ}
+  (hXm : ∀ (k : Fin n), AEMeasurable (X k) μ) (hInd : ProbabilityTheory.iIndepFun X μ)
+  (hcenter : ∀ (k : Fin n), ∫ (ω : Ω), X k ω ∂μ = 0) (hKpos : 0 < K) (hK : ∀ (k : Fin n), HasOrliczPsi1Bound (X k) μ K)
+  (ht : 0 ≤ t) : (μ {ω | t ≤ |(∑ k, X k ω) / ↑n|}).toReal ≤ PoetFormal.bernsteinTail n K t
+'bernstein_subExponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HasOrliczPsi2Bound.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.psi1_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.psi2_as_psi1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.mean_bernstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.bernsteinTail_deviationScale' depends on axioms: [propext, Classical.choice, Quot.sound]

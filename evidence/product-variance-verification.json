@@ -1,0 +1,91 @@
+{
+  "verified_at": "2026-11-11T06:32:56.4953228+08:00",
+  "baseline_commit": "351208a05e91ad049fc21246e8861110ed9d2e94",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3601,
+  "audit_exit_code": 0,
+  "total_axiom_checks": 57,
+  "core_and_interface_checks": 47,
+  "example_checks": 10,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "original_marginal_tails_and_growth_retained": true,
+  "time_independence_assumed": false,
+  "fourth_product_uniform_concentration_from_source": true,
+  "actual_selected_product_variance_uniform_consistency": true,
+  "original_population_product_variance_lower_bound_explicit": true,
+  "empirical_product_variance_bounds_complete": true,
+  "standard_deviation_A2_complete": true,
+  "adaptive_threshold_uses_single_fixed_multiplier": true,
+  "actual_threshold_and_residual_covariance_measurable": true,
+  "diagonal_preserved": true,
+  "conditional_L2_operator_bound_for_q_strictly_between_zero_and_one": true,
+  "fixed_threshold_margin_statistical_control_complete": false,
+  "q_zero_actual_estimator_operator_endpoint_complete": false,
+  "residual_inverse_endpoint_complete": false,
+  "assumed_estimator_recovery_rate": false,
+  "full_theorem_3_3_milestone": false,
+  "full_theorem_3_1": false,
+  "full_theorem_3_2": false,
+  "full_nontrivial_source_instance": false,
+  "global_Lean_firstness_verified": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "all_other_old_audits_rerun": false,
+  "logs": [
+    "evidence/product-variance-build.txt",
+    "evidence/product-variance-final-build.txt",
+    "evidence/product-variance-axioms.txt"
+  ],
+  "source_hashes": [
+    {
+      "path": "PoetFormal/ResidualFourthMoments.lean",
+      "sha256": "3B79685DBDAD3975BC4D943BF4DD71FFC6C02C000E609456D6EF96CF3D994DF0"
+    },
+    {
+      "path": "PoetFormal/EmpiricalProductVariance.lean",
+      "sha256": "E0710CCB7AC3D0CD84984CC328A7964417150DC5A702130C7ADD6161B910123A"
+    },
+    {
+      "path": "PoetFormal/SelectedProductVarianceSource.lean",
+      "sha256": "EB5E6EF80E95FB740E690777853E30A6840B7BC0456552DA5CCEB81B11A7B98A"
+    },
+    {
+      "path": "PoetFormal/ProductVarianceMeasurable.lean",
+      "sha256": "17B7D4127A9DE76DE22FF87CFDFC6016C14BAB11C7B3A6FCED1CFF7360546C39"
+    },
+    {
+      "path": "PoetFormal/SelectedProductVariance.lean",
+      "sha256": "F360FE063FC4EB5043B93819D672B2BD9D61878631C7299D89815655C739901A"
+    },
+    {
+      "path": "PoetFormal/SelectedAdaptiveThreshold.lean",
+      "sha256": "DDE74866E09436C040FE01BD6019493EF7ABE68B154BD30659C8AAFBAB11F4EF"
+    },
+    {
+      "path": "PoetFormal/SelectedThresholdedCovariance.lean",
+      "sha256": "F25780A7A3226F9B0851F2FC567697279D36C664EE7256703E34DAED40763FD8"
+    },
+    {
+      "path": "Audit/ProductVariance.lean",
+      "sha256": "D2D7FD649BE95091B2268D7D4854CA3806390CBBC5591F5F966B3B310102AF5E"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "912F61125A72CE74DD7BDD8BB3B4C13558E1469DBD52B87F0A8CC14C4A39BF7E"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "31F669A74FEB1EBF45448DCEAD561E0F91BB645F66EF3864FD2A2028E396D117"
+    }
+  ]
+}

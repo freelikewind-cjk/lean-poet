@@ -1,0 +1,27 @@
+LinearMap.IsSymmetric.davisKahan_spectralProjection_hdp.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [RCLike 𝕜]
+  [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] [FiniteDimensional 𝕜 E] {A B : E →ₗ[𝕜] E} {n : ℕ} (hA : A.IsSymmetric)
+  (hB : B.IsSymmetric) (hn : Module.finrank 𝕜 E = n) {I J : Set ℝ} {δ : ℝ} (hI_interval : I.OrdConnected) (hδ : 0 < δ)
+  (hsep : Set.SeparatedBy δ I J) :
+  ‖LinearMap.toContinuousLinearMap (hB.spectralProjection hn J) ∘SL
+        LinearMap.toContinuousLinearMap (hA.spectralProjection hn I)‖ ≤
+    ‖LinearMap.toContinuousLinearMap (A - B)‖ / δ
+'LinearMap.IsSymmetric.davisKahan_spectralProjection_hdp' depends on axioms: [propext, Classical.choice, Quot.sound]
+LinearMap.IsSymmetric.abs_eigenvalues_sub_le_opNorm.{u_1, u_2} {𝕜 : Type u_1} {E : Type u_2} [RCLike 𝕜]
+  [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] [FiniteDimensional 𝕜 E] {A B : E →ₗ[𝕜] E} {n : ℕ} (hA : A.IsSymmetric)
+  (hB : B.IsSymmetric) (hn : Module.finrank 𝕜 E = n) (i : Fin n) :
+  |hA.eigenvalues hn i - hB.eigenvalues hn i| ≤ ‖LinearMap.toContinuousLinearMap (A - B)‖
+'LinearMap.IsSymmetric.abs_eigenvalues_sub_le_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+LinearMap.IsSymmetric.davisKahan_eigenvector_angle_of_gap_le.{u_4} {V : Type u_4} [NormedAddCommGroup V]
+  [InnerProductSpace ℝ V] [FiniteDimensional ℝ V] {A0 B0 : V →ₗ[ℝ] V} {n : ℕ} (hA : A0.IsSymmetric)
+  (hB : B0.IsSymmetric) (hn : Module.finrank ℝ V = n) (k : Fin n) {δ : ℝ} (hδ : 0 < δ)
+  (hgap : ∀ (i : Fin n), i ≠ k → δ ≤ |hA.eigenvalues hn k - hA.eigenvalues hn i|) :
+  Real.sin (InnerProductGeometry.angle ((hA.eigenvectorBasis hn) k) ((hB.eigenvectorBasis hn) k)) ≤
+    2 * ‖LinearMap.toContinuousLinearMap (A0 - B0)‖ / δ
+'LinearMap.IsSymmetric.davisKahan_eigenvector_angle_of_gap_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LinearMap.abs_singularValues_sub_le_opNorm.{u_1, u_2, u_3} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3} [RCLike 𝕜]
+  [NormedAddCommGroup E] [InnerProductSpace 𝕜 E] [NormedAddCommGroup F] [InnerProductSpace 𝕜 F] [FiniteDimensional 𝕜 E]
+  [FiniteDimensional 𝕜 F] (A B : E →ₗ[𝕜] F) {n : ℕ} (hn : Module.finrank 𝕜 E = n) (i : Fin n) :
+  |A.singularValues ↑i - B.singularValues ↑i| ≤ ‖LinearMap.toContinuousLinearMap (A - B)‖
+'LinearMap.abs_singularValues_sub_le_opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+{
+  "scope": "Bounded targeted source search; not worldwide novelty",
+  "sources": [
+    {
+      "repository": "bjbraams/lean-CKSD",
+      "commit": "59a27796ceef96984fb25270a1fcc0e22d1a1eb7",
+      "path": "CKSD/Nonparametric/CovarianceThresholding.lean",
+      "blob": "058f9a47fcfb2efd2dec0767856104c418252bc2",
+      "result": "Deterministic exact support bound with given entry errors, actual proof body read; no local compilation",
+      "snapshot": "prior-art-CKSD.lean.txt"
+    },
+    {
+      "url": "https://prove2.me/missions/High-Dimensional_Statistics_V%3A_Thresholding-Based_Covariance_Estimation",
+      "result": "PROVED badge for corrected Wainwright 2019 exact-sparsity theorem, template displayed, retirement note acknowledged; actual solution closure not obtained",
+      "public_api": "https://prove2.me/skill.md",
+      "restriction": "theorems/:id/submissions and submissions/:id/solution require Bearer authentication per public API documentation"
+    }
+  ],
+  "queries": [
+    "Bickel Levina (four scoped GitHub repos)",
+    "covariance sparsity (lean-CKSD)",
+    "Bickel Levina Lean covariance formalization",
+    "thresholded_covariance_estimation_bound_v2",
+    "covariance weak sparsity Lean"
+  ],
+  "conclusion": "No complete centered approximate-sparsity Gaussian fixed-threshold statistical theorem identified in inspected sources. Deterministic exact-sparsity overlap exists."
+}

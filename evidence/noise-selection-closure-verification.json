@@ -1,0 +1,79 @@
+{
+  "verified_at": "2026-11-11T04:45:28.3556535+08:00",
+  "baseline_commit": "423c5a04662f081aa56b0b650233d65a8056baba",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3574,
+  "audit_exit_code": 0,
+  "axiom_checks": 52,
+  "core_declarations": 43,
+  "example_checks": 9,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "unchanged_old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "whole_window_including_terminal_proved": true,
+  "optimized_moment_and_gap_asymptotics_proved": true,
+  "noise_tail_all_dimensions_proved": true,
+  "original_IC1_IC2_selection_outer_consistency": true,
+  "assumed_noise_spectral_rate": false,
+  "added_independent_noise_hypothesis": false,
+  "random_K_recovery_transfer": false,
+  "measurable_PCA_selection": false,
+  "full_theorem_3_3": false,
+  "full_theorem_3_2": false,
+  "full_nontrivial_source_instance": false,
+  "global_Lean_firstness_verified": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "diff_check_passed": true,
+  "unchanged_old_audits_rerun": false,
+  "source_hashes": [
+    {
+      "path": "PoetFormal/NoiseWindowAssembly.lean",
+      "sha256": "AEA874E503C92EFD3A19E2F69DE2E4B73A15264E8B8C58D6916DE3D00B0335FF"
+    },
+    {
+      "path": "PoetFormal/NoiseWindowTail.lean",
+      "sha256": "E83CED61C25B94786F0A845706997B6BE4262381AEC0AF06A328451AC3D38A48"
+    },
+    {
+      "path": "PoetFormal/NoiseMomentOptimization.lean",
+      "sha256": "550A130671F9DD4590A56A6C68319D37A6D559907FAADFD631EC56DA7EBCD48E"
+    },
+    {
+      "path": "PoetFormal/NoiseLogParameters.lean",
+      "sha256": "5FD2A4BC3CF430D8383EA1C727B4B0507DD4D188B6056433380417E11A7B6F1A"
+    },
+    {
+      "path": "PoetFormal/NoiseLogTail.lean",
+      "sha256": "E64827C33F53BE111F10009A902280C5CE832184197714F3B9E9F0399D569291"
+    },
+    {
+      "path": "PoetFormal/NoiseLogAsymptotic.lean",
+      "sha256": "996CF060067F6652752B347E96484E8BD7B3227B854D2BE7FC917B900545AB30"
+    },
+    {
+      "path": "PoetFormal/NoiseSelectionAsymptotic.lean",
+      "sha256": "504F6166187242AE02C233AEC334A9D92443207498F929A87B73FB9A1B3C0C79"
+    },
+    {
+      "path": "Audit/NoiseSelectionClosure.lean",
+      "sha256": "265E16B66D28522D07010B199225C32E12C72DDB3838EC828E12A752E5FBDD88"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "080DF77D14AEB49F20ADB8A956AAC702B683FB858E059947EB70FE2295689AEC"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "C855BFC331D6C90B11CE212B664BF24B311B94798BB56B04806B19BE9BCF40B5"
+    }
+  ]
+}

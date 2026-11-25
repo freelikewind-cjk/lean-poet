@@ -1,0 +1,95 @@
+{
+  "verified_at": "2026-11-11T05:37:13.7787081+08:00",
+  "baseline_commit": "0e83f69daf0d8a5f0a4a43660034b9c225d3a5f2",
+  "replacement_root_build_exit_code": 0,
+  "replacement_root_build_jobs": 3584,
+  "final_root_build_exit_code": 0,
+  "final_root_build_jobs": 3585,
+  "audit_exit_code": 0,
+  "axiom_checks": 47,
+  "core_declarations": 36,
+  "example_checks": 11,
+  "regression_audit_checks": {
+    "SelectedRecovery": 34,
+    "FactorPCA": 11
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "unchanged_old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource",
+    "Audit/FactorPCA"
+  ],
+  "explicit_spectral_projection": true,
+  "repeated_eigenvalues_supported": true,
+  "ordered_eigenvalue_multiplicity_preserved": true,
+  "estimator_basis_actually_replaced": true,
+  "measurable_eigenbasis": true,
+  "selected_factor_loading_sigma_measurable": true,
+  "actual_selected_residual_measurable": true,
+  "source_recovery_events_measurable": true,
+  "random_K_recovery_ordinary_probability": true,
+  "failure_event_errors_retained": true,
+  "assumed_selection_consistency": false,
+  "assumed_estimator_recovery_rate": false,
+  "full_theorem_3_3_milestone": false,
+  "corollary_3_1": false,
+  "full_theorem_3_2": false,
+  "full_nontrivial_source_instance": false,
+  "global_Lean_firstness_verified": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "diff_check_passed": true,
+  "all_other_old_audits_rerun": false,
+  "source_hashes": [
+    {
+      "path": "PoetFormal/MeasurableGramSchmidt.lean",
+      "sha256": "9C1C7DE583876D6ECDDBF7BC32E47D87702D1B8A3891BA65828196F93E444F65"
+    },
+    {
+      "path": "PoetFormal/MeasurableOrthonormalFrame.lean",
+      "sha256": "449D9980989B7428C2A7A811A51166DC2004CAF270C9AE3C1BA79F8FE2BFCF8A"
+    },
+    {
+      "path": "PoetFormal/MeasurableSpectralProjector.lean",
+      "sha256": "04E69EF374703F19FA6CFE0D91818C80954D98C71733C30576E02889D884C148"
+    },
+    {
+      "path": "PoetFormal/OrderedEigenframe.lean",
+      "sha256": "79FF00DDE65BCFBFDC3492C8D36146E9F34A39F432BFD1169AC31743F5EFACE8"
+    },
+    {
+      "path": "PoetFormal/CanonicalEigenbasis.lean",
+      "sha256": "185B51E4783000235EF3B8A8532DFE27C286ECB770C9063F8A12B0DB390DD364"
+    },
+    {
+      "path": "PoetFormal/PCAMeasurable.lean",
+      "sha256": "7A3FDB7B43ECCCB926424E36E9C570EAE8061EAD3A7A1957D7A6B512C9DFCFC6"
+    },
+    {
+      "path": "PoetFormal/FactorPCA.lean",
+      "sha256": "913362E4A380699B08B5C634CF6D82A5969F02C769A3D69C39D546FABFEBF066"
+    },
+    {
+      "path": "PoetFormal/SelectedRecovery.lean",
+      "sha256": "4CFE3B9872348F2035971AA6581FF0916D568CB0A8160A53526113477CEF58A7"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "4BC88C92B366E70F19C06E5101F163294224A891B43AC1588687D4B20B3BB88D"
+    },
+    {
+      "path": "Audit/CanonicalPCA.lean",
+      "sha256": "C1648A0EC84240DC02656C330255CB2E501AA5AE4D92B16AB5A10B4C2C8BA5A6"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "BCCD9A61C627E5DFE247682ED63E88B25F30E0A18324C53BC611D0E7EAAF5BEA"
+    }
+  ]
+}

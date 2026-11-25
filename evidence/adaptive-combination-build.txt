@@ -1,0 +1,21 @@
+⚠ [3306/3384] Replayed PoetFormal.FactorCrossMoments
+warning: PoetFormal/FactorCrossMoments.lean:146:0: automatically included section variable(s) unused in theorem `PoetFormal.loading_noise_inner`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3344/3384] Replayed PoetFormal.FactorUniformSource
+warning: PoetFormal/FactorUniformSource.lean:85:20: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PoetFormal/FactorUniformSource.lean:85:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3378/3384] Built PoetFormal.WeightedLaplace (8.9s)
+✔ [3379/3384] Built PoetFormal.FiniteClippingChange (9.6s)
+✔ [3380/3384] Built PoetFormal.BernsteinCombination (9.3s)
+✔ [3381/3384] Built PoetFormal.AdaptiveCantorDecomposition (8.0s)
+✔ [3382/3384] Built PoetFormal.AdaptiveCantorCombination (9.9s)
+✔ [3383/3384] Built PoetFormal (9.3s)
+Build completed successfully (3384 jobs).

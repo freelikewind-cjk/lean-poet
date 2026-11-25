@@ -1,0 +1,683 @@
+{
+  "checked_date": "2026-11-11",
+  "scope": "GitHub indexed public Lean code; not exhaustive global absence",
+  "queries": [
+    {
+      "query": "POET language:Lean",
+      "total_count": 41,
+      "incomplete_results": false,
+      "items": [
+        {
+          "path": "Linglib/Fragments/Icelandic/Nouns.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Linglib/Fragments/Icelandic/Nouns.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "Linglib/Fragments/Xhosa/Nouns.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Linglib/Fragments/Xhosa/Nouns.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "Studies/AdamsonAnagnostopoulou2025.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Studies/AdamsonAnagnostopoulou2025.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "Linglib/Data/Examples/Carstens2026.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Linglib/Data/Examples/Carstens2026.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "LeanKohaku/Wallet/Bip39Wordlist.lean",
+          "url": "https://github.com/nconsigny/leanKohaku/blob/f8f691da09723a3df8cbcf17684b43a9bd8d1edb/LeanKohaku/Wallet/Bip39Wordlist.lean",
+          "repo": "nconsigny/leanKohaku"
+        },
+        {
+          "path": "Principia/FirstEdition/Volume1/Introduction/Chapter3/Pages69To78.lean",
+          "url": "https://github.com/l-pommeret/Principia-Mathematica/blob/3fb187a763db7865a46ec9204d33f1f318490a29/Principia/FirstEdition/Volume1/Introduction/Chapter3/Pages69To78.lean",
+          "repo": "l-pommeret/Principia-Mathematica"
+        },
+        {
+          "path": "Linglib/Fragments/Mandarin/Determiners.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Linglib/Fragments/Mandarin/Determiners.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "Studies/TenWolde2023.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Studies/TenWolde2023.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "Studies/Keenan2026.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Studies/Keenan2026.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "Linglib/Data/Examples/Partee2010.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Linglib/Data/Examples/Partee2010.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/Collision.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/Collision.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/TaggedLazyPermutation.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/TaggedLazyPermutation.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/IndependentAnswers.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/IndependentAnswers.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "Linglib/Data/Examples/Traugott2010.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Linglib/Data/Examples/Traugott2010.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/LazyPermutation.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/LazyPermutation.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/Origin.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/Origin.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/Redraw.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/Redraw.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/IndependentOutside.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/IndependentOutside.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/KeyOnly.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/KeyOnly.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/QueryBound.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/QueryBound.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/Programmed.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/Programmed.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/ProgrammedPermutation.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/ProgrammedPermutation.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/Game.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/Game.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/Keyless.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/Keyless.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/ForwardCase.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/ForwardCase.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/Refinement.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/Refinement.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/ForwardSolver.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/ForwardSolver.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/LazyGame.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/LazyGame.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/KeyOnlyBound.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/KeyOnlyBound.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "Linglib/Fragments/Slavic/Russian/Agreement.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Linglib/Fragments/Slavic/Russian/Agreement.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/Conflict.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/Conflict.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/JointGame.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/JointGame.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/InverseCase.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/InverseCase.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/ChosenMessageBound.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/ChosenMessageBound.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/KeylessForger.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/KeylessForger.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "EthLib/Cryptography/Proofs/Secp256k1/Security/DivisionResistance.lean",
+          "url": "https://github.com/ethereum/EthLib/blob/0b78d20a9109bc4acd7aacacdab46fe771ee4ff1/EthLib/Cryptography/Proofs/Secp256k1/Security/DivisionResistance.lean",
+          "repo": "ethereum/EthLib"
+        },
+        {
+          "path": "Linglib/Data/Examples/AlonsoOvalleMoghiseh2025a.lean",
+          "url": "https://github.com/linglib-community/linglib/blob/c2849731bd6fdb3f16fb8820c40ccd74f5c52b19/Linglib/Data/Examples/AlonsoOvalleMoghiseh2025a.lean",
+          "repo": "linglib-community/linglib"
+        },
+        {
+          "path": "05_lean_formalization/InitialAlgebraExecution.lean",
+          "url": "https://github.com/Mega-Therion/Res-Nova/blob/1d63d393acf329a55c0eead608824c0e19a92ca9/05_lean_formalization/InitialAlgebraExecution.lean",
+          "repo": "Mega-Therion/Res-Nova"
+        },
+        {
+          "path": "lean/GTM52/Chapter1/Scratch.lean",
+          "url": "https://github.com/Y-jiji/notebook/blob/a749aa64b63a6973df18bb9894fa1c5e8bc372a5/lean/GTM52/Chapter1/Scratch.lean",
+          "repo": "Y-jiji/notebook"
+        },
+        {
+          "path": "lean/GTM52/Chapter1/Exercise§1.lean",
+          "url": "https://github.com/Y-jiji/notebook/blob/a749aa64b63a6973df18bb9894fa1c5e8bc372a5/lean/GTM52/Chapter1/Exercise§1.lean",
+          "repo": "Y-jiji/notebook"
+        }
+      ]
+    },
+    {
+      "query": "Mincheva language:Lean",
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": []
+    },
+    {
+      "query": "\"principal orthogonal\" language:Lean",
+      "total_count": 4,
+      "incomplete_results": false,
+      "items": [
+        {
+          "path": "TauCeti/Topology/VectorBundle/OrthonormalFrame/Isometry.lean",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/d9fbe7bd6aedb5ed0ffb867836c3ed71aa7d28e5/TauCeti/Topology/VectorBundle/OrthonormalFrame/Isometry.lean",
+          "repo": "TauCetiProject/TauCeti"
+        },
+        {
+          "path": "LeanPool/DavisKahan/DavisKahan/FiniteDimensional/DirectRotation/PrincipalPlanes/Basic.lean",
+          "url": "https://github.com/LeanPool/lean-pool/blob/72e9d0dca1df1a9d9230ae517ce52674328a9b6f/LeanPool/DavisKahan/DavisKahan/FiniteDimensional/DirectRotation/PrincipalPlanes/Basic.lean",
+          "repo": "LeanPool/lean-pool"
+        },
+        {
+          "path": "DavisKahan/FiniteDimensional/DirectRotation/PrincipalPlanes/Basic.lean",
+          "url": "https://github.com/AIQ-Kitware/aiq-dkps-formalization/blob/697b3d2ca6a636e840a2fb917a875abfc33a1a84/DavisKahan/FiniteDimensional/DirectRotation/PrincipalPlanes/Basic.lean",
+          "repo": "AIQ-Kitware/aiq-dkps-formalization"
+        },
+        {
+          "path": "Glauberman/ZStar/ThirdMain/NormalizerFactor.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Glauberman/ZStar/ThirdMain/NormalizerFactor.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        }
+      ]
+    },
+    {
+      "query": "\"factor model\" language:Lean",
+      "total_count": 85,
+      "incomplete_results": false,
+      "items": [
+        {
+          "path": "Theory/GroupTheory/SemidirectOddComplement.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/GroupTheory/SemidirectOddComplement.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "MathFin/Risk/Credit/VasicekIRB.lean",
+          "url": "https://github.com/formal-applied-math/formal-mathfin/blob/406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf/MathFin/Risk/Credit/VasicekIRB.lean",
+          "repo": "formal-applied-math/formal-mathfin"
+        },
+        {
+          "path": "MathFin/Risk/Credit/OneFactorCopula.lean",
+          "url": "https://github.com/formal-applied-math/formal-mathfin/blob/406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf/MathFin/Risk/Credit/OneFactorCopula.lean",
+          "repo": "formal-applied-math/formal-mathfin"
+        },
+        {
+          "path": "MathFin/Models/Forwards/SchwartzOneFactor.lean",
+          "url": "https://github.com/formal-applied-math/formal-mathfin/blob/406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf/MathFin/Models/Forwards/SchwartzOneFactor.lean",
+          "repo": "formal-applied-math/formal-mathfin"
+        },
+        {
+          "path": "MathFin/Risk/Credit/TrancheLoss.lean",
+          "url": "https://github.com/formal-applied-math/formal-mathfin/blob/406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf/MathFin/Risk/Credit/TrancheLoss.lean",
+          "repo": "formal-applied-math/formal-mathfin"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter1/Section03/Embeddings/Source/Three.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter1/Section03/Embeddings/Source/Three.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "Theory/GroupTheory/DihedralCentralProductThree/Marked.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/GroupTheory/DihedralCentralProductThree/Marked.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "MathFin/Choice/Portfolio/Equicorrelation.lean",
+          "url": "https://github.com/formal-applied-math/formal-mathfin/blob/406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf/MathFin/Choice/Portfolio/Equicorrelation.lean",
+          "repo": "formal-applied-math/formal-mathfin"
+        },
+        {
+          "path": "MathFin/Risk/Credit/BernoulliMixture.lean",
+          "url": "https://github.com/formal-applied-math/formal-mathfin/blob/406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf/MathFin/Risk/Credit/BernoulliMixture.lean",
+          "repo": "formal-applied-math/formal-mathfin"
+        },
+        {
+          "path": "MathFin/Probability/Dependence/GaussianCopula.lean",
+          "url": "https://github.com/formal-applied-math/formal-mathfin/blob/406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf/MathFin/Probability/Dependence/GaussianCopula.lean",
+          "repo": "formal-applied-math/formal-mathfin"
+        },
+        {
+          "path": "MathFin/Models/Rates/AffineTermStructurePDE.lean",
+          "url": "https://github.com/formal-applied-math/formal-mathfin/blob/406ddbb248eb1b4ea7dbc3cb010a1d2de820efbf/MathFin/Models/Rates/AffineTermStructurePDE.lean",
+          "repo": "formal-applied-math/formal-mathfin"
+        },
+        {
+          "path": "bench/tritonbench_g/chunk_retention_ops/Proofs/KernelNativeBackward.lean",
+          "url": "https://github.com/VeriInfra-Lab/VeriTile/blob/84e769e4c1de259841925d867b5b3bec916eb77c/bench/tritonbench_g/chunk_retention_ops/Proofs/KernelNativeBackward.lean",
+          "repo": "VeriInfra-Lab/VeriTile"
+        },
+        {
+          "path": "Theory/Representation/QuadraticFourGroup/CubicSections.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/Representation/QuadraticFourGroup/CubicSections.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "EpsilonEridani/QFT/QCD/Basic.lean",
+          "url": "https://github.com/eic/EpsilonEridani/blob/8e4de750a56dd79ceb5b522fc400d18fec687a0e/EpsilonEridani/QFT/QCD/Basic.lean",
+          "repo": "eic/EpsilonEridani"
+        },
+        {
+          "path": "Theory/SpecificGroups/DihedralProduct/CentralEnlargementModel.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/SpecificGroups/DihedralProduct/CentralEnlargementModel.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "Theory/Representation/QuadraticFourGroup/CubicSections/SectionReduction.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/Representation/QuadraticFourGroup/CubicSections/SectionReduction.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterB/Section01/SolvableStructure/Glauberman.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterB/Section01/SolvableStructure/Glauberman.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "runs/defs1/samples/formal-frontier/formal-frontier-0393.lean",
+          "url": "https://github.com/RemyDegenne/lean-quality-indicators/blob/09c11a92a869045066fc003517031e96534b5d89/runs/defs1/samples/formal-frontier/formal-frontier-0393.lean",
+          "repo": "RemyDegenne/lean-quality-indicators"
+        },
+        {
+          "path": "Challenge/Basic.lean",
+          "url": "https://github.com/AxiomMath/PrincipalComponentError/blob/ac419e26b93ef95e3ef9826f29344540be25f6a5/Challenge/Basic.lean",
+          "repo": "AxiomMath/PrincipalComponentError"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter7/NormalizedSource/DoubledBinaryThompsonEscape.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter7/NormalizedSource/DoubledBinaryThompsonEscape.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "ProfiniteGroups/PrimewisePadicQuotients.lean",
+          "url": "https://github.com/FormalFrontier/profinite-groups/blob/bf258c54ddbe2b2e96f59e1965e55688279b872f/ProfiniteGroups/PrimewisePadicQuotients.lean",
+          "repo": "FormalFrontier/profinite-groups"
+        },
+        {
+          "path": "Theory/Representation/QuadraticFourGroup/CubicSections/SectionReduction/Transport.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/Representation/QuadraticFourGroup/CubicSections/SectionReduction/Transport.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "PCError/Defs/TheFactorModelAndItsDerivedMatrices.lean",
+          "url": "https://github.com/AxiomMath/PrincipalComponentError/blob/ac419e26b93ef95e3ef9826f29344540be25f6a5/PCError/Defs/TheFactorModelAndItsDerivedMatrices.lean",
+          "repo": "AxiomMath/PrincipalComponentError"
+        },
+        {
+          "path": "Theory/Representation/QuadraticFourGroup/CubicSections/SectionReduction/ImageHypotheses.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/Representation/QuadraticFourGroup/CubicSections/SectionReduction/ImageHypotheses.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "ReasLib/Algebra/Module/PrincipalParts/Diagonal.lean",
+          "url": "https://github.com/optpku/stacks/blob/e2299cf97f975b08e7b5b59202ed00adc80ff6b7/ReasLib/Algebra/Module/PrincipalParts/Diagonal.lean",
+          "repo": "optpku/stacks"
+        },
+        {
+          "path": "Colib/RingTheory/Polynomial/FactorMultiplicity.lean",
+          "url": "https://github.com/kangxyz/colib/blob/f376b384a6abaf5aee59a02ba036d09192b83a05/Colib/RingTheory/Polynomial/FactorMultiplicity.lean",
+          "repo": "kangxyz/colib"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter13/Section04/FixedCoreSource/Solvable/LocalProduct/LargerKernel.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter13/Section04/FixedCoreSource/Solvable/LocalProduct/LargerKernel.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "Theory/Representation/QuadraticFourGroup/CubicSections/SectionReduction/KernelMarking.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/Representation/QuadraticFourGroup/CubicSections/SectionReduction/KernelMarking.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "EpsilonEridani/QFT/Factorization/Evolution/QCDCore.lean",
+          "url": "https://github.com/eic/EpsilonEridani/blob/8e4de750a56dd79ceb5b522fc400d18fec687a0e/EpsilonEridani/QFT/Factorization/Evolution/QCDCore.lean",
+          "repo": "eic/EpsilonEridani"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter13/Section08/LocalAnalysis/TransvectionModules/Recognition/Solvable/OneFactor/MovedSpace.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter13/Section08/LocalAnalysis/TransvectionModules/Recognition/Solvable/OneFactor/MovedSpace.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterF/Section01/SourceRecognition/FongSeitzBinary/GenericOddSinglePerfectFactor.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterF/Section01/SourceRecognition/FongSeitzBinary/GenericOddSinglePerfectFactor.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CKSD/LinearModels/FactorAnalysis.lean",
+          "url": "https://github.com/bjbraams/lean-CKSD/blob/e1ef25e9cd755a1dd65136cfc8c2e302864b350d/CKSD/LinearModels/FactorAnalysis.lean",
+          "repo": "bjbraams/lean-CKSD"
+        },
+        {
+          "path": "formalization/stopping-bound/source-answer/SourceQuestionAnswer.lean",
+          "url": "https://github.com/alectionary/vibe-math/blob/95eec534885bee45fb0b89813d974531aaaa8384/formalization/stopping-bound/source-answer/SourceQuestionAnswer.lean",
+          "repo": "alectionary/vibe-math"
+        },
+        {
+          "path": "LeanCanny/Algebra/IntegralCriticalFlatActualRawRelativeEntry.lean",
+          "url": "https://github.com/edemaine/lean-canny/blob/de4546002e0f30b1ff865afe47337df33e778a0c/LeanCanny/Algebra/IntegralCriticalFlatActualRawRelativeEntry.lean",
+          "repo": "edemaine/lean-canny"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter6/SourceReduction/RankOneModuleRecognitionNaturalGeometryInvariantCover.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter6/SourceReduction/RankOneModuleRecognitionNaturalGeometryInvariantCover.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter16/Section01To02/CounterexampleGeometry/StrongClosure/GlobalClosure/ContraryFusion/IntersectionBounds.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter16/Section01To02/CounterexampleGeometry/StrongClosure/GlobalClosure/ContraryFusion/IntersectionBounds.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterB/Section05/GeneralClassification/SourceInduction/ExceptionalExtension/Geometry.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterB/Section05/GeneralClassification/SourceInduction/ExceptionalExtension/Geometry.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "Colib/RingTheory/KTheory/MilnorK/Norm/SeparableScalarFactors.lean",
+          "url": "https://github.com/kangxyz/colib/blob/f376b384a6abaf5aee59a02ba036d09192b83a05/Colib/RingTheory/KTheory/MilnorK/Norm/SeparableScalarFactors.lean",
+          "repo": "kangxyz/colib"
+        },
+        {
+          "path": "TauCeti/Geometry/Manifold/IsManifold/Pi.lean",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/d9fbe7bd6aedb5ed0ffb867836c3ed71aa7d28e5/TauCeti/Geometry/Manifold/IsManifold/Pi.lean",
+          "repo": "TauCetiProject/TauCeti"
+        },
+        {
+          "path": "lean/Finsler/Loop/FirstFactorSimplicialTimeModelComparison.lean",
+          "url": "https://github.com/KitaKen1/reversible-finsler-spheres/blob/154ce6831905e454b8d82872aafc158f83fd265c/lean/Finsler/Loop/FirstFactorSimplicialTimeModelComparison.lean",
+          "repo": "KitaKen1/reversible-finsler-spheres"
+        },
+        {
+          "path": "Colib/RingTheory/KTheory/MilnorK/Norm/ScalarFactorBaseChange.lean",
+          "url": "https://github.com/kangxyz/colib/blob/f376b384a6abaf5aee59a02ba036d09192b83a05/Colib/RingTheory/KTheory/MilnorK/Norm/ScalarFactorBaseChange.lean",
+          "repo": "kangxyz/colib"
+        },
+        {
+          "path": "src/Transformer/Grokking/CircuitEfficiency/SectionC_PhysicalGain.lean",
+          "url": "https://github.com/fxeqxmulfx/transformer/blob/1837a073ca27c819957ea7f623040291a7c0a951/src/Transformer/Grokking/CircuitEfficiency/SectionC_PhysicalGain.lean",
+          "repo": "fxeqxmulfx/transformer"
+        },
+        {
+          "path": "Quillen/AlgebraicGeometry/PerfectComplexes/BoundedFlat/BassH0SourceNode.lean",
+          "url": "https://github.com/kangxyz/quillen-k-theory/blob/c561118b7795eb9780be9ed391c3251d6a4d0afd/Quillen/AlgebraicGeometry/PerfectComplexes/BoundedFlat/BassH0SourceNode.lean",
+          "repo": "kangxyz/quillen-k-theory"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter13/Section08/LocalAnalysis/TransvectionModules/Recognition/Component/RecognitionStep/G64Specialization.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter13/Section08/LocalAnalysis/TransvectionModules/Recognition/Component/RecognitionStep/G64Specialization.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter16/Section04To05/OuterResidual/M22Shadow.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter16/Section04To05/OuterResidual/M22Shadow.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "leanWithoutComparator/Finsler/Loop/FirstFactorSimplicialTimeModelComparison.lean",
+          "url": "https://github.com/KitaKen1/reversible-finsler-spheres/blob/154ce6831905e454b8d82872aafc158f83fd265c/leanWithoutComparator/Finsler/Loop/FirstFactorSimplicialTimeModelComparison.lean",
+          "repo": "KitaKen1/reversible-finsler-spheres"
+        },
+        {
+          "path": "SerrePositivity/HomologicalAlgebra/DerivedBaseChangeAugmentationComparison.lean",
+          "url": "https://github.com/unaoya/SerrePositivity/blob/f3fcefe8eb65188e2bdd6836e8bef7c7afa5c9ab/SerrePositivity/HomologicalAlgebra/DerivedBaseChangeAugmentationComparison.lean",
+          "repo": "unaoya/SerrePositivity"
+        },
+        {
+          "path": "Theory/GroupTheory/SymmetricNormalQuotients.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/Theory/GroupTheory/SymmetricNormalQuotients.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter16/Section01To02/CounterexampleGeometry/StrongClosure/GlobalClosure/ContraryFusion/DiagonalConstruction/Choice/Four.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter16/Section01To02/CounterexampleGeometry/StrongClosure/GlobalClosure/ContraryFusion/DiagonalConstruction/Choice/Four.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Recovery.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Recovery.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Round/Success.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Round/Success.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Machine/Solves.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Machine/Solves.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Machine/Success.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Machine/Success.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Machine/Real/Solves.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Machine/Real/Solves.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter11/ChosenNaturalSource/Closure/Amalgam/Chief/Models/Orders.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter11/ChosenNaturalSource/Closure/Amalgam/Chief/Models/Orders.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Machine/Real/Success.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Machine/Real/Success.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterG/Section09/TwoComponents/FactorReduction.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterG/Section09/TwoComponents/FactorReduction.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter7/NormalizedSource/DoubledBinaryFactorPlanes.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter7/NormalizedSource/DoubledBinaryFactorPlanes.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/EkeraHastadStyle/StoreMachine/Retry/Native/Cycle/Batch.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/EkeraHastadStyle/StoreMachine/Retry/Native/Cycle/Batch.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "scripts/QuasiRHCalibratedMatchingAudit.lean",
+          "url": "https://github.com/dbsanfte/RiemannGaussian/blob/f5fd3ddb407972f9ca65298fbe9be3225fe06635/scripts/QuasiRHCalibratedMatchingAudit.lean",
+          "repo": "dbsanfte/RiemannGaussian"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterG/Section06/SourceClassification/PairedFiveWreathAction.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterG/Section06/SourceClassification/PairedFiveWreathAction.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterB/Section05/GeneralClassification/SourceInduction/FactorPermutation.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterB/Section05/GeneralClassification/SourceInduction/FactorPermutation.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterB/Section05/GeneralClassification/SourceInduction/ComponentCenters.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterB/Section05/GeneralClassification/SourceInduction/ComponentCenters.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Sound.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Sound.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Round/Protocol.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/ShorStyle/Source/Declared/Runtime/Round/Protocol.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterB/Section05/GeneralClassification/SourceInduction/ComponentSeparation.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterB/Section05/GeneralClassification/SourceInduction/ComponentSeparation.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "QuantumAlg/Algorithms/Factoring/EkeraHastadStyle/Sampling/Batch/Success/Fixed.lean",
+          "url": "https://github.com/QudeLeap/Lean-QuantumAlg/blob/971dc8be8a153a116b6d7cd748f984d545861b00/QuantumAlg/Algorithms/Factoring/EkeraHastadStyle/Sampling/Batch/Success/Fixed.lean",
+          "repo": "QudeLeap/Lean-QuantumAlg"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter14/Section06/SourceSuitableChoice/OddNormalizer/Quintic/ModuleGeometry/ExchangedSource.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter14/Section06/SourceSuitableChoice/OddNormalizer/Quintic/ModuleGeometry/ExchangedSource.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter15/Section03/TerminalRecognition/Cases/Intersection/LowRows/ExtraspecialFFComparison.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter15/Section03/TerminalRecognition/Cases/Intersection/LowRows/ExtraspecialFFComparison.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter14/Section06/SourceSuitableChoice/OddNormalizer/Quintic/ModuleGeometry/ResidualSource.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter14/Section06/SourceSuitableChoice/OddNormalizer/Quintic/ModuleGeometry/ResidualSource.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter14/Section06/SourceSuitableChoice/OddNormalizer/Quintic/ModuleGeometry/ResidualSylow.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter14/Section06/SourceSuitableChoice/OddNormalizer/Quintic/ModuleGeometry/ResidualSylow.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter14/Section06/SourceSuitableChoice/OddNormalizer/Quintic/SourceComponent/NaturalBorelAction.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter14/Section06/SourceSuitableChoice/OddNormalizer/Quintic/SourceComponent/NaturalBorelAction.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter13/Section08/LocalAnalysis/Components/Suzuki/NaturalSections/RatioRecognition/ModelComparisons.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter13/Section08/LocalAnalysis/Components/Suzuki/NaturalSections/RatioRecognition/ModelComparisons.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter15/Section03/CharacteristicTwo/ComponentExtraction/StarSelection/QuotientSelection/ProductBranches.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter15/Section03/CharacteristicTwo/ComponentExtraction/StarSelection/QuotientSelection/ProductBranches.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter16/Section01To02/CounterexampleGeometry/StrongClosure/GlobalClosure/ContraryFusion/DiagonalConstruction.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter16/Section01To02/CounterexampleGeometry/StrongClosure/GlobalClosure/ContraryFusion/DiagonalConstruction.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter15/Section03/FusionCore/ExtraspecialElimination/ContainedOffenderRoute/ComponentExistence/ProductComponents.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter15/Section03/FusionCore/ExtraspecialElimination/ContainedOffenderRoute/ComponentExistence/ProductComponents.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "HexMvGcd/Brown.lean",
+          "url": "https://github.com/kim-em/hex-dev/blob/235dbd798ed3953588e3eb0e36fe9cd4b82fc7a7/HexMvGcd/Brown.lean",
+          "repo": "kim-em/hex-dev"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/CoreFactors/Early/Orbit/Source/HatIdentity/Descent.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/CoreFactors/Early/Orbit/Source/HatIdentity/Descent.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/PathCentrality/RegularPaths/CommutatorPropagation/Neighbor.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/PathCentrality/RegularPaths/CommutatorPropagation/Neighbor.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter13/Section06/CentralizerReduction/ComponentElimination/SourceTransferFields/RankOneBorel/BorelGeometry/Placement/SourceImage/Factors/ModelSeeds.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter13/Section06/CentralizerReduction/ComponentElimination/SourceTransferFields/RankOneBorel/BorelGeometry/Placement/SourceImage/Factors/ModelSeeds.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/Chapter13/Section06/CentralizerReduction/ComponentElimination/SourceTransferFields/RankOneBorel/BorelGeometry/Placement/SourceImage/Factors.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/Chapter13/Section06/CentralizerReduction/ComponentElimination/SourceTransferFields/RankOneBorel/BorelGeometry/Placement/SourceImage/Factors.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/CoreFactors/Early/Orbit/Source/HatIdentity/Third/Endpoint.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/CoreFactors/Early/Orbit/Source/HatIdentity/Third/Endpoint.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/CoreFactors/Higher/Quotients/SecondLayer/Recognition/Dynamics.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/CoreFactors/Higher/Quotients/SecondLayer/Recognition/Dynamics.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/CoreFactors/Higher/Quotients/SecondLayer/Recognition/Dynamics/Delta.lean",
+          "url": "https://github.com/Qiuzhen-CFSG/CFSG/blob/0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7/CFSG/Quasithin/ChapterC/Section01/RankTwo/Classification/BinaryCoreBound/MS93/DistanceEight/CoreFactors/Higher/Quotients/SecondLayer/Recognition/Dynamics/Delta.lean",
+          "repo": "Qiuzhen-CFSG/CFSG"
+        },
+        {
+          "path": "DFR/Auto/Twisted/TheModelFormAndItsLocalization/TheModelFormAndItsLocalization.lean",
+          "url": "https://github.com/roos-j/lean-dfr/blob/ae7ca1ad73ec28df0d92641b573f792bd4d6c7de/DFR/Auto/Twisted/TheModelFormAndItsLocalization/TheModelFormAndItsLocalization.lean",
+          "repo": "roos-j/lean-dfr"
+        }
+      ]
+    }
+  ]
+}

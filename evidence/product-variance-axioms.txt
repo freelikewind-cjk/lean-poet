@@ -1,0 +1,109 @@
+'PoetFormal.FactorSourceParameters.residualFourth_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_product_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_product_variance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_product_variance_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.residualFourthError_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_sample_fourth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_fourth_products_uniform_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.residual_fourth_error_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.empiricalProductVariance_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.empiricalProductVariance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.three_sum_fourth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.product_square_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.empirical_fourth_product_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.square_error_of_bounded_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedProductVariance_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_variance_error_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_variance_error_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.residualSampleCovariance_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.empiricalProductVariance_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedProductVariance_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedProductVarianceError_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_variance_error_event_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_variance_band_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_variance_error_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_variance_band_failure_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_variance_band_probability_tendsto_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.sqrt_band_of_variance_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedAdaptiveThreshold_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedAdaptiveThreshold_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_adaptive_threshold_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_adaptive_threshold_band_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_standard_deviation_band_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_product_standard_deviation_A2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_adaptive_threshold_band_probability_tendsto_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.offDiagonalThreshold_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.offDiagonalThreshold_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.offDiagonalThreshold_margin_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.offDiagonalThreshold_margin_opNorm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.residualSampleCovariance_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.empiricalProductVariance_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.offDiagonalThreshold_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.hardThreshold_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedThresholdedResidualCovariance_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedThresholdedResidualCovariance_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedAdaptiveThreshold_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_thresholded_covariance_opNorm_on_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProductVarianceExample.empirical_variance_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductVarianceExample.signed_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductVarianceExample.empty_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductVarianceExample.singleton_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductVarianceExample.actual_fourth_product_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductVarianceExample.nondegenerate_population_product_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProductVarianceExample.signs_have_degenerate_diagonal_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProductVarianceExample.standard_deviation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductVarianceExample.diagonal_retained_and_threshold_equality_removed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProductVarianceExample.actual_off_diagonal_operator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

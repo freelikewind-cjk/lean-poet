@@ -1,0 +1,72 @@
+{
+  "verified_at": "2026-11-11T02:24:39.5996976+08:00",
+  "baseline_commit": "a312b988d9b4c1b786627467b08c1a060e36f011",
+  "scope": "Actual POET count selector, original penalties, and source-derived underfit loss-gap failure tending to zero",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3442,
+  "audit_exit_code": 0,
+  "axiom_checks": 35,
+  "core_theorem_checks": 25,
+  "example_checks": 10,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "unchanged_old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "actual_PCA_residual_loss": true,
+  "explicit_smallest_tie_rule": true,
+  "zero_loss_extension_explicit": true,
+  "positive_loss_log_criterion_equivalence": true,
+  "original_IC1_IC2_joint_growth_conditions_proved": true,
+  "selection_loss_events_bounded_from_source": false,
+  "random_selected_K_consistency": false,
+  "full_milestones": false,
+  "global_firstness": false,
+  "source_issue": "Bai-Ng author erratum repairs Lemma 4 under stronger sufficient structures; applicability under original POET assumptions remains to prove",
+  "pin_checks_passed": true,
+  "upstream_tracked_sources_clean": true,
+  "new_source_hashes": [
+    {
+      "path": "PoetFormal/FactorSelection.lean",
+      "sha256": "B90FC65F8A9564E95975700C6DDE4581D20BB5768F01461C51CF69DCCD906B11"
+    },
+    {
+      "path": "PoetFormal/FactorSelectionBounds.lean",
+      "sha256": "77F70A5A07BF705800CAE2387A42059C58430A8F09EE5EA2FBC5C47B81919A98"
+    },
+    {
+      "path": "PoetFormal/FactorSelectionTail.lean",
+      "sha256": "49A4F227C62E2E4A67917F1E8EE06F976184EB40E7EF7E436AF9C60787DA66AC"
+    },
+    {
+      "path": "PoetFormal/FactorSelectionPenalty.lean",
+      "sha256": "E30F6FA9A98BEC2261ECD2C7BE15F2E2B3603FB8FBD59B7DE73BC3313B040D54"
+    },
+    {
+      "path": "PoetFormal/FactorSelectionUnderfit.lean",
+      "sha256": "9241848F82D821FEE90B40066A7EBB6E208AF5772C32D17D1CFF11966A2BF8E0"
+    },
+    {
+      "path": "Audit/FactorSelection.lean",
+      "sha256": "71F68E85E31C47D3A5920B2DE25EFDC08817B7BE932D134BED93A629D9949265"
+    }
+  ],
+  "source_pdf_hashes": [
+    {
+      "Path": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-07\\https-chatgpt-com-share-6aef0db8-5d24\\work\\papers\\bai-ng-2002.pdf",
+      "Hash": "FD2E0C8A1ECF78829A8343B03C31672B140489C819DCB006F9B7C0729878DD01"
+    },
+    {
+      "Path": "C:\\Users\\lenovo\\Documents\\Codex\\2026-11-07\\https-chatgpt-com-share-6aef0db8-5d24\\work\\papers\\bai-ng-2002-errata.pdf",
+      "Hash": "6F67C1885C310E2A0ABD5958DB62607B754751441095381CE7944FD98A17A081"
+    }
+  ],
+  "underfit_loss_gap_source_tail": true,
+  "underfit_loss_gap_failure_tends_to_zero": true,
+  "overfit_control_proved": false
+}

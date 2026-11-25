@@ -1,0 +1,100 @@
+structure PoetFormal.ThresholdRule (s : ℝ → ℝ → ℝ) : Prop
+number of parameters: 1
+fields:
+  PoetFormal.ThresholdRule.zero_of_le : ∀ {l z : ℝ}, 0 ≤ l → |z| ≤ l → s l z = 0
+  PoetFormal.ThresholdRule.deviation : ∀ {l z : ℝ}, 0 ≤ l → |s l z - z| ≤ l
+constructor:
+  PoetFormal.ThresholdRule.mk {s : ℝ → ℝ → ℝ} (zero_of_le : ∀ {l z : ℝ}, 0 ≤ l → |z| ≤ l → s l z = 0)
+    (deviation : ∀ {l z : ℝ}, 0 ≤ l → |s l z - z| ≤ l) : PoetFormal.ThresholdRule s
+structure PoetFormal.StableThresholdRule (s : ℝ → ℝ → ℝ) (c : ℝ) : Prop
+number of parameters: 2
+parents:
+  PoetFormal.StableThresholdRule.toThresholdRule : PoetFormal.ThresholdRule s
+fields:
+  PoetFormal.ThresholdRule.zero_of_le : ∀ {l z : ℝ}, 0 ≤ l → |z| ≤ l → s l z = 0
+  PoetFormal.ThresholdRule.deviation : ∀ {l z : ℝ}, 0 ≤ l → |s l z - z| ≤ l
+  PoetFormal.StableThresholdRule.c_nonneg : 0 ≤ c
+  PoetFormal.StableThresholdRule.stable : ∀ {l z a : ℝ}, 0 ≤ l → |z - a| ≤ l → |s l z| ≤ c * |a|
+constructor:
+  PoetFormal.StableThresholdRule.mk {s : ℝ → ℝ → ℝ} {c : ℝ} (toThresholdRule : PoetFormal.ThresholdRule s)
+    (c_nonneg : 0 ≤ c) (stable : ∀ {l z a : ℝ}, 0 ≤ l → |z - a| ≤ l → |s l z| ≤ c * |a|) :
+    PoetFormal.StableThresholdRule s c
+field notation resolution order:
+  PoetFormal.StableThresholdRule, PoetFormal.ThresholdRule
+def PoetFormal.thresholdMatrix.{u_1} : {ι : Type u_1} → (ℝ → ℝ → ℝ) → Matrix ι ι ℝ → Matrix ι ι ℝ → Matrix ι ι ℝ :=
+fun {ι} s L Z i j => s (L i j) (Z i j)
+def PoetFormal.thresholdKeepDiagonal.{u_1} : {ι : Type u_1} →
+  [DecidableEq ι] → (ℝ → ℝ → ℝ) → Matrix ι ι ℝ → Matrix ι ι ℝ → Matrix ι ι ℝ :=
+fun {ι} [DecidableEq ι] s L Z i j => if i = j then Z i j else PoetFormal.thresholdMatrix s L Z i j
+def PoetFormal.Coercive.{u_1} : {ι : Type u_1} → [Fintype ι] → [DecidableEq ι] → Matrix ι ι ℝ → ℝ → Prop :=
+fun {ι} [Fintype ι] [DecidableEq ι] A κ =>
+  ∀ (x : EuclideanSpace ℝ ι), κ * ‖x‖ ^ 2 ≤ inner ℝ x ((PoetFormal.matrixOperator A) x)
+def PoetFormal.empiricalMoment : {T : ℕ} → (Fin T → ℝ) → (Fin T → ℝ) → ℝ :=
+fun {T} f g => (∑ t, f t * g t) / ↑T
+PoetFormal.hardThreshold_rule : PoetFormal.ThresholdRule PoetFormal.hardThreshold
+'PoetFormal.hardThreshold_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.softThreshold_rule : PoetFormal.StableThresholdRule PoetFormal.softThreshold 1
+'PoetFormal.softThreshold_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.threshold_exact_row_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {s : ℝ → ℝ → ℝ}
+  (hs : PoetFormal.ThresholdRule s) (A Z L : Matrix ι ι ℝ) (i : ι) {Λ : ℝ} {k : ℕ} (hΛ : 0 ≤ Λ)
+  (hL : ∀ (j : ι), 0 ≤ L i j) (hLU : ∀ (j : ι), L i j ≤ Λ) (he : ∀ (j : ι), |Z i j - A i j| ≤ L i j)
+  (hk : {j | A i j ≠ 0}.card ≤ k) : ∑ j, |PoetFormal.thresholdMatrix s L Z i j - A i j| ≤ 2 * ↑k * Λ
+'PoetFormal.threshold_exact_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.threshold_weighted_row_bound.{u_1} {ι : Type u_1} [Fintype ι] {s : ℝ → ℝ → ℝ} {c q : ℝ}
+  (hs : PoetFormal.StableThresholdRule s c) (A Z L : Matrix ι ι ℝ) (i : ι) (hL : ∀ (j : ι), 0 ≤ L i j)
+  (he : ∀ (j : ι), |Z i j - A i j| ≤ L i j) (hq0 : 0 < q) (hq1 : q < 1) :
+  ∑ j, |PoetFormal.thresholdMatrix s L Z i j - A i j| ≤ max (c + 1) 2 * ∑ j, L i j ^ (1 - q) * |A i j| ^ q
+'PoetFormal.threshold_weighted_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.threshold_margin_row_bound.{u_1} {ι : Type u_1} [Fintype ι] {s : ℝ → ℝ → ℝ} {q : ℝ}
+  (hs : PoetFormal.ThresholdRule s) (A Z L : Matrix ι ι ℝ) (i : ι) (hL : ∀ (j : ι), 0 ≤ L i j)
+  (he : ∀ (j : ι), |Z i j - A i j| ≤ L i j / 2) (hq0 : 0 < q) (hq1 : q < 1) :
+  ∑ j, |PoetFormal.thresholdMatrix s L Z i j - A i j| ≤ 3 * ∑ j, L i j ^ (1 - q) * |A i j| ^ q
+'PoetFormal.threshold_margin_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.matrix_opNorm_le_of_row_col_bounds.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (A : Matrix ι ι ℝ)
+  {C : ℝ} (hC : 0 ≤ C) (hr : ∀ (i : ι), ∑ j, |A i j| ≤ C) (hc : ∀ (j : ι), ∑ i, |A i j| ≤ C) : ‖A‖ ≤ C
+'PoetFormal.matrix_opNorm_le_of_row_col_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.threshold_opNorm_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {s : ℝ → ℝ → ℝ} {c q Λ m : ℝ}
+  (hs : PoetFormal.StableThresholdRule s c) (A Z L : Matrix ι ι ℝ) (hA : ∀ (i j : ι), A i j = A j i)
+  (hZ : ∀ (i j : ι), Z i j = Z j i) (hLs : ∀ (i j : ι), L i j = L j i) (hΛ : 0 ≤ Λ) (hm0 : 0 ≤ m)
+  (hL : ∀ (i j : ι), 0 ≤ L i j) (hLU : ∀ (i j : ι), L i j ≤ Λ) (he : ∀ (i j : ι), |Z i j - A i j| ≤ L i j) (hq0 : 0 < q)
+  (hq1 : q < 1) (hm : ∀ (i : ι), ∑ j, |A i j| ^ q ≤ m) :
+  ‖PoetFormal.thresholdMatrix s L Z - A‖ ≤ max (c + 1) 2 * (Λ ^ (1 - q) * m)
+'PoetFormal.threshold_opNorm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.threshold_margin_opNorm_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {s : ℝ → ℝ → ℝ} {q Λ m : ℝ}
+  (hs : PoetFormal.ThresholdRule s) (A Z L : Matrix ι ι ℝ) (hA : ∀ (i j : ι), A i j = A j i)
+  (hZ : ∀ (i j : ι), Z i j = Z j i) (hLs : ∀ (i j : ι), L i j = L j i) (hΛ : 0 ≤ Λ) (hm0 : 0 ≤ m)
+  (hL : ∀ (i j : ι), 0 ≤ L i j) (hLU : ∀ (i j : ι), L i j ≤ Λ) (he : ∀ (i j : ι), |Z i j - A i j| ≤ L i j / 2)
+  (hq0 : 0 < q) (hq1 : q < 1) (hm : ∀ (i : ι), ∑ j, |A i j| ^ q ≤ m) :
+  ‖PoetFormal.thresholdMatrix s L Z - A‖ ≤ 3 * (Λ ^ (1 - q) * m)
+'PoetFormal.threshold_margin_opNorm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.threshold_exact_opNorm_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {s : ℝ → ℝ → ℝ} {Λ : ℝ} {k : ℕ}
+  (hs : PoetFormal.ThresholdRule s) (A Z L : Matrix ι ι ℝ) (hA : ∀ (i j : ι), A i j = A j i)
+  (hZ : ∀ (i j : ι), Z i j = Z j i) (hLs : ∀ (i j : ι), L i j = L j i) (hΛ : 0 ≤ Λ) (hL : ∀ (i j : ι), 0 ≤ L i j)
+  (hLU : ∀ (i j : ι), L i j ≤ Λ) (he : ∀ (i j : ι), |Z i j - A i j| ≤ L i j)
+  (hk : ∀ (i : ι), {j | A i j ≠ 0}.card ≤ k) : ‖PoetFormal.thresholdMatrix s L Z - A‖ ≤ 2 * ↑k * Λ
+'PoetFormal.threshold_exact_opNorm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.keepDiagonal_margin_opNorm_bound.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {s : ℝ → ℝ → ℝ}
+  {q Λ m d : ℝ} (hs : PoetFormal.ThresholdRule s) (A Z L : Matrix ι ι ℝ) (hA : ∀ (i j : ι), A i j = A j i)
+  (hZ : ∀ (i j : ι), Z i j = Z j i) (hLs : ∀ (i j : ι), L i j = L j i) (hΛ : 0 ≤ Λ) (hm0 : 0 ≤ m) (hd0 : 0 ≤ d)
+  (hL : ∀ (i j : ι), 0 ≤ L i j) (hLU : ∀ (i j : ι), L i j ≤ Λ) (he : ∀ (i j : ι), |Z i j - A i j| ≤ L i j / 2)
+  (hd : ∀ (i : ι), |Z i i - A i i| ≤ d) (hq0 : 0 < q) (hq1 : q < 1) (hm : ∀ (i : ι), ∑ j, |A i j| ^ q ≤ m) :
+  ‖PoetFormal.thresholdKeepDiagonal s L Z - A‖ ≤ 3 * (Λ ^ (1 - q) * m) + d
+'PoetFormal.keepDiagonal_margin_opNorm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.inverse_stability.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {A B : Matrix ι ι ℝ} {κ ε : ℝ}
+  (hA : A.IsHermitian) (hB : B.IsHermitian) (hκ : 0 < κ) (hε : 0 ≤ ε) (hsmall : ε < κ) (hc : PoetFormal.Coercive A κ)
+  (he : ‖B - A‖ ≤ ε) : A.PosDef ∧ B.PosDef ∧ IsUnit A ∧ IsUnit B ∧ ‖B⁻¹ - A⁻¹‖ ≤ ε / (κ * (κ - ε))
+'PoetFormal.inverse_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.residual_secondMoment_bound {T : ℕ} (hT : 0 < T) (ui uj ei ej : Fin T → ℝ) {U E : ℝ} (hU : 0 ≤ U)
+  (hE : 0 ≤ E) (hui : (∑ t, ui t ^ 2) / ↑T ≤ U) (huj : (∑ t, uj t ^ 2) / ↑T ≤ U) (hei : (∑ t, ei t ^ 2) / ↑T ≤ E)
+  (hej : (∑ t, ej t ^ 2) / ↑T ≤ E) :
+  |PoetFormal.empiricalMoment (ui + ei) (uj + ej) - PoetFormal.empiricalMoment ui uj| ≤ 2 * √(U * E) + E
+'PoetFormal.residual_secondMoment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoetFormal.threshold_margin_failure_measure_le.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω] [Fintype ι]
+  [DecidableEq ι] (μ : MeasureTheory.Measure Ω) {s : ℝ → ℝ → ℝ} {q Λ m : ℝ} (hs : PoetFormal.ThresholdRule s)
+  (A : Matrix ι ι ℝ) (Z L : Ω → Matrix ι ι ℝ) (hA : ∀ (i j : ι), A i j = A j i)
+  (hZ : ∀ (ω : Ω) (i j : ι), Z ω i j = Z ω j i) (hLs : ∀ (ω : Ω) (i j : ι), L ω i j = L ω j i) (hΛ : 0 ≤ Λ)
+  (hm0 : 0 ≤ m) (hL : ∀ (ω : Ω) (i j : ι), 0 ≤ L ω i j) (hLU : ∀ (ω : Ω) (i j : ι), L ω i j ≤ Λ) (hq0 : 0 < q)
+  (hq1 : q < 1) (hm : ∀ (i : ι), ∑ j, |A i j| ^ q ≤ m) :
+  μ {ω | 3 * (Λ ^ (1 - q) * m) < ‖PoetFormal.thresholdMatrix s (L ω) (Z ω) - A‖} ≤
+    μ {ω | ∃ i j, L ω i j / 2 < |Z ω i j - A i j|}
+'PoetFormal.threshold_margin_failure_measure_le' depends on axioms: [propext, Classical.choice, Quot.sound]

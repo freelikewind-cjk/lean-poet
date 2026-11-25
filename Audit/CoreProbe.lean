@@ -1,0 +1,35 @@
+import PoetFormal
+
+#print PoetFormal.ThresholdRule
+#print PoetFormal.StableThresholdRule
+#print PoetFormal.thresholdMatrix
+#print PoetFormal.thresholdKeepDiagonal
+#print PoetFormal.Coercive
+#print PoetFormal.empiricalMoment
+
+#check PoetFormal.hardThreshold_rule
+#print axioms PoetFormal.hardThreshold_rule
+#check PoetFormal.softThreshold_rule
+#print axioms PoetFormal.softThreshold_rule
+#check PoetFormal.threshold_exact_row_bound
+#print axioms PoetFormal.threshold_exact_row_bound
+#check PoetFormal.threshold_weighted_row_bound
+#print axioms PoetFormal.threshold_weighted_row_bound
+#check PoetFormal.threshold_margin_row_bound
+#print axioms PoetFormal.threshold_margin_row_bound
+#check PoetFormal.matrix_opNorm_le_of_row_col_bounds
+#print axioms PoetFormal.matrix_opNorm_le_of_row_col_bounds
+#check PoetFormal.threshold_opNorm_bound
+#print axioms PoetFormal.threshold_opNorm_bound
+#check PoetFormal.threshold_margin_opNorm_bound
+#print axioms PoetFormal.threshold_margin_opNorm_bound
+#check PoetFormal.threshold_exact_opNorm_bound
+#print axioms PoetFormal.threshold_exact_opNorm_bound
+#check PoetFormal.keepDiagonal_margin_opNorm_bound
+#print axioms PoetFormal.keepDiagonal_margin_opNorm_bound
+#check PoetFormal.inverse_stability
+#print axioms PoetFormal.inverse_stability
+#check PoetFormal.residual_secondMoment_bound
+#print axioms PoetFormal.residual_secondMoment_bound
+#check PoetFormal.threshold_margin_failure_measure_le
+#print axioms PoetFormal.threshold_margin_failure_measure_le

@@ -1,0 +1,14 @@
+{
+  "upstream": "https://github.com/StatLean/Stat-Lean",
+  "commit": "e436d8a184421c2a0ed8db0b2688c6cd26a7f5a2",
+  "source": "..\\..\\work\\repos\\StatLean\\StatLean\\TimeSeries\\Mixing\\Inequalities.lean",
+  "source_sha256": "6d8a901a139febfc7022f5e0f6f1501de5da9a94c849c51da29ccb0e28d84fc5",
+  "selected_start_line": 98,
+  "selected_end_line": 885,
+  "license": "Apache-2.0",
+  "initial_modifications": [
+    "minimal imports",
+    "namespace PoetFormal.Mixing",
+    "alphaMixCoeff definition extracted from Defs.lean"
+  ]
+}

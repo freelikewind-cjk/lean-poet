@@ -1,0 +1,58 @@
+PoetFormal.threshold_sampleCovariance_tail.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {n p : ℕ} (hn : 0 < n) (X : Fin n → Ω → Fin p → ℝ)
+  (Sigma : Matrix (Fin p) (Fin p) ℝ) (hXm : ∀ (k : Fin n), Measurable (X k)) (hInd : ProbabilityTheory.iIndepFun X μ)
+  {K r s q m : ℝ} (hKpos : 0 < K) (hK : ∀ (k : Fin n) (i : Fin p), HasOrliczPsi2Bound (fun ω => X k ω i) μ K)
+  (hmean : ∀ (k : Fin n) (i : Fin p), ∫ (ω : Ω), X k ω i ∂μ = 0)
+  (hcov : ∀ (k : Fin n) (i j : Fin p), ∫ (ω : Ω), X k ω i * X k ω j ∂μ = Sigma i j) (hr : 0 ≤ r) (hs : 0 ≤ s)
+  (hq0 : 0 < q) (hq1 : q < 1) (hm0 : 0 ≤ m) (hm : ∀ (i : Fin p), ∑ j, |Sigma i j| ^ q ≤ m) :
+  μ.real
+      {ω |
+        3 * ((2 * (r + s ^ 2)) ^ (1 - q) * m) < ‖PoetFormal.thresholdSampleCovariance X (2 * (r + s ^ 2)) ω - Sigma‖} ≤
+    ↑p ^ 2 * PoetFormal.bernsteinTail n (PoetFormal.centeredPsi1Scale (K ^ 2)) r +
+      ↑p * PoetFormal.bernsteinTail n (K / √(Real.log 2)) s
+PoetFormal.threshold_sampleCovariance_exact_tail.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {n p k : ℕ} (hn : 0 < n) (X : Fin n → Ω → Fin p → ℝ)
+  (Sigma : Matrix (Fin p) (Fin p) ℝ) (hXm : ∀ (t : Fin n), Measurable (X t)) (hInd : ProbabilityTheory.iIndepFun X μ)
+  {K r s : ℝ} (hKpos : 0 < K) (hK : ∀ (t : Fin n) (i : Fin p), HasOrliczPsi2Bound (fun ω => X t ω i) μ K)
+  (hmean : ∀ (t : Fin n) (i : Fin p), ∫ (ω : Ω), X t ω i ∂μ = 0)
+  (hcov : ∀ (t : Fin n) (i j : Fin p), ∫ (ω : Ω), X t ω i * X t ω j ∂μ = Sigma i j) (hr : 0 ≤ r) (hs : 0 ≤ s)
+  (hk : ∀ (i : Fin p), {j | Sigma i j ≠ 0}.card ≤ k) :
+  μ.real {ω | 2 * ↑k * (r + s ^ 2) < ‖PoetFormal.thresholdSampleCovariance X (r + s ^ 2) ω - Sigma‖} ≤
+    ↑p ^ 2 * PoetFormal.bernsteinTail n (PoetFormal.centeredPsi1Scale (K ^ 2)) r +
+      ↑p * PoetFormal.bernsteinTail n (K / √(Real.log 2)) s
+PoetFormal.threshold_sampleCovariance_confidence.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {n p : ℕ} (hn : 0 < n) (X : Fin n → Ω → Fin p → ℝ)
+  (Sigma : Matrix (Fin p) (Fin p) ℝ) (hXm : ∀ (k : Fin n), Measurable (X k)) (hInd : ProbabilityTheory.iIndepFun X μ)
+  {K u q m : ℝ} (hKpos : 0 < K) (hK : ∀ (k : Fin n) (i : Fin p), HasOrliczPsi2Bound (fun ω => X k ω i) μ K)
+  (hmean : ∀ (k : Fin n) (i : Fin p), ∫ (ω : Ω), X k ω i ∂μ = 0)
+  (hcov : ∀ (k : Fin n) (i j : Fin p), ∫ (ω : Ω), X k ω i * X k ω j ∂μ = Sigma i j) (hu : 0 ≤ u) (hq0 : 0 < q)
+  (hq1 : q < 1) (hm0 : 0 ≤ m) (hm : ∀ (i : Fin p), ∑ j, |Sigma i j| ^ q ≤ m) :
+  have r := PoetFormal.deviationScale n (PoetFormal.centeredPsi1Scale (K ^ 2)) u;
+  have s := PoetFormal.deviationScale n (K / √(Real.log 2)) u;
+  μ.real
+      {ω |
+        3 * ((2 * (r + s ^ 2)) ^ (1 - q) * m) < ‖PoetFormal.thresholdSampleCovariance X (2 * (r + s ^ 2)) ω - Sigma‖} ≤
+    2 * (↑p ^ 2 + ↑p) * Real.exp (-u)
+PoetFormal.threshold_sampleCovariance_inverse_tail.{u_1} {Ω : Type u_1} [MeasurableSpace Ω]
+  {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {n p : ℕ} (hn : 0 < n)
+  (X : Fin n → Ω → Fin p → ℝ) (Sigma : Matrix (Fin p) (Fin p) ℝ) (hXm : ∀ (k : Fin n), Measurable (X k))
+  (hInd : ProbabilityTheory.iIndepFun X μ) {K r s q m κ : ℝ} (hKpos : 0 < K)
+  (hK : ∀ (k : Fin n) (i : Fin p), HasOrliczPsi2Bound (fun ω => X k ω i) μ K)
+  (hmean : ∀ (k : Fin n) (i : Fin p), ∫ (ω : Ω), X k ω i ∂μ = 0)
+  (hcov : ∀ (k : Fin n) (i j : Fin p), ∫ (ω : Ω), X k ω i * X k ω j ∂μ = Sigma i j) (hr : 0 ≤ r) (hs : 0 ≤ s)
+  (hq0 : 0 < q) (hq1 : q < 1) (hm0 : 0 ≤ m) (hm : ∀ (i : Fin p), ∑ j, |Sigma i j| ^ q ≤ m) (hκ : 0 < κ)
+  (hc : PoetFormal.Coercive Sigma κ) (hsmall : 3 * ((2 * (r + s ^ 2)) ^ (1 - q) * m) < κ) :
+  have ε := 3 * ((2 * (r + s ^ 2)) ^ (1 - q) * m);
+  μ.real
+      {ω |
+        ¬(Sigma.PosDef ∧
+            (PoetFormal.thresholdSampleCovariance X (2 * (r + s ^ 2)) ω).PosDef ∧
+              IsUnit Sigma ∧
+                IsUnit (PoetFormal.thresholdSampleCovariance X (2 * (r + s ^ 2)) ω) ∧
+                  ‖(PoetFormal.thresholdSampleCovariance X (2 * (r + s ^ 2)) ω)⁻¹ - Sigma⁻¹‖ ≤ ε / (κ * (κ - ε)))} ≤
+    ↑p ^ 2 * PoetFormal.bernsteinTail n (PoetFormal.centeredPsi1Scale (K ^ 2)) r +
+      ↑p * PoetFormal.bernsteinTail n (K / √(Real.log 2)) s
+'PoetFormal.threshold_sampleCovariance_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.threshold_sampleCovariance_exact_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.threshold_sampleCovariance_confidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.threshold_sampleCovariance_inverse_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

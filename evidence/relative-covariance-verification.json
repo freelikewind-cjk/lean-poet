@@ -1,0 +1,106 @@
+{
+  "verified_at": "2026-11-11T07:49:34.7427880+08:00",
+  "baseline_commit": "d01f9b8fd381f713ffdba87050a7a56ad1deab44",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3621,
+  "audit_exit_code": 0,
+  "total_axiom_checks": 54,
+  "core_and_interface_checks": 43,
+  "example_checks": 11,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "canonical_population_inverse_square_root": true,
+  "normalization_sqrt_p": true,
+  "whitened_loading_operator_bound_one": true,
+  "actual_random_factor_count": true,
+  "single_fixed_threshold_multiplier": true,
+  "original_marginal_tails_mixing_and_growth_retained": true,
+  "assumed_estimator_recovery_rate": false,
+  "positive_diagonal_sparsity_budget_derived": true,
+  "relative_frobenius_approximate_sparsity_rate": true,
+  "relative_frobenius_exact_support_rate": true,
+  "measurable_for_jointly_measurable_threshold": true,
+  "generic_threshold_outer_probability": true,
+  "covariance_interpretation_requires_factor_zero_mean_bridge": true,
+  "full_precision_rate": false,
+  "full_nontrivial_source_instance": false,
+  "full_theorem_3_2": false,
+  "full_theorem_3_3_milestone": false,
+  "global_Lean_firstness_verified": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "all_other_old_audits_rerun": false,
+  "logs": [
+    "evidence/relative-covariance-build.txt",
+    "evidence/relative-covariance-axioms.txt"
+  ],
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "stats_commit": "edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f",
+  "source_hashes": [
+    {
+      "path": "PoetFormal/FrobeniusOperator.lean",
+      "sha256": "f9017d8a7051a870bb76ad21d54887105dd446cb6f938a5313639abd7d281e98"
+    },
+    {
+      "path": "PoetFormal/CovarianceWhitening.lean",
+      "sha256": "6a963d8509a71fbb1c7e211335fda90b9cdca956e40e5553b5aa313723e454ce"
+    },
+    {
+      "path": "PoetFormal/RelativeFrobenius.lean",
+      "sha256": "a03a2a48116cafcf4eb251cbcc01262e38acec6d48c9df7b1cc8d58740f16531"
+    },
+    {
+      "path": "PoetFormal/RelativeCovarianceBounds.lean",
+      "sha256": "6d9a77900534f2e4240c159459445cb9d282b09c8450dffea0e35156fff58a38"
+    },
+    {
+      "path": "PoetFormal/RelativeCovarianceSource.lean",
+      "sha256": "4b79e2cdadc0e6e43d7a5d6510ba39709100c86c671c49db0c4b963be9495cc2"
+    },
+    {
+      "path": "PoetFormal/RelativeCovarianceRates.lean",
+      "sha256": "2ca8f5e2120fdfcd9c9da7da57e55d447b3bae51eb1da5c3c39eb73b351382fa"
+    },
+    {
+      "path": "PoetFormal/RelativeCovarianceAsymptotic.lean",
+      "sha256": "ea6e3b71fecd6f52eaf2c7081fd3083d3a3208fe0fa77440a9a9bee3f8a215b2"
+    },
+    {
+      "path": "PoetFormal/POETRelative.lean",
+      "sha256": "1021ebb265572a6342af0ea4b725056459d61ecf4bf4ae3b649beec24e7588de"
+    },
+    {
+      "path": "Audit/RelativeCovariance.lean",
+      "sha256": "adda1e41413cbdd583bdfaf8a7a75c50bc3b18ce0e5270e31a026bfc0b9cad81"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "44a982d69649cc97b25eb855d90d3e1b40e0a0392975de80fd4526d27f6634aa"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "92e15148c9530a37a54c457a33e4ff73b0c5a1d7681eb8b61876fc5f22c39ff6"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b8d753cb1627d497d41e9d75d9e78f56a8aeb7598683186d85e504b0511fb8f2"
+    },
+    {
+      "path": "research/poet-core-progress.md",
+      "sha256": "d2f68c5e905d995edd6c873df6c33bc24e340da84f2e9c640273f22a3f279016"
+    },
+    {
+      "path": "research/factor-selection-source-audit.md",
+      "sha256": "0df573657454d9e72c316b647b5d8a062472c427bd396d7995e9ccfc98383fa3"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-poet-core.md",
+      "sha256": "c544265590be0c7957911249d7432659c8d92bf9fbd457ebfba3b180dc3adde5"
+    }
+  ]
+}

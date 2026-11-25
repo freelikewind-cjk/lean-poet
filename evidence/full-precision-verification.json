@@ -1,0 +1,92 @@
+{
+  "verified_at": "2026-11-11T08:21:55.527432+08:00",
+  "baseline_commit": "7f18f5ef3d4ecbbf14ab80eaf02011d2d74ac5dd",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3630,
+  "audit_exit_code": 0,
+  "total_axiom_checks": 26,
+  "core_checks": 19,
+  "example_checks": 7,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "source_statistical_precision_endpoints": true,
+  "bundled_theorem_3_2_source_endpoints": true,
+  "actual_inverse_error_preserved_on_singular_branch": true,
+  "primitive_source_assumptions_only_in_final_endpoints": true,
+  "full_sparse_rate_vanishing_required_for_precision": true,
+  "common_fixed_threshold_multiplier": true,
+  "full_nontrivial_source_instance": false,
+  "final_source_fidelity_acceptance": false,
+  "global_Lean_firstness_verified": false,
+  "complete_milestones_accepted": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "all_other_old_audits_rerun": false,
+  "logs": [
+    "evidence/full-precision-build.txt",
+    "evidence/full-precision-audit.txt",
+    "evidence/uniform-dependency-build.txt"
+  ],
+  "dependency_commits": {
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "StatsMLlib": "edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f"
+  },
+  "source_hashes": [
+    {
+      "path": "PoetFormal/PrecisionSourceBounds.lean",
+      "sha256": "ea00c1bbdce4a28c54a6bbcabbf972ae2327079c4d4d39870b36d20c32f884de"
+    },
+    {
+      "path": "PoetFormal/POETPrecisionEvents.lean",
+      "sha256": "f6bfdbc2362838f4f893a122829d78e62f603af043d49b9eafcfc8dc9ea5ef35"
+    },
+    {
+      "path": "PoetFormal/POETPrecisionAsymptotic.lean",
+      "sha256": "1eba38a05b2d24311e65e24e2b09f65793208a0b78f4c61ff8d7a046169d0e38"
+    },
+    {
+      "path": "PoetFormal/POETPrecision.lean",
+      "sha256": "4508751068c44f85cbd3b35468bb8ac46082ba0e39f5cf196f402c4234901111"
+    },
+    {
+      "path": "PoetFormal/POETTheorem32.lean",
+      "sha256": "0e94ce2fd7cac07f72c5b7a8c5063804a45ad2545b839776402c842c64aa3fd9"
+    },
+    {
+      "path": "Audit/FullPrecision.lean",
+      "sha256": "239c49c8babe78a8163fba4681723bf9becd4d4eaa2bf01277692fb7dd40b5f5"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "55f5806883cca3a2e6e9eb9424354a46421a6f0e87c00067b72745cfcec2409c"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "64d00349c618effe0a31e91428f72dd553ccd3ba1c02c69e51333eb7764935bc"
+    },
+    {
+      "path": "README.md",
+      "sha256": "71e5dc351df9f7f6976fd0014d1e2d6a4e4f46c0cd698332ac860bedbf1b325b"
+    },
+    {
+      "path": "research/poet-core-progress.md",
+      "sha256": "a4f57a5a7ca5840945c2607ac42fb05573783f742f9befffce4f9e0411001508"
+    },
+    {
+      "path": "research/factor-selection-source-audit.md",
+      "sha256": "69cd4da17bcfe11f2041005755a3b75196cc7263596f332099d079a9fb5a0412"
+    },
+    {
+      "path": "research/full-precision-next.md",
+      "sha256": "a22d4a3452cf258fe1117a2e87a7d91dd38653d65830229e224dee9f01a55035"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-poet-core.md",
+      "sha256": "f3ddda2d9ffbf8b7ae3dcfb5775618e98b95df096214ef1262bcda973fd7549a"
+    }
+  ]
+}

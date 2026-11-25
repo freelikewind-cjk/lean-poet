@@ -1,0 +1,128 @@
+{
+  "verified_at": "2026-11-11T07:20:04.688825+08:00",
+  "baseline_commit": "480d78c103d7da46bfe429491e78ca1a42c5fe07",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3613,
+  "audit_exit_code": 0,
+  "total_axiom_checks": 72,
+  "core_and_interface_checks": 60,
+  "example_checks": 12,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "original_marginal_tails_and_growth_retained": true,
+  "time_independence_assumed": false,
+  "actual_spatial_projection_identity": true,
+  "quadratic_factor_leakage": true,
+  "single_fixed_threshold_margin_control": true,
+  "actual_random_factor_count": true,
+  "diagonal_preserved": true,
+  "residual_operator_approximate_sparsity": true,
+  "residual_operator_exact_support_sparsity": true,
+  "residual_inverse_rate_and_consistency": true,
+  "residual_singular_probability_tendsto_zero": true,
+  "full_sparse_rate_tends_to_zero_required_for_inverse": true,
+  "estimator_errors_and_singular_event_measurable_for_measurable_thresholds": true,
+  "generic_nonmeasurable_threshold_versions_are_outer_bounds": true,
+  "actual_full_POET_loading_gram_identity": true,
+  "full_POET_entrywise_rate_and_consistency": true,
+  "full_population_covariance_bridge_requires_factor_zero_mean": true,
+  "assumed_estimator_recovery_rate": false,
+  "theorem_3_1_statistical_endpoints_proved": true,
+  "full_theorem_3_1_acceptance": false,
+  "full_theorem_3_3_milestone": false,
+  "full_theorem_3_2": false,
+  "full_nontrivial_source_instance": false,
+  "global_Lean_firstness_verified": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "all_other_old_audits_rerun": false,
+  "logs": [
+    "evidence/fixed-threshold-build.txt",
+    "evidence/fixed-threshold-final-build.txt",
+    "evidence/fixed-threshold-axioms.txt"
+  ],
+  "source_hashes": [
+    {
+      "path": "PoetFormal/SpatialResidualProjection.lean",
+      "sha256": "4b8d1ebbac7a8c3315ffce4fd7fd0278d94e28b4a2a29fa4c752393cb099e4b8"
+    },
+    {
+      "path": "PoetFormal/ProjectedCovarianceBounds.lean",
+      "sha256": "0c85b9bd09fb905aa179d50cfe36f3263f4e63b7c512fc93ec0e325c34a8ec2f"
+    },
+    {
+      "path": "PoetFormal/PCAResidualCancellation.lean",
+      "sha256": "b091b6f8d50d8c08392ea345eb261f5c55b5b9c7ca80fa4e8159c523dd9732d2"
+    },
+    {
+      "path": "PoetFormal/SourceFixedConfidence.lean",
+      "sha256": "01f1f652ba5cc74afc742b24dbcf60efa715318e0cf63e317543854fde41de96"
+    },
+    {
+      "path": "PoetFormal/ObservedFixedConfidence.lean",
+      "sha256": "f829d641d5ad57601df37209a345d1f7ed919a81ca5c563670a4a787c9a53c00"
+    },
+    {
+      "path": "PoetFormal/ResidualFixedConfidence.lean",
+      "sha256": "587bd486c9f1dfa00f0d2043bcde691a5b013dd311723d140b8bb59325a09172"
+    },
+    {
+      "path": "PoetFormal/SelectedFixedThreshold.lean",
+      "sha256": "b3c8cf067a7f7fe3eb649b485ec29e2b94aa9bb1a422f5baee85d39f6c32ff2b"
+    },
+    {
+      "path": "PoetFormal/POETResidual.lean",
+      "sha256": "673beabd356be6e6b52b7d020375088562c6f71b963c640c6820ceb71cfebebd"
+    },
+    {
+      "path": "PoetFormal/POETResidualExact.lean",
+      "sha256": "72a678a6612f7a514023aa84ff63faccd6a48ed67640ff2198a07432a48084ab"
+    },
+    {
+      "path": "PoetFormal/POETResidualInverse.lean",
+      "sha256": "18d2fa9aa3cf2c01baa3445e9087ad8c0c25622bd4613a1a3c5334ad12a25509"
+    },
+    {
+      "path": "PoetFormal/POETFullEntry.lean",
+      "sha256": "4af67a3a8f5a7a462e9d9a1465b05ac8f29b0046c5e0f5282381cec9f6353dda"
+    },
+    {
+      "path": "Audit/FixedThreshold.lean",
+      "sha256": "7c1dc5aba4bcaa8a3bf90eae012c071010d971edc3001d22443ae6674d7c8c78"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "08619c8c8af85492db21a6567043261de94e15b4f959e7be4307e98df3a3a21f"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "74d69103c7adf49e6399136a1ca097d180151e2bbb360792ec336c496fdc269e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4ec0869d0827bb6ddbf80ca8f4a917a462b852a055fa31298e0fcb35691d950f"
+    },
+    {
+      "path": "research/poet-core-progress.md",
+      "sha256": "2fb77f2b551f365a6bbd70c6bd309a243c1f5755537a6cc308064edb68d1d6e0"
+    },
+    {
+      "path": "research/factor-selection-source-audit.md",
+      "sha256": "c361cbcf234f35806a17072cbb215e8d55f48b5c1de3dc6d65cdc8c44424e09f"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-poet-core.md",
+      "sha256": "345c74be02ae96ca5710577f40504f234943172ad04351e9d2d07b0fe9dec559"
+    }
+  ],
+  "post_build_whitespace_only_change": "Removed one final blank line from SourceFixedConfidence.lean; all nontrailing bytes identical."
+}

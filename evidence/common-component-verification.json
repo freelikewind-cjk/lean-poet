@@ -1,0 +1,100 @@
+{
+  "verified_at": "2026-11-11T06:06:15.6206578+08:00",
+  "baseline_commit": "78b6e47dad2d935c80c96c637a74b9fcf331c959",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3594,
+  "common_component_audit_exit_code": 0,
+  "common_component_axiom_checks": 39,
+  "common_component_examples": 9,
+  "residual_covariance_audit_exit_code": 0,
+  "residual_covariance_axiom_checks": 14,
+  "residual_covariance_examples": 3,
+  "total_axiom_checks": 53,
+  "core_and_interface_checks": 41,
+  "example_checks": 12,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "marginal_factor_tail_union_no_independence": true,
+  "corollary_3_1_actual_selected_estimator": true,
+  "original_common_component_rate": true,
+  "original_rate_tendsto_zero": true,
+  "residual_C11_both_conclusions": true,
+  "actual_selected_residual_covariance_entry_rate": true,
+  "selected_common_and_covariance_events_measurable": true,
+  "wrong_count_errors_retained": true,
+  "assumed_selection_consistency": false,
+  "assumed_estimator_recovery_rate": false,
+  "empirical_product_variance_bounds_complete": false,
+  "fixed_adaptive_threshold_quantifiers_complete": false,
+  "full_theorem_3_3_milestone": false,
+  "full_theorem_3_1": false,
+  "full_theorem_3_2": false,
+  "full_nontrivial_source_instance": false,
+  "global_Lean_firstness_verified": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "all_other_old_audits_rerun": false,
+  "source_hashes": [
+    {
+      "path": "PoetFormal/FactorMaximum.lean",
+      "sha256": "01C4670AC16CB85E7321A99D93AD9645870B217F6DC3744DA953278FA0CBABB0"
+    },
+    {
+      "path": "PoetFormal/CommonComponentBounds.lean",
+      "sha256": "491C24F596FFA903A9219250187D85F0C1151305B3EB6071369182D38F02D985"
+    },
+    {
+      "path": "PoetFormal/CommonComponentSource.lean",
+      "sha256": "8205841B79ABF6D1499F3B252AA778CC8108703741B77206AC0820376065B752"
+    },
+    {
+      "path": "PoetFormal/CommonComponentRates.lean",
+      "sha256": "AA864BEF51F4FEDA5CFE6DF71A0B1EE55D3F8A6A810BC6B156BAF0A28D3168CC"
+    },
+    {
+      "path": "PoetFormal/CommonComponentRateLimit.lean",
+      "sha256": "2A59F40423609466AE16DD67665105C050EBE450C32DC238F1F7C7374AEC9C2F"
+    },
+    {
+      "path": "PoetFormal/CommonComponentAsymptotic.lean",
+      "sha256": "E215CF4FEF444C211D446BB9349477645FB8D8549E73D17984BDD6A7BC1BDD0A"
+    },
+    {
+      "path": "PoetFormal/UniformEntryProbability.lean",
+      "sha256": "2E96FAB57D60A93CA66611125A8C0FC2359FFF85F5D1111F499524E3E53DF29A"
+    },
+    {
+      "path": "PoetFormal/SelectedCommonComponent.lean",
+      "sha256": "998085C676A3C0A2D993A42FA55AE1A657101194CEB0274F161F826007FB4509"
+    },
+    {
+      "path": "PoetFormal/SelectedResidualCovariance.lean",
+      "sha256": "AD1CB0C38E5F54867AB02C3D17F53B7AF2BD34A709ADDA7E0A06D5A2309BEDC1"
+    },
+    {
+      "path": "Audit/CommonComponent.lean",
+      "sha256": "52BC257AD25AEAF2DC36930B94B103068A9051BA6CCE3F99E841CBDE26B195F1"
+    },
+    {
+      "path": "Audit/SelectedResidualCovariance.lean",
+      "sha256": "20391C5F2A3C0C05FE968C0DC50BCFAF3833A2DDBF8D67376F346643296D6E57"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "05A93F8A1C1853ED9A3511A81785686B9BBBEF413BC76FB03D4B551723E038BA"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "9B548F9DEC758A4AAB3033D15A4F39569AFC9B5B4C1FF94F14E3A56FF981075A"
+    }
+  ]
+}

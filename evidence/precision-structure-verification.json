@@ -1,0 +1,82 @@
+{
+  "verified_at": "2026-11-11T08:01:59.7654591+08:00",
+  "baseline_commit": "f86c6b82ab4b4ef522d506438719452db69a5593",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3625,
+  "audit_exit_code": 0,
+  "total_axiom_checks": 17,
+  "core_checks": 12,
+  "example_checks": 5,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "inverse_loading_identity": true,
+  "ordered_spectrum_to_coercivity": true,
+  "inverse_loading_inverse_sqrt_dimension_bound": true,
+  "exact_full_precision_factor_decomposition": true,
+  "linear_row_error_bound_dimension_cancellation": true,
+  "small_absolute_full_covariance_error_required": false,
+  "source_statistical_precision_endpoint": false,
+  "full_theorem_3_2": false,
+  "full_nontrivial_source_instance": false,
+  "global_Lean_firstness_verified": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "all_other_old_audits_rerun": false,
+  "logs": [
+    "evidence/precision-structure-final-build.txt",
+    "evidence/precision-structure-axioms.txt"
+  ],
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "stats_commit": "edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f",
+  "source_hashes": [
+    {
+      "path": "PoetFormal/PrecisionLoading.lean",
+      "sha256": "ae98653c65a6fb343d14b4a2a7a73a51614136d8ae0dc59aa94fde27b6383518"
+    },
+    {
+      "path": "PoetFormal/PrecisionPerturbation.lean",
+      "sha256": "d6805b681a3591d9ee902303c4ce875df6cf2e54fe6a87b15e1177084d3d4cb7"
+    },
+    {
+      "path": "PoetFormal/PrecisionSpectrum.lean",
+      "sha256": "d4372e78606da60391c4153a60d1ce996b1e998ecb2b77675e7a354d0e612958"
+    },
+    {
+      "path": "PoetFormal/PrecisionRowBounds.lean",
+      "sha256": "fb09f4b7afd87c459f3424f4cf0ac94cb56c46433ed2bb99f4ecbddd5d86a951"
+    },
+    {
+      "path": "Audit/PrecisionStructure.lean",
+      "sha256": "e0a69b8a3bee2ec74bf706536f08e0ad193ac1b2e2d5306dcb6ccc758862957c"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "3ae4962217cf09843695f245ef0e9b15b388d1cf3cf6be62d2c8ec473f888512"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "85212da906d05314f05f2c1f9996ef040732754320da1c3ad3fc40eac0c058eb"
+    },
+    {
+      "path": "README.md",
+      "sha256": "2188e829ef3a58c1b85a7fc59d00d6a884e81d04e5b822612325353e67f6446b"
+    },
+    {
+      "path": "research/poet-core-progress.md",
+      "sha256": "e0e8708704a86c24327522e8a7dcba3347970a87661b04c74498594d31eeccdf"
+    },
+    {
+      "path": "research/full-precision-next.md",
+      "sha256": "dcf6696d734d0f884b7a06d132d821545d7d1b9ad4ceabe750a0bc0fb95ef9a9"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-10-poet-core.md",
+      "sha256": "a7bea180f4638e2a2b0e3a46a7d3489f656205c6a11ad7cccdd26c058a69f5c5"
+    }
+  ]
+}

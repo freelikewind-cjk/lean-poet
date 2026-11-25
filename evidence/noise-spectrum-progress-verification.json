@@ -1,0 +1,87 @@
+{
+  "verified_at": "2026-11-11T03:42:25.9619798+08:00",
+  "baseline_commit": "043566c1177f8c5a7d75ed1fd522f055ceeaeb47",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3559,
+  "audit_exit_code": 0,
+  "axiom_checks": 46,
+  "core_declarations": 34,
+  "example_checks": 12,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "unchanged_old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "original_IC_large_dimension_branch_proved": true,
+  "logarithmic_source_block_norm_gate_proved": true,
+  "independent_PSD_trace_moments_proved": true,
+  "bounded_mixing_scalar_product_comparison_proved": true,
+  "matrix_trace_polynomial_decoupling_connected": false,
+  "noise_tail_all_dimensions_proved": false,
+  "random_selected_K_consistency": false,
+  "measurable_PCA_selection": false,
+  "full_theorem_3_3": false,
+  "full_theorem_3_2": false,
+  "upstream_tracked_sources_clean": true,
+  "placeholder_scan_passed": true,
+  "powershell_parse_passed": true,
+  "diff_check_passed": true,
+  "unchanged_old_audits_rerun": false,
+  "new_source_hashes": [
+    {
+      "sha256": "BFE591C92C1069E4C14BF6CABC5F50CC051FDA73B2CE2CB4A98FC248B7904A47",
+      "path": "PoetFormal/NoiseBlockMoments.lean"
+    },
+    {
+      "sha256": "883E94EAFC33D995512043E671CEB3FB1FA69954495B9367B90764CC1C4C923E",
+      "path": "PoetFormal/NoiseBlockSpectrum.lean"
+    },
+    {
+      "sha256": "5B47CBCFA3821A252010EBDC7CA3F29B1665D4DD54AF144105EAC402A939BFCA",
+      "path": "PoetFormal/NoiseBlockAsymptotic.lean"
+    },
+    {
+      "sha256": "857ACF95F74761DDCFA03DD442C79C4EE8A2424633CBA2F1E3FFBE217C40FD50",
+      "path": "PoetFormal/NoiseLargeDimension.lean"
+    },
+    {
+      "sha256": "43D2628BFF7B091888A5E92591626056A73C1D6CCF2D539DC5CF921B2943EA3C",
+      "path": "PoetFormal/PositiveMatrixMgf.lean"
+    },
+    {
+      "sha256": "728D5F1134EB608433C26473647911F8C2C8A111DA284968002D4FF96A6727DD",
+      "path": "PoetFormal/PositiveMatrixChernoff.lean"
+    },
+    {
+      "sha256": "B668FD1B44039290740CCB46F1327B485F53A7BBEF71BBE4AA792EA1C85141DC",
+      "path": "PoetFormal/PositiveMatrixMoments.lean"
+    },
+    {
+      "sha256": "2B1DA73068DA725E92DB4EC79B2B3DAAFEEAEA873D1C2B1BA2ADD05AEC98AE67",
+      "path": "PoetFormal/MixingProduct.lean"
+    },
+    {
+      "sha256": "87FC011374047AFB2568AE07012B37DF1EAD2CF4B32504BC2CACFFD56811DC65",
+      "path": "Audit/NoiseSpectrumProgress.lean"
+    },
+    {
+      "sha256": "E74F3201AC29AD43A9872EE4BBBD06DF7EDA657741E635A47C25C90B08980182",
+      "path": "PoetFormal.lean"
+    },
+    {
+      "sha256": "1B341663FDAC7BBE18ADA230E6FB86CAE85A03636AD76898E2A7359D3652EFB7",
+      "path": "Verify.ps1"
+    },
+    {
+      "sha256": "CD0C3932BD8EDE7613503CAE52E14964105A3FFF77850B46BDA2C88257811B88",
+      "path": "PoetFormal/MixingPolynomial.lean"
+    }
+  ],
+  "bounded_polynomial_independent_copy_comparison_proved": true,
+  "polynomial_increment_base": "2759029d49580a4e5a54e71d80fac44550259eef"
+}

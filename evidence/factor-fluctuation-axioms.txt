@@ -1,0 +1,6 @@
+'PoetFormal.residualZeta_fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactors_column_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.normalized_weighted_average_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaWeightedColumn_norm_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_residual_fluctuation_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FluctuationExample.same_data_pca_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

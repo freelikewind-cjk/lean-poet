@@ -1,0 +1,2 @@
+'PoetFormal.Feasibility.quadratic_risk_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Feasibility.approximate_minimizer_excess' depends on axioms: [propext, Classical.choice, Quot.sound]

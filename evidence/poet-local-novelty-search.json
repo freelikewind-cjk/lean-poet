@@ -1,0 +1,45 @@
+{
+  "checked_date": "2026-11-11",
+  "repositories": [
+    {
+      "name": "mathlib",
+      "commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "matches_locked_commit": true,
+      "search_expression": "POET|Mincheva|principal orthogonal",
+      "rg_exit": 1,
+      "hits": []
+    },
+    {
+      "name": "StatLean",
+      "commit": "e436d8a184421c2a0ed8db0b2688c6cd26a7f5a2",
+      "matches_locked_commit": true,
+      "search_expression": "POET|Mincheva|principal orthogonal",
+      "rg_exit": 1,
+      "hits": []
+    },
+    {
+      "name": "statlean4",
+      "commit": "dd2c4bbc72b7c643e62985d77c84755b31aec9f5",
+      "matches_locked_commit": true,
+      "search_expression": "POET|Mincheva|principal orthogonal",
+      "rg_exit": 1,
+      "hits": []
+    },
+    {
+      "name": "statlib",
+      "commit": "eeaac0283690efaa60c31115400cf561836baeb9",
+      "matches_locked_commit": true,
+      "search_expression": "POET|Mincheva|principal orthogonal",
+      "rg_exit": 1,
+      "hits": []
+    },
+    {
+      "name": "StatsMLlib",
+      "commit": "edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f",
+      "matches_locked_commit": true,
+      "search_expression": "POET|Mincheva|principal orthogonal",
+      "rg_exit": 1,
+      "hits": []
+    }
+  ]
+}

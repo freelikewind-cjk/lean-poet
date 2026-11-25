@@ -1,0 +1,11 @@
+⚠ [3306/3317] Replayed PoetFormal.FactorCrossMoments
+warning: PoetFormal/FactorCrossMoments.lean:146:0: automatically included section variable(s) unused in theorem `PoetFormal.loading_noise_inner`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3314/3317] Built PoetFormal.TailMoments (20s)
+✔ [3315/3317] Built PoetFormal.FactorTailBounds (19s)
+✔ [3316/3317] Built PoetFormal (19s)
+Build completed successfully (3317 jobs).

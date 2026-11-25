@@ -1,0 +1,138 @@
+'PoetFormal.loadingProjection_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.loadingProjection_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.loadingProjection_fix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.loadingProjection_mul_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.loadingProjection_residual_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_residual_covariance_spatial_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.loadingProjection_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.matrix_product_entry_bound_by_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.matrix_product_entry_bound_by_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.left_complement_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.right_complement_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.complement_sandwich_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.complement_noise_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.projected_factor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.projected_factor_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.projected_covariance_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.spatialProjectionMass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_spatial_projection_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_residual_covariance_cancellation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_covariance_cancellation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.uniformEntryFixedConfidence_of_log_confidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_products_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.cross_products_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.factor_products_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.observation_covariance_factor_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.observed_covariance_entry_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.observed_covariance_entry_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.observed_covariance_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.projected_residual_radius_rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.residual_covariance_cancellation_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.residual_covariance_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.uniformEntryFixedConfidence_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_covariance_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_threshold_events_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedResidualOperatorError_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_operator_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_covariance_isBigO_approximate_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.offDiagonalThreshold_exact_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.offDiagonalThreshold_exact_opNorm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_thresholded_covariance_exact_on_events' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_operator_exact_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_covariance_isBigO_exact_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.real_matrix_inverse_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedResidualInverseError_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_singular_event_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_inverse_good_of_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_inverse_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_precision_approximate_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_precision_exact_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.uniformEntryBigO_of_fixedConfidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.offDiagonalThreshold_deviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.observed_population_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.observed_mean_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.observed_population_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedPOETCovariance_eq_loading_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedPOETCovariance_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedPOETCovarianceError_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedPOETCovariance_entry_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_covariance_entry_fixed_confidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_covariance_entries_isBigO_and_consistent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FixedThresholdExample.normalized_loading_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedThresholdExample.nonzero_residual_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedThresholdExample.quadratic_common_leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedThresholdExample.noise_projection_distortion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedThresholdExample.empty_loading_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedThresholdExample.dense_factor_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedThresholdExample.exact_sparse_operator_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedThresholdExample.zero_diagonal_requires_support_condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FixedThresholdExample.actual_inverse_at_and_away_from_singularity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FixedThresholdExample.inverse_map_including_singular_matrices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FixedThresholdExample.nonzero_mean_changes_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedThresholdExample.full_reconstruction_keeps_sample_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

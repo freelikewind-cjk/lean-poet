@@ -1,0 +1,111 @@
+{
+  "actual_fixed_K_residual_row_mean_square_original_rate": true,
+  "unchanged_old_audits_rerun": false,
+  "powershell_parse_passed": true,
+  "diff_check_passed": true,
+  "unchanged_old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "random_selected_K_consistency": false,
+  "example_checks": 12,
+  "placeholder_scan_passed": true,
+  "upstream_tracked_sources_clean": true,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "baseline_commit": "8d41175fa53404916a14a253101fe9528d672498",
+  "root_build_exit_code": 0,
+  "noise_tail_proved_from_original_source": false,
+  "original_IC_consistency_conditional_on_explicit_noise_tail": true,
+  "measurable_PCA_selection": false,
+  "axiom_checks": 54,
+  "new_source_hashes": [
+    {
+      "path": "PoetFormal/SelectionLossUpper.lean",
+      "sha256": "1D733D6AA6C4EE36FE584C3E621C54D2E18BCEF87E329D55B85E8EC6BF76C4F7"
+    },
+    {
+      "path": "PoetFormal/SelectionNoUnderfit.lean",
+      "sha256": "345A128FFC98D2E7885EB24629234D385546CC2D8047EF0F2B5BBB81F215590B"
+    },
+    {
+      "path": "PoetFormal/SelectionNoiseSpectrum.lean",
+      "sha256": "EE4A476922E0A185EFFF522AAB33FEE86902EAC709815B18FBBF5875B1F78323"
+    },
+    {
+      "path": "PoetFormal/SelectionOverfitReduction.lean",
+      "sha256": "6D16C01B77AB91FF81993572259CEFB67D1972DF7805940834EF81EC347711AF"
+    },
+    {
+      "path": "PoetFormal/ResidualRecoveryBounds.lean",
+      "sha256": "A74076011752834B8D1A64375D1FAA3F641498F8590E9CD6CA5A0C0129B2A4C7"
+    },
+    {
+      "path": "PoetFormal/ResidualRecoverySource.lean",
+      "sha256": "E5FFF7BBEB5C278C9E82E7B986D1264CE83600481B02697A5E9293C8F3DF6A19"
+    },
+    {
+      "path": "PoetFormal/ResidualRecoveryAsymptotic.lean",
+      "sha256": "821296826CE1093224F7DDA4D8D6D5A7049D4478BFE1F7D9BBD3394610402B85"
+    },
+    {
+      "path": "PoetFormal/SelectionLossLower.lean",
+      "sha256": "279B7AE46C9AB2CF699CFF88F2CF8009FAC88C7E0991D664EC29DBA06F479DC7"
+    },
+    {
+      "path": "PoetFormal/SelectionConsistencyReduction.lean",
+      "sha256": "D05AB50BF3E349F887C57B51A6234DD2D5A0389699BD4259EE6DB18A52630E32"
+    },
+    {
+      "path": "Audit/SelectionNoUnderfit.lean",
+      "sha256": "A916BABD61F5BBC1E77E98933294AE3BCE8ACFC10902CB5E3EC17BD89AAA6E5E"
+    },
+    {
+      "path": "Audit/SelectionOverfit.lean",
+      "sha256": "2DA049645BF9732F0F3EFC7112EC7F801CBEEEE2E8C595FACD2878FCFA0C5BEB"
+    },
+    {
+      "path": "Audit/ResidualRecovery.lean",
+      "sha256": "8D7E6D97723638772C391BEA45E522AFE7128381FDA3CF7A451CF3856576D791"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "0DA0234FC0D7F0FB19EA48F043B880138368D6C3256E5359DA7E6D37E1D5905E"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "4F4B90C8DAED166247EF2F33D8CD2DC4C5E7DB214D6BA18C5D4E21247309E329"
+    }
+  ],
+  "audits": [
+    {
+      "exit_code": 0,
+      "file": "selection-no-underfit-axioms.txt",
+      "axiom_checks": 13
+    },
+    {
+      "exit_code": 0,
+      "file": "selection-overfit-axioms.txt",
+      "axiom_checks": 14
+    },
+    {
+      "exit_code": 0,
+      "file": "residual-recovery-axioms.txt",
+      "axiom_checks": 27
+    }
+  ],
+  "root_build_jobs": 3451,
+  "full_milestones": false,
+  "core_theorem_checks": 42,
+  "verified_at": "2026-11-11T02:59:08.1700188+08:00",
+  "pin_checks_passed": true,
+  "scope": "Actual IC underfit consistency; fixed-K C.11 mean-square residual recovery; source-derived residual loss floor; exact noise-tail reduction for original IC consistency",
+  "actual_IC1_IC2_underfit_probability_tends_to_zero": true,
+  "sample_residual_floor_derived_from_population_diagonal_and_recovery": true,
+  "overfit_loss_gain_reduced_to_noise_spectrum": true,
+  "global_firstness": false
+}

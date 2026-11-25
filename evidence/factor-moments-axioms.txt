@@ -1,0 +1,3 @@
+'PoetFormal.square_average_sq_le_fourth_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.column_square_average_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.column_square_average_scaled_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

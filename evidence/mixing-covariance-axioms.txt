@@ -1,0 +1,5 @@
+'PoetFormal.Mixing.abs_covariance_le_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Mixing.norm_covariance_le_of_bounded_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Mixing.abs_covariance_le_davydov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.residual_gram_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_temporal_column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

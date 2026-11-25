@@ -1,0 +1,13 @@
+Independent read-only review, 2026-11-09
+Scope: Lean modules, source assumptions, verification script, setup and scope documentation.
+Critical: none.
+Important: SETUP.md formerly recommended bare lake update in pinned upstream clones.
+Resolution: corrected to preserve committed manifests and use build/cache get.
+Evidence for correction: bundled Lake/Load/Resolve.lean dependency update behavior.
+Minor: none.
+Mathematical review: correct L2 operator norm, actual PosDef/IsUnit and matrix inverse,
+separate hard/soft threshold assumptions, explicit q=0, diagonal and probability boundaries.
+Not repeated by reviewer: original-paper reading, release ZIP hashing, clean-machine install.
+Out of current scope: full probabilistic POET and global novelty claims.
+Final assessment before doc correction: ready with the single documented fix.
+No second review requested; implementer checked the corrected instructions.

@@ -1,0 +1,10 @@
+import PoetFormal.BickelLevina
+
+#check PoetFormal.threshold_sampleCovariance_tail
+#check PoetFormal.threshold_sampleCovariance_exact_tail
+#check PoetFormal.threshold_sampleCovariance_confidence
+#check PoetFormal.threshold_sampleCovariance_inverse_tail
+#print axioms PoetFormal.threshold_sampleCovariance_tail
+#print axioms PoetFormal.threshold_sampleCovariance_exact_tail
+#print axioms PoetFormal.threshold_sampleCovariance_confidence
+#print axioms PoetFormal.threshold_sampleCovariance_inverse_tail

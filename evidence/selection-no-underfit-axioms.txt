@@ -1,0 +1,19 @@
+'PoetFormal.pcaResidualLoss_zero_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaResidualLoss_le_row_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selection_loss_upper_of_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selection_total_loss_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selection_total_loss_tail_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.le_leastScoreMin_of_underfit_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selection_underfit_count_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selection_underfit_count_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selection_underfit_original_IC_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SelectionNoUnderfitExample.actual_total_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionNoUnderfitExample.all_fitted_losses_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionNoUnderfitExample.zero_true_loss_no_underfit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelectionNoUnderfitExample.no_underfit_can_still_overfit' depends on axioms: [propext, Classical.choice, Quot.sound]

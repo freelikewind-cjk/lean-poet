@@ -1,0 +1,19 @@
+'PoetFormal.timeEigenvalues_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactors_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactors_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaFactors_eigen_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaResidual_normal_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_factor_error_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_loading_error_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaResidual_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaLoadings_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaLoadings_eigen_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pcaEigenvalues_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit/FactorPCA.lean:38:49: warning: This simp argument is unused:
+  Matrix.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_apply, Matrix.sub_apply, Matrix.smul_apply, Matrix.transpose_apply, Matrix.of_apply,
+    smul_eq_mul, Fin.sum_univ_two, Fin.sum_univ_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,146 @@
+{
+  "verified_at": "2026-11-10T14:56:48.9284919+08:00",
+  "scope": "original marginal tails to fourth moments and L4, source C5/C8i, source factor moments for C8iii and C8iv",
+  "root_build_exit_code": 0,
+  "audit_exit_code": 0,
+  "axiom_checks": 13,
+  "examples": [
+    "exact fourth budget at c=r=1 is 24",
+    "stretched exponent one third",
+    "nonzero atomic marginal tail and fourth moment",
+    "perfectly dependent factor coordinates"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_exponential_tail_to_L4_complete": true,
+  "full_poet_milestones_achieved": false,
+  "source_hashes": [
+    {
+      "path": "PoetFormal/BickelLevina.lean",
+      "sha256": "736380A75CFDC6E476F66E09C7F3F89A5D552CE40B7740432417759BB469ACC5"
+    },
+    {
+      "path": "PoetFormal/Concentration.lean",
+      "sha256": "5EE90F9F10250D5444460625DA30C67E4F5A87E23BC4C48C6A77B6EE6223B9E8"
+    },
+    {
+      "path": "PoetFormal/Consistency.lean",
+      "sha256": "4926790E1C9CCC1BF42DDC63B4A253292B75105215F58C48FFF7334FA4DA0DB6"
+    },
+    {
+      "path": "PoetFormal/DecisionRisk.lean",
+      "sha256": "F55402F52DC6B8D78B5FC67EE0DE5CA0772F9D0B4AA6E056ED1740EC6A83A325"
+    },
+    {
+      "path": "PoetFormal/Diagonal.lean",
+      "sha256": "C5D6E916E56A7FA92C9C741D91E640B3EC54671262998038F74E387BE42E7590"
+    },
+    {
+      "path": "PoetFormal/FactorCrossMoments.lean",
+      "sha256": "73974A03EDC10C1FA4DFC6CD3E90975D784134FA58B7FACB9FB49CDC7DA54EFF"
+    },
+    {
+      "path": "PoetFormal/FactorFluctuation.lean",
+      "sha256": "7D5A9C35805B9980536646AA6C253AA40D64B80692B639ABC648532F783E4F55"
+    },
+    {
+      "path": "PoetFormal/FactorMoments.lean",
+      "sha256": "D006E29E6F42E7A5B7688C517130D1CC93C601869082BF12F447904C25467351"
+    },
+    {
+      "path": "PoetFormal/FactorPCA.lean",
+      "sha256": "0E8B3B488969C20F52ACDB1EE6E8B56AFF9618334524C91A18FAAD5E47A329C4"
+    },
+    {
+      "path": "PoetFormal/FactorTailBounds.lean",
+      "sha256": "9318C550253BAD17BB1B8B3EE78161C5762197EDC32EBD010CB3BB2A5E10FDBF"
+    },
+    {
+      "path": "PoetFormal/FactorTemporal.lean",
+      "sha256": "C45B7845F32B828873AE6C9264CA84FF223E5EC97F18667D17D85F6F77F0F654"
+    },
+    {
+      "path": "PoetFormal/Gaussian.lean",
+      "sha256": "4500F8F877FCEBB2E20DEF3791A6A0DDCFA6E162A0B34C67A8F3B9C2C36B5628"
+    },
+    {
+      "path": "PoetFormal/InclusiveThreshold.lean",
+      "sha256": "B8DC4CF91E2187E875C2B83BB0B73098C9C23D57E9AF066505E469E5B58DF9B3"
+    },
+    {
+      "path": "PoetFormal/Inverse.lean",
+      "sha256": "B1054C665E1ABE25A98CC1431F3655C9F41598168FB282807CAD51A78B3F9252"
+    },
+    {
+      "path": "PoetFormal/MatrixNorm.lean",
+      "sha256": "DFECD3EFC38779CC80B5720F37ED34F67FD54E0C5E347634CF120CF39DB07A9A"
+    },
+    {
+      "path": "PoetFormal/MixingCovariance.lean",
+      "sha256": "6D186F935B1884072D599EB8992608AFE180A7FFA333AECA60358F2A61FBCEC9"
+    },
+    {
+      "path": "PoetFormal/MixingProcess.lean",
+      "sha256": "7296D0D8297A83CA074F4B3CDD7065BB7B47CC8134BFE07FA5E0302AE0FDAA59"
+    },
+    {
+      "path": "PoetFormal/MixingSummability.lean",
+      "sha256": "CF1D0CF544D884C30D616CF75355E0DDD16C82EDDBA75D2372AE72E5F4A0404B"
+    },
+    {
+      "path": "PoetFormal/ObservationError.lean",
+      "sha256": "79E2A55BFCC7FD3955D24D42C014B2FDFE7337633F482E26A286AD086555EFCB"
+    },
+    {
+      "path": "PoetFormal/Probability.lean",
+      "sha256": "79036F54F1ED92C43ECC2C6686AE165F59458B697F6790E44EC967431075CCBF"
+    },
+    {
+      "path": "PoetFormal/Rates.lean",
+      "sha256": "85EE6E981A20EA1617E8AD75FAFBA376504333BC69AF8DDBB549F79554685640"
+    },
+    {
+      "path": "PoetFormal/Residual.lean",
+      "sha256": "1C271DB6FC7F70605B5AD586BFE45101ED0997E6B144FF8098F3A585E62A45C7"
+    },
+    {
+      "path": "PoetFormal/SampleCovariance.lean",
+      "sha256": "3F3B8B04354D7213D67C4C9A85258371FBC6E731F9E2EA0ADF0BBF636E2E340E"
+    },
+    {
+      "path": "PoetFormal/SampleCovarianceBasic.lean",
+      "sha256": "D4884A62EB37C3068276EB7A47CEB26741F2A17691B9F4F321086BEF332032CC"
+    },
+    {
+      "path": "PoetFormal/SourceTheorem.lean",
+      "sha256": "6710EE3D2C588AFB50A319D5FABB54EB0AD6BA72A8A561323C617C6F38AD4BAB"
+    },
+    {
+      "path": "PoetFormal/TailMoments.lean",
+      "sha256": "BCB584CE0225008F6DF9C3716ACB4ABF8309C7E9A4B680808BEAEB44364EE8E6"
+    },
+    {
+      "path": "PoetFormal/Threshold.lean",
+      "sha256": "383A110C25320774F84B8C62836FA1F3E478E1188E835F508B393F653F69CB56"
+    },
+    {
+      "path": "PoetFormal.lean",
+      "sha256": "8B46782E09334098B631121F68D1B15D847699AFF1A54C5AED97C976A88FC9E4"
+    },
+    {
+      "path": "Audit/FactorTailBounds.lean",
+      "sha256": "DBA9ED9AD8D1EA2B4FA6E4BD1F90E5A245715591E0C49FCF60FA2ED6370F9F03"
+    },
+    {
+      "path": "Verify.ps1",
+      "sha256": "B16A87A883406922581CF34384092C50E3B67A75462754CC07BB708588156709"
+    },
+    {
+      "path": "vendor/README.md",
+      "sha256": "387A7AC7CB4232AB99277E0D12691A3CF851ECE4FAA0490D834B71816A418EAB"
+    }
+  ]
+}

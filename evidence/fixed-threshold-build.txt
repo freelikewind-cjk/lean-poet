@@ -1,0 +1,26 @@
+⚠ [3290/3459] Replayed PoetFormal.FactorCrossMoments
+warning: PoetFormal/FactorCrossMoments.lean:146:0: automatically included section variable(s) unused in theorem `PoetFormal.loading_noise_inner`:
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3360/3612] Replayed PoetFormal.FactorUniformSource
+warning: PoetFormal/FactorUniformSource.lean:85:20: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: PoetFormal/FactorUniformSource.lean:85:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3601/3612] Built PoetFormal.SpatialResidualProjection (9.6s)
+✔ [3602/3612] Built PoetFormal.SourceFixedConfidence (9.8s)
+✔ [3603/3612] Built PoetFormal.ProjectedCovarianceBounds (9.3s)
+✔ [3604/3612] Built PoetFormal.PCAResidualCancellation (9.3s)
+✔ [3605/3612] Built PoetFormal.ObservedFixedConfidence (9.4s)
+✔ [3606/3612] Built PoetFormal.ResidualFixedConfidence (10s)
+✔ [3607/3612] Built PoetFormal.SelectedFixedThreshold (9.6s)
+✔ [3608/3612] Built PoetFormal.POETResidual (9.2s)
+✔ [3609/3612] Built PoetFormal.POETResidualExact (9.4s)
+✔ [3610/3612] Built PoetFormal.POETResidualInverse (9.7s)
+✔ [3611/3612] Built PoetFormal (8.6s)
+Build completed successfully (3612 jobs).

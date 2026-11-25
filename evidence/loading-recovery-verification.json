@@ -1,0 +1,61 @@
+{
+  "verified_at": "2026-11-11T02:01:45.3478992+08:00",
+  "scope": "Actual PCA loading entry and maximum Euclidean row recovery at the original POET rate, for fixed true K and primitive FixedFactorSource conditions",
+  "baseline_commit": "c9e4636fcd7180320b6c019679e9844ee2d93e36",
+  "root_build_exit_code": 0,
+  "root_build_jobs": 3437,
+  "audit_exit_code": 0,
+  "axiom_checks": 31,
+  "core_theorem_checks": 22,
+  "example_checks": 9,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "new_source_and_audit_warnings": 0,
+  "unchanged_old_warning_modules": [
+    "FactorCrossMoments",
+    "FactorUniformSource"
+  ],
+  "actual_PCA_loading_decomposition_used": true,
+  "observation_energy_derived_from_source": true,
+  "alignment_bound_derived_from_normalization_and_factor_error": true,
+  "estimator_error_rate_assumed": false,
+  "covariance_and_mean_and_residual_and_cross_events_retained": true,
+  "original_poet_dimension_growth_preserved": true,
+  "fixed_true_K_loading_rate": "sqrt(log(p)/T)+1/sqrt(p)",
+  "fixed_true_K_joint_original_recovery_rates": true,
+  "probabilities": "Outer probabilities; measurable PCA remains a separate obligation",
+  "examples": [
+    "Signed rectangular product -5",
+    "Scalar actual PCA eigenvalue",
+    "Y=3: Q squared=1, R=Q/9",
+    "Actual loading error 26/9",
+    "Actual mean factor error 64/81",
+    "Actual PCA deterministic loading bound",
+    "Observation energy 9 and source budget 14",
+    "Four-coordinate row norm 2",
+    "Empty factor space"
+  ],
+  "full_original_model_witness": false,
+  "random_selected_K_complete": false,
+  "measurable_PCA_complete": false,
+  "full_milestones": false,
+  "global_firstness": false,
+  "dependency_pins_verified": true,
+  "upstream_tracked_sources_clean": true,
+  "powershell_syntax_verified": true,
+  "placeholder_scan_clean": true,
+  "all_old_audits_rerun": false,
+  "next_step": "Actual information-criterion selection of K in POET (2.14), Bai-Ng (2002) Theorem 2 / POET C.6 consistency, measurable PCA, then remaining residual/covariance/precision chain",
+  "source_sha256": {
+    "PoetFormal/LoadingBounds.lean": "F9EDC62AB0CD9D87946AFBB79AFD7A9CC5B7C75C51AAD8433DCF48286B624C63",
+    "PoetFormal/LoadingSource.lean": "83080BE1C72D91789CF3A5E3C9BE20D362C4F72C3741C5824445538BEDD61942",
+    "PoetFormal/LoadingRateAlgebra.lean": "D2F1187AE088B344D44A6714B00DF4533E410D6F06BC5E1E81A0B8830F17D7AC",
+    "PoetFormal/LoadingAsymptotic.lean": "61FEE3575C77D91A868F15F524D26F6114408126C7C43EAAE5903A31480C1505",
+    "PoetFormal.lean": "BE5AFCBD425C84F8E13D670ACB0676A5941AA5A736E8603489B9C16CA0DE93F8",
+    "Audit/LoadingRecovery.lean": "2A1848DAD1BBCEE970E63A15224866454F6CA00D7BDBB421756190ECCE9F0456",
+    "Verify.ps1": "F6C9FDDFDE1768226D0534752AA3260EAFA52CE575E27DDA95B75B86958202C9"
+  }
+}

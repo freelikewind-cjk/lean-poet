@@ -1,0 +1,51 @@
+'PoetFormal.FixedFactorSource.factor_maximum_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.factor_maximum_log_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.factor_maximum_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.alignment_entry_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_common_error_four_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.pca_common_entry_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.commonComponentRate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.factorMaximumRate_eventually_le_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.common_component_rate_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.common_component_radius_rate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.commonError_eq_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.factor_error_entry_le_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.common_entry_error_of_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.common_entry_error_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.common_entries_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.common_log_rate_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.factor_quarter_rate_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.commonComponentRate_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.uniformEntryBigO_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.uniformEntryBigO_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedCommonError_eq_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selectedCommonError_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selectedCommonError_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_common_tail_event_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_common_entries_isBigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_entries_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_C11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_joint_recovery_original_rates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_residual_rows_mean_square_isBigO' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_count_correct_probability_tendsto_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CommonComponentExample.nonorthogonal_gram_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonComponentExample.nonorthogonal_entry_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonComponentExample.scalar_actual_reconstruction_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonComponentExample.wrong_zero_count_error_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonComponentExample.zero_candidate_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonComponentExample.quarter_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonComponentExample.quadratic_boundary_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonComponentExample.reconstruction_rate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonComponentExample.empty_factor_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
