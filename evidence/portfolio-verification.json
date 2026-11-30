@@ -1,0 +1,31 @@
+{
+  "verified_at": "2026-11-25T17:30:31.340982+08:00",
+  "build_jobs": 3673,
+  "audit_checks": 31,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audit_exit_code": 0,
+  "build_exit_code": 0,
+  "proof_parent_commit": "f3b0644b73102917056cfa874c4b00d6e0cda681",
+  "source_sha256": {
+    "Audit/Portfolio.lean": "36ef0c283d58786c9e8fa099aa2fcac1fe7a2da09e20017770744f633610aac3",
+    "PoetFormal/MinimumVariance.lean": "aa7329451a4e10e01385437ccaf5783a0986db5770952b1c2e29539c142f18b1",
+    "PoetFormal/POETPortfolio.lean": "95394627f392d8a587f91d6f70d5a6afd9fecb8db7024e3eb889faa292c4c248",
+    "PoetFormal/PortfolioAsymptotic.lean": "fd4965f093373a75d06de39fd027cecf1d1fdec5541581d895c691bcc44fa6eb",
+    "PoetFormal/PortfolioCounterexample.lean": "04e98f69dacdb4060ddd98e1425417bf0e6971a95bc6369f424af0cdaa40f520",
+    "PoetFormal/PortfolioMeasurable.lean": "4e62f5d865933ed4aa842765847351b516947da446bd54d8c35f15f6b4c03651",
+    "PoetFormal/PortfolioPerturbation.lean": "7e76208a39727c5f65b7561e64998b13e5f3b2b4a539c49c76a6659307bed0b3",
+    "PoetFormal/TernaryBalancedSource.lean": "043544e424edbd958c312d0a128344d84e7c67e166dcffebf4b9e6fd034d66a2",
+    "PoetFormal/TernaryPortfolioInstance.lean": "89eefc625ab04848c792993146baa071e889a633b208f16e375023dcc8d43899"
+  },
+  "briefing": {
+    "slides": 7,
+    "speaker_notes": 7,
+    "sha256": "fadad97b3f1e31c4027dc233310689ab67688aa119954761a0cad9e0576b9cab",
+    "powerpoint_file": "POET-Portfolio-Briefing.pptx"
+  },
+  "scope": "New proof audit and full incremental build; previous proof audit groups were not rerun."
+}

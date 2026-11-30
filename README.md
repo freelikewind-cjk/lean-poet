@@ -1,16 +1,25 @@
 # 从稀疏协方差到未知因子 POET：Lean 形式化
 
-**GitHub 发布说明**：这是当前研究成果快照，完整本地开发历史保留。证明完成与首次性验收分别判断；全球首次及独立语义审阅尚未完成。最后一次完整验证为 2026-11-11，发布不等于重新执行全量验证。详见 [发布范围与来源](PUBLICATION.md)。
+概率论中，方差告诉我们一个变量波动多大，协方差告诉我们两个变量怎样一起波动。如果很多变量都受同一个冲击影响，协方差矩阵可能几乎处处非零。POET 先从数据中找出共同波动，再估计扣掉共同波动后的剩余联动。这样，即使整个矩阵稠密，也可以利用剩余部分的稀疏结构。
 
-**复现入口**：请按 [SETUP.md](SETUP.md) 保持 `outputs/lean-poet` 与 `work/repos/` 的相对目录结构。依赖已锁定，本仓库不包含 Lean 安装包或编译缓存。
+**项目主定理是 Fan–Liao–Mincheva 的 POET Theorem 3.2。** 项目在 Lean 中证明了从样本选择因子数、恢复共同因素、阈值化剩余矩阵到三种误差保证的完整链。三种保证分别控制协方差的最大条目误差、总体相对误差，以及在相应收敛条件下逆协方差的最坏方向误差。原论文于 2011 年 12 月提交初稿、2013 年 1 月修订、2013 年 9 月刊于 *JRSS Series B*。Theorem 3.3 给出恢复未知共同因素的误差率，Theorem 3.1 控制剩余协方差。[原文 §2–3](https://arxiv.org/pdf/1201.0175) · [原文与 Lean 逐条对应](POET-SOURCE-FIDELITY.md) · [主定理代码](PoetFormal/POETTheorem32.lean)
 
-**当前成果（2026-11-11）**：已实现 POET 原文 Theorem 3.3 的实际随机因子数统一恢复，以及通过 Theorem 3.1 得到 Theorem 3.2 的完整协方差与逆矩阵保证。保留一般时间混合、原维数增长条件、IC1/IC2 和一次固定自适应阈值；没有把恢复误差或选 K 一致性当成最终假设。数学来源是 Fan–Liao–Mincheva，2011 年 12 月初稿、2013 年 1 月修订、JRSSB 2013 年 9 月发表的 POET 论文。
+**从概率论一开始读。** [定理知识库](THEOREM-KNOWLEDGE-BASE.md) 从期望、方差、协方差出发，用同一个例子接到高维样本估计、共同因子、主定理和组合风险。每个证明环节都链接到对应的 Lean 模块，末尾有 3–5 分钟的汇报顺序。
 
-**与旧定理的实质差别已形式证明**：完整随机实例的总体协方差对角为 2、非对角为 1。p=T 增长时，旧直接稀疏定理的误差尺度至少为 log p，趋向无穷；同一个实例的实际 POET 逆误差依概率趋零。这是旧定理无法给出一致性保证、新结果能够处理的具体情形。一般主定理仍允许时间依赖，独立性只用于构造实例。[范围分离证明](PoetFormal/DenseBaselineSeparation.lean) · [完整实例](PoetFormal/TernaryPOETInstance.lean)
+**形式化成果与实例。** 当资产数和观测期数一起增长时，项目构造的稠密随机模型超出了旧直接稀疏定理的一致性适用范围，而实际 POET 的逆估计误差在同一模型中依概率趋零。定理保留论文的时间依赖、维数增长条件和实际因子数选择。公开查新与验收材料记录了已有工作的范围和项目的机器复验证据。[范围分离证明](PoetFormal/DenseBaselineSeparation.lean) · [完整实例](PoetFormal/TernaryPOETInstance.lean) · [查新记录](POET-NOVELTY-AUDIT.md) · [核心证明验收](POET-FINAL-REVIEW.md)
 
-**成果性质**：这是同一篇后续论文的两个相连核心结果的形式化，超出先前 A/B 的小型误差传递；不是我们提出的新统计定理，也不是两篇新论文。公开查新发现已有实质性的 Lean 因子模型/PCA 研究，在本次核查范围内未发现相同 POET 完整链，不能保证全球首次。[原文逐条对应](POET-SOURCE-FIDELITY.md) · [查新及已有工作](POET-NOVELTY-AUDIT.md)
+## 2026 年 12 月 1 日公开的研究结果
 
-最终复验状态见 [verification-summary.json](evidence/verification-summary.json) 和 [最终验收记录](POET-FINAL-REVIEW.md)。主接口为 [SelectedRecovery](PoetFormal/SelectedRecovery.lean)、[POETTheorem32](PoetFormal/POETTheorem32.lean)。以下为保留的基线说明和历史进度；历史“未完成”文字描述当时检查点，当前状态以上述最终记录为准。
+- **静态最小方差组合直接使用 POET 的误差界。** 设 $p$ 是资产数，$r$ 是 POET 逆协方差估计的误差率。在原定理条件和预算分母有统一正下界时，估计权重的误差为 $O_P(r/\sqrt p)$，同一组权重在真实协方差下的绝对超额方差为 $O_P(r^2)$。固定真实因子敞口还可控制相对风险。[预算约束证明](PORTFOLIO-RESULTS.md) · [固定敞口证明](FIXED-EXPOSURE-RESULTS.md)
+- **动态矩阵因子模型有一个效率排序反例。** Yu 等在 2024 年 7 月的 arXiv 预印本备注 8 中猜想，强信号下一阶滞后估计在每个参数方向上的渐近方差都不超过二阶估计。构造的模型中，同一方向的两个方差为 $11/4$ 与 $650/289$，一阶更大。证明使用两种动态估计量各自的样本目标。[原文备注 8](https://arxiv.org/html/2407.05624v1#Thmremark8) · [推导与精确复算](research/dynamic-matrix-factor-counterexample/反例与修正.md) · [Lean 定理](PoetFormal/DynamicMatrixFactorTIPUPMinimizer.lean#L364)
+- **动态协方差预测已证明两项特殊结论。** Dai、Matsuda 在 2026 年 5 月东北大学 DSSR 工作论文 §3.5 提出 DCC-ePOET 的一般误差率问题。对可直接观测残差、仅一个未知参数的平稳子模型，$N$ 个资产、$T$ 期数据的一步预测最优最坏情形误差为 $\Theta(N/\sqrt T)$，误差用未归一化的矩阵谱范数衡量。另一个含可观测和隐藏因子的具体模型中，若正阈值目标以趋于一的概率正定，则实际拟合的下一期总协方差误差以至少固定正概率超过一个正常数。一般联合收敛率仍待解决。[原文 §3.5](https://www2.econ.tohoku.ac.jp/~DSSR/DDSR-DP/no152.pdf#page=17) · [子模型上下界](PoetFormal/DCCForecastLowerBound.lean#L306) · [实际估计器反例](PoetFormal/DCCFixedTerminalQmlExample.lean#L105)
+- **动态投资组合的条件风险界。** 若因子、载荷和残差误差合成的上界至多为真实协方差最小特征值下界的 10%，则在同一凸约束集合内，估计组合的真实超额方差至多为最优方差的 $1/99$。10% 是使用该定理的条件。[Lean 定理及假设](PoetFormal/DCCEpoetPortfolioRisk.lean#L14)
+
+[模型、假设与证明索引](DYNAMIC-THEOREMS-AUDIT.md) · [发布记录](PUBLICATION.md) · [复验方法](SETUP.md)
+
+## 基线与历史记录
+
+以下保留 Bickel–Levina 基线与分阶段进度。当前状态见上面的主定理与验收文件。
 
 目标成果是 Bickel–Levina 的**高维近似稀疏协方差估计定理**：从真实高斯样本出发，证明去均值、阈值化后的矩阵误差概率阶，并在额外的收敛条件下证明逆矩阵收敛。来源为 *Covariance regularization by thresholding*，2007 年 10 月投稿、2008 年 2 月修订，发表于 **Annals of Statistics，2008 年 12 月**。[原文 Theorem 1](https://arxiv.org/pdf/0901.3079)
 

@@ -1,0 +1,24 @@
+import PoetFormal.TernaryFixedExposurePortfolio
+
+open PoetFormal
+
+#print axioms constrainedQuadratic_relative_regret
+#print axioms quadraticRisk_add_factor
+#print axioms fixedExposure_relative_regret
+#print axioms fixedExposure_minimizers_exist
+#print axioms residualFit_risk_with_factor_leakage
+#print axioms longOnlyFixedExposure_convex
+#print axioms longOnlyFixedExposure_isCompact
+#print axioms FixedFactorSource.selected_fixedExposure_guarantee
+#print axioms FixedFactorSource.selected_fixedExposure_rates_from_residual
+#print axioms FixedFactorSource.selected_POET_fixedExposure_exact_sparse
+#print axioms FixedFactorSource.selected_POET_fixedExposure_approximate_sparse
+#print axioms TernaryPortfolioInstance.equalWeights_feasible
+#print axioms TernaryPortfolioInstance.equalWeights_oracle
+#print axioms TernaryPortfolioInstance.selected_longOnly_minimizer_exists
+#print axioms TernaryPortfolioInstance.selected_longOnly_relative_regret
+#print axioms TernaryPortfolioInstance.shiftedLoadings_error
+#print axioms TernaryPortfolioInstance.shiftedNeutral_risk_lower
+#print axioms TernaryPortfolioInstance.shiftedNeutral_feasible
+#print axioms TernaryPortfolioInstance.vanishing_shift_doubles_risk
+#print axioms TernaryPortfolioInstance.shift_tends_to_zero

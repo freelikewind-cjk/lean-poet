@@ -8,7 +8,7 @@
 .\Verify.ps1 -IncludeStats
 ```
 
-脚本依次核对源码提交和工具链、编译项目、复验旧基线及 POET 全链的独立公理/实例审计，再审计 StatsMLlib 的 4 个谱扰动定理。当前配置共有 55 组、1562 次声明公理检查（含实例及重复接口检查，不是 1562 个独立新定理）；其中完整源实例和稠密范围分离为 95 项。每一步失败都会停止；日志保存到 `evidence/`。允许的基础公理只有 `propext`、`Classical.choice`、`Quot.sound`。`-IncludeStats` 控制额外的谱扰动审计；统计主证明本身始终依赖锁定版本的 StatsMLlib。
+脚本核对源码提交和工具链，编译项目，检查原 POET、组合和动态模型的证明。日志写入 `evidence/`。审计允许的基础公理为 `propext`、`Classical.choice`、`Quot.sound`。加上 `-IncludeStats` 会再审计 StatsMLlib 的 4 个谱扰动定理。[12 月 1 日发布复核的范围和结果](evidence/2026-12-01-publication-checks.json)
 
 若需交互运行 Lean：
 
@@ -53,6 +53,9 @@ cd ../../../outputs/lean-poet
 lake build
 lake env lean -DautoImplicit=false Audit/FullPrecision.lean
 lake env lean -DautoImplicit=false Audit/TernarySource.lean
+lake env lean -DautoImplicit=false Audit/Portfolio.lean
+lake env lean -DautoImplicit=false Audit/FixedExposurePortfolio.lean
+lake env lean -DautoImplicit=false Audit/DynamicTheorems.lean
 ```
 
 以上是源码获取、构建及关键审计命令。完整 `Verify.ps1 -IncludeStats` 仍按上文要求使用 `work/tools/lean-4.35.0-windows/bin` 的 Windows 便携工具链。记录中的历史哈希和计数对应此前实际验收，不表示这份公开快照已在新的机器上重建。

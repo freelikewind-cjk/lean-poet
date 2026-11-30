@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01",
+  "lean": "leanprover/lean4:v4.35.0",
+  "build_command": "lake build",
+  "build_jobs": 3887,
+  "audit_command": "lake env lean -DautoImplicit=false Audit/<name>.lean",
+  "checked_declarations_by_audit": {
+    "DynamicTheorems": 1109,
+    "Portfolio": 31,
+    "FixedExposurePortfolio": 20
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

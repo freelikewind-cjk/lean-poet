@@ -1,0 +1,47 @@
+'PoetFormal.minimumVarianceWeights_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.minimumVariance_exact_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.minimumVariance_strict_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.minimumVariance_precision_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.minimumVariance_true_regret_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.fundedWeights_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.fundedWeights_population_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.fundedWeights_strict_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.minimumVariance_rates_from_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.portfolioPopulationCovariance_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.portfolio_budget_lower_of_neutral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_portfolio_posDef_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_portfolio_approximate_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_portfolio_exact_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.TernaryFactorProcess.signed_coordinate_sum_fourth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.TernaryFactorProcess.balancedSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.population_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.actual_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.covariance_off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.selected_portfolio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.PortfolioCounterexample.population_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.PortfolioCounterexample.estimated_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.PortfolioCounterexample.oracle_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.PortfolioCounterexample.plugin_optimum_and_regret' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.PortfolioCounterexample.inverse_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.matrixOperator_apply_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.minimumVariance_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.fundedWeights_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.fundedPortfolio_regret_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.posDef_event_measurable_of_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_portfolio_outputs_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

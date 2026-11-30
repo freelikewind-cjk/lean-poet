@@ -23,7 +23,9 @@ function Assert-Axioms {
     param([string]$Name, [int]$Expected)
     $contents = Get-Content -LiteralPath (Join-Path $evidenceRoot $Name) -Raw
     $matchesFound = [regex]::Matches($contents, 'depends on axioms:\s*\[([^\]]*)\]')
-    if ($matchesFound.Count -ne $Expected) { throw "Expected $Expected audited declarations, got $($matchesFound.Count)" }
+    $axiomFree = [regex]::Matches($contents, 'does not depend on any axioms').Count
+    $audited = $matchesFound.Count + $axiomFree
+    if ($audited -ne $Expected) { throw "Expected $Expected audited declarations, got $audited" }
     foreach ($item in $matchesFound) {
         foreach ($axiomName in ($item.Groups[1].Value -split ',')) {
             if ($axiomName.Trim() -notin @('propext', 'Classical.choice', 'Quot.sound')) {
@@ -53,6 +55,10 @@ try {
     Push-Location $projectRoot
     try {
         Invoke-Recorded 'build.txt' @('build')
+        $dynamicAuditCount = (Select-String -LiteralPath 'Audit/DynamicTheorems.lean' -Pattern '^#print axioms ').Count
+        if ($dynamicAuditCount -eq 0) { throw 'Dynamic theorem audit contains no declarations.' }
+        Invoke-Recorded 'dynamic-theorems-axioms.txt' @('env', 'lean', 'Audit/DynamicTheorems.lean')
+        Assert-Axioms 'dynamic-theorems-axioms.txt' $dynamicAuditCount
         Invoke-Recorded 'core-axioms.txt' @('env', 'lean', 'Audit/CoreProbe.lean')
         Assert-Axioms 'core-axioms.txt' 13
         Invoke-Recorded 'examples.txt' @('env', 'lean', 'Audit/Examples.lean')
@@ -162,6 +168,10 @@ try {
         Assert-Axioms 'full-precision-audit.txt' 26
         Invoke-Recorded 'ternary-source-axioms.txt' @('env', 'lean', '-DautoImplicit=false', 'Audit/TernarySource.lean')
         Assert-Axioms 'ternary-source-axioms.txt' 95
+        Invoke-Recorded 'portfolio-axioms.txt' @('env', 'lean', '-DautoImplicit=false', 'Audit/Portfolio.lean')
+        Assert-Axioms 'portfolio-axioms.txt' 31
+        Invoke-Recorded 'fixed-exposure-portfolio-axioms.txt' @('env', 'lean', '-DautoImplicit=false', 'Audit/FixedExposurePortfolio.lean')
+        Assert-Axioms 'fixed-exposure-portfolio-axioms.txt' 20
     } finally { Pop-Location }
     if ($IncludeStats) {
         Push-Location $statsRoot
@@ -209,6 +219,8 @@ try {
         full_precision_examples = 7
         ternary_source_axiom_checks = 95
         ternary_source_numeric_examples = 2
+        portfolio_axiom_checks = 31
+        fixed_exposure_portfolio_axiom_checks = 20
         full_source_instance_verified = $true
         dense_baseline_rate_divergence_verified = $true
         factor_pca_examples = 4
@@ -260,6 +272,7 @@ try {
         outer_confidence_axiom_checks = 42
         outer_confidence_example_checks = 9
         stats_included = [bool]$IncludeStats
+        dynamic_theorems_axiom_checks = $dynamicAuditCount
         stats_axiom_checks = $(if ($IncludeStats) { 4 } else { 0 })
         allowed_axioms = @('propext', 'Classical.choice', 'Quot.sound')
     } | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $evidenceRoot 'verification-summary.json') -Encoding utf8

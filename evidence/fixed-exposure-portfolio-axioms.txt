@@ -1,0 +1,36 @@
+'PoetFormal.constrainedQuadratic_relative_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.quadraticRisk_add_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.fixedExposure_relative_regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.fixedExposure_minimizers_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.residualFit_risk_with_factor_leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.longOnlyFixedExposure_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.longOnlyFixedExposure_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.FixedFactorSource.selected_fixedExposure_guarantee' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_fixedExposure_rates_from_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_fixedExposure_exact_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.FixedFactorSource.selected_POET_fixedExposure_approximate_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.equalWeights_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.equalWeights_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.selected_longOnly_minimizer_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.selected_longOnly_relative_regret' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.shiftedLoadings_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.shiftedNeutral_risk_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.shiftedNeutral_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.vanishing_shift_doubles_risk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.TernaryPortfolioInstance.shift_tends_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

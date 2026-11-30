@@ -1,0 +1,37 @@
+import PoetFormal.TernaryPortfolioInstance
+import PoetFormal.PortfolioCounterexample
+import PoetFormal.PortfolioMeasurable
+
+open PoetFormal
+
+#print axioms minimumVarianceWeights_feasible
+#print axioms minimumVariance_exact_regret
+#print axioms minimumVariance_strict_optimum
+#print axioms minimumVariance_precision_stability
+#print axioms minimumVariance_true_regret_bound
+#print axioms fundedWeights_budget
+#print axioms fundedWeights_population_regret
+#print axioms fundedWeights_strict_optimum
+#print axioms minimumVariance_rates_from_precision
+#print axioms FixedFactorSource.portfolioPopulationCovariance_norm
+#print axioms FixedFactorSource.portfolio_budget_lower_of_neutral
+#print axioms FixedFactorSource.selected_portfolio_posDef_probability
+#print axioms FixedFactorSource.selected_POET_portfolio_approximate_sparse
+#print axioms FixedFactorSource.selected_POET_portfolio_exact_sparse
+#print axioms TernaryFactorProcess.signed_coordinate_sum_fourth
+#print axioms TernaryFactorProcess.balancedSource
+#print axioms TernaryPortfolioInstance.population_budget
+#print axioms TernaryPortfolioInstance.actual_covariance
+#print axioms TernaryPortfolioInstance.covariance_off_diagonal
+#print axioms TernaryPortfolioInstance.selected_portfolio
+#print axioms PortfolioCounterexample.population_posDef
+#print axioms PortfolioCounterexample.estimated_posDef
+#print axioms PortfolioCounterexample.oracle_optimum
+#print axioms PortfolioCounterexample.plugin_optimum_and_regret
+#print axioms PortfolioCounterexample.inverse_consistent
+#print axioms matrixOperator_apply_measurable
+#print axioms minimumVariance_measurable
+#print axioms fundedWeights_measurable
+#print axioms fundedPortfolio_regret_measurable
+#print axioms posDef_event_measurable_of_hermitian
+#print axioms FixedFactorSource.selected_portfolio_outputs_measurable
