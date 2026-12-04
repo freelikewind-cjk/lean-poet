@@ -12,7 +12,9 @@
 
 **这段时间，两个论文作者明确写下的猜想有了反例。** Goldberg 等猜想校正后的组合优化偏差有有限的平均平方上界。一个满足全部假设的六天收益模型中，从七只股票起这个期望就是无穷大，完整反例已通过 Lean。Yu 等对两种动态估计器的排序猜想也在强信号模型的一个参数方向上反转，已于 12 月 1 日公开。[三分钟成果简报](RESULTS.md) · [Goldberg 原文与证明](docs/goldberg-conjecture-25.md) · [Yu 反例](research/dynamic-matrix-factor-counterexample/反例与修正.md)
 
-**日内风险和筛股是两条直接接到 POET 的研究线。** 成交可以随行情变化、报价噪声幅度未知且可剧烈变化时，两套完全相同的逐笔记录可以对应相差 $9/16$ 的日中组合方差。另在股票名单嵌套且共享同一估计矩阵块等条件下，POET 误差界足以保证筛股后平方夏普比率的相对误差趋零。[日内市场的具体条件](research/endogenous-spot-poet/README.md) · [筛股条件与证明](SCREENED-SHARPE.md) · [本次验证记录](evidence/2026-12-04-publication-checks.json)
+**日内 POET 的市场分类。** 固定一个共同市场因子及文中两种成交规则，让所有股票使用同一个有界光滑的报价偏移函数。偏移只随时间变，原估计器四项误差全部达标。若在某个时点随价格变，四项全部失守。两类穷尽这个模型族。若允许只给一只股票加入价格反馈，在给定调参下就会出现三项失败、整体相对误差仍趋零的情形。[适用条件、书面证明和 Lean 覆盖范围](research/endogenous-spot-poet/README.md#market-split)
+
+**日内风险识别和筛股。** 成交可以随行情变化、报价噪声幅度未知且可剧烈变化时，两套完全相同的逐笔记录可以对应相差 $9/16$ 的日中组合方差。另在股票名单嵌套且共享同一估计矩阵块等条件下，POET 误差界足以保证筛股后平方夏普比率的相对误差趋零。[日内市场的具体条件](research/endogenous-spot-poet/README.md) · [筛股条件与证明](SCREENED-SHARPE.md) · [本次验证记录](evidence/2026-12-04-publication-checks.json)
 
 ## 2026 年 12 月 1 日公开的研究结果
 
