@@ -309,3 +309,6 @@ import PoetFormal.DCCFixedTerminalTotalTransfer
 import PoetFormal.DCCEpoetFixedTerminalCounterexample
 import PoetFormal.DCCFullQmlSelector
 import PoetFormal.DCCFixedTerminalQmlExample
+import PoetFormal.EndogenousSpot
+import PoetFormal.GoldbergRegularity
+import PoetFormal.POETScreenedSharpe

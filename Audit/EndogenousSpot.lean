@@ -1,0 +1,291 @@
+import PoetFormal.EndogenousSpot
+
+/-! Axiom audit of the public theorems in the endogenous-time spot covariance modules. -/
+
+-- EndogenousSpotAttempts
+#print axioms PoetFormal.EndogenousSpotClock.firstSuccessful_attained
+#print axioms PoetFormal.EndogenousSpotClock.firstSuccessful_le_iff
+#print axioms PoetFormal.EndogenousSpotClock.firstSuccessful_isStoppingTime
+#print axioms PoetFormal.EndogenousSpotClock.earlier_sign_selects_stopping_time
+
+-- EndogenousSpotBrownianPanels
+#print axioms PoetFormal.EndogenousSpotBrownianPanels.exists_brownian_panels_with_spot_risk
+
+-- EndogenousSpotClock
+#print axioms PoetFormal.EndogenousSpotClock.weights_valid
+#print axioms PoetFormal.EndogenousSpotClock.block_noise_decomposition
+#print axioms PoetFormal.EndogenousSpotClock.duration_weighted_mean
+#print axioms PoetFormal.EndogenousSpotClock.equal_weighted_mean
+#print axioms PoetFormal.EndogenousSpotClock.effectivePrice_hasDerivAt
+#print axioms PoetFormal.EndogenousSpotClock.effectiveLoading_gt_one
+#print axioms PoetFormal.EndogenousSpotClock.spot_entry_increases
+#print axioms PoetFormal.EndogenousSpotClock.spot_variance_at_zero
+#print axioms PoetFormal.EndogenousSpotClock.variance_gap_of_cosh_le_two
+#print axioms PoetFormal.EndogenousSpotClock.threshold_change
+#print axioms PoetFormal.EndogenousSpotClock.weighted_covariance_perturbation
+#print axioms PoetFormal.EndogenousSpotClock.trade_block_abel
+#print axioms PoetFormal.EndogenousSpotClock.trade_block_oscillation_bound
+#print axioms PoetFormal.EndogenousSpotClock.trade_block_variation_bound
+#print axioms PoetFormal.EndogenousSpotClock.inverse_scale_noise_sum
+#print axioms PoetFormal.EndogenousSpotClock.coupled_quote_difference
+#print axioms PoetFormal.EndogenousSpotClock.exact_positive_scale_quotes
+#print axioms PoetFormal.EndogenousSpotClock.common_shift_portfolio
+#print axioms PoetFormal.EndogenousSpotClock.two_law_risk_bound
+#print axioms PoetFormal.EndogenousSpotClock.indistinguishable_covariance_risk
+#print axioms PoetFormal.EndogenousSpotClock.exact_market_panel_risk
+
+-- EndogenousSpotDay
+#print axioms PoetFormal.EndogenousSpotDay.exists_intraday_encoded_stopping_schedule
+
+-- EndogenousSpotEncoder
+#print axioms PoetFormal.EndogenousSpot.CantorPiece.compact
+#print axioms PoetFormal.EndogenousSpot.CantorPiece.nowhereDense
+#print axioms PoetFormal.EndogenousSpot.CantorPiece.exists_subset_open
+#print axioms PoetFormal.EndogenousSpot.CantorPiece.exists_pairwise_disjoint
+#print axioms PoetFormal.EndogenousSpot.exists_continuous_path_decoder
+#print axioms PoetFormal.EndogenousSpot.exists_price_window_encoder
+#print axioms PoetFormal.EndogenousSpot.EncodesPriceWindows.abs_le
+#print axioms PoetFormal.EndogenousSpot.intradayPrice_of_mem
+#print axioms PoetFormal.EndogenousSpot.continuous_intradayPrice
+#print axioms PoetFormal.EndogenousSpot.exists_intraday_window_encoder
+#print axioms PoetFormal.EndogenousSpot.isCompact_modulusPriceFamily
+#print axioms PoetFormal.EndogenousSpot.isCompact_holderPriceFamily
+#print axioms PoetFormal.EndogenousSpot.nonempty_holderPriceFamily
+#print axioms PoetFormal.EndogenousSpot.exists_intraday_holder_encoder
+
+-- EndogenousSpotGaussian
+#print axioms PoetFormal.EndogenousSpotGaussian.transformed_variance_gap
+#print axioms PoetFormal.EndogenousSpotGaussian.halfWindowMass_pos
+#print axioms PoetFormal.EndogenousSpotGaussian.halfWindowMass_eq_integral
+#print axioms PoetFormal.EndogenousSpotGaussian.brownian_half_window
+#print axioms PoetFormal.EndogenousSpotGaussian.brownian_target_separation
+#print axioms PoetFormal.EndogenousSpotGaussian.brownian_target_separation_pos
+#print axioms PoetFormal.EndogenousSpotGaussian.brownian_two_law_risk
+#print axioms PoetFormal.EndogenousSpotGaussian.identical_panels_risk
+#print axioms PoetFormal.EndogenousSpotGaussian.identical_panels_max_risk
+
+-- EndogenousSpotGrid
+#print axioms PoetFormal.EndogenousSpotClock.jitter_pos
+#print axioms PoetFormal.EndogenousSpotClock.jitter_le_quarter_gap
+#print axioms PoetFormal.EndogenousSpotClock.tradeWindow_open
+#print axioms PoetFormal.EndogenousSpotClock.tradeWindow_nonempty
+#print axioms PoetFormal.EndogenousSpotClock.nominalTime_succ
+#print axioms PoetFormal.EndogenousSpotClock.nominalTime_in_day
+#print axioms PoetFormal.EndogenousSpotClock.tradeWindow_in_day
+#print axioms PoetFormal.EndogenousSpotClock.gap_error_of_left_right_jitter
+#print axioms PoetFormal.EndogenousSpotClock.quasi_uniform_intervals
+#print axioms PoetFormal.EndogenousSpotClock.intradayWeight_bounds
+#print axioms PoetFormal.EndogenousSpotClock.positive_scale_envelopes
+#print axioms PoetFormal.EndogenousSpotClock.midpoint_covariance_gap
+
+-- EndogenousSpotHitting
+#print axioms PoetFormal.EndogenousSpotHitting.hitTimes_isCompact
+#print axioms PoetFormal.EndogenousSpotHitting.firstHit_eq_top_of_no_hit
+#print axioms PoetFormal.EndogenousSpotHitting.firstHit_attained
+#print axioms PoetFormal.EndogenousSpotHitting.measurableSet_hit_by
+#print axioms PoetFormal.EndogenousSpotHitting.firstHit_le_iff
+#print axioms PoetFormal.EndogenousSpotHitting.isStoppingTime_firstHit
+#print axioms PoetFormal.EndogenousSpotHitting.isStoppingTime_firstHit_capped
+#print axioms PoetFormal.EndogenousSpotHitting.firstHit_capped_of_no_hit
+#print axioms PoetFormal.EndogenousSpotHitting.firstHit_capped_attained
+
+-- EndogenousSpotIdentification
+#print axioms PoetFormal.EndogenousSpotIdentification.exists_indistinguishable_market_panels
+
+-- EndogenousSpotLocalVariance
+#print axioms PoetFormal.EndogenousSpotLocalVariance.scaledSquare_bound
+#print axioms PoetFormal.EndogenousSpotLocalVariance.gaussian_local_second_moment
+#print axioms PoetFormal.EndogenousSpotLocalVariance.plateauPrice_hasDerivAt
+#print axioms PoetFormal.EndogenousSpotLocalVariance.plateauPrice_lipschitz
+#print axioms PoetFormal.EndogenousSpotLocalVariance.plateau_second_moment
+#print axioms PoetFormal.EndogenousSpotLocalVariance.brownian_conditional_second_moment
+#print axioms PoetFormal.EndogenousSpotLocalVariance.brownian_plateau_local_variance
+#print axioms PoetFormal.EndogenousSpotLocalVariance.brownian_identity_conditional_second_moment
+#print axioms PoetFormal.EndogenousSpotLocalVariance.brownian_bumped_local_variance
+
+-- EndogenousSpotSampling
+#print axioms PoetFormal.EndogenousSpotSampling.knownSign_of_mem
+#print axioms PoetFormal.EndogenousSpotSampling.knownSign_of_notMem
+#print axioms PoetFormal.EndogenousSpotSampling.exists_encoded_stopping_schedule
+
+-- EndogenousSpotTight
+#print axioms PoetFormal.EndogenousSpot.exists_compact_cover_ae_within
+#print axioms PoetFormal.EndogenousSpot.exists_intraday_compact_cover_ae
+#print axioms PoetFormal.EndogenousSpot.exists_intraday_compact_cover_ae_of_measurable_eval
+
+-- EndogenousSpotCalendar
+#print axioms PoetFormal.EndogenousSpotCalendar.fixed_calendar_subgaussian
+#print axioms PoetFormal.EndogenousSpotCalendar.abs_tail
+#print axioms PoetFormal.EndogenousSpotCalendar.selected_calendar_noise_tail
+#print axioms PoetFormal.EndogenousSpotCalendar.simultaneous_llz_noise_tail
+#print axioms PoetFormal.EndogenousSpotCalendar.reference_calendar_tail
+#print axioms PoetFormal.EndogenousSpotCalendar.dependent_calendar_tail
+
+-- EndogenousSpotCovarianceCriterion
+#print axioms PoetFormal.EndogenousSpotCovarianceCriterion.return_error_from_levels
+#print axioms PoetFormal.EndogenousSpotCovarianceCriterion.gram_difference
+#print axioms PoetFormal.EndogenousSpotCovarianceCriterion.gram_entry_transfer
+#print axioms PoetFormal.EndogenousSpotCovarianceCriterion.primitiveBias_eq_finite_sum
+#print axioms PoetFormal.EndogenousSpotCovarianceCriterion.proxy_decomposition
+#print axioms PoetFormal.EndogenousSpotCovarianceCriterion.output_displacement
+#print axioms PoetFormal.EndogenousSpotCovarianceCriterion.bias_sandwich
+#print axioms PoetFormal.EndogenousSpotCovarianceCriterion.covariance_criterion
+
+-- EndogenousSpotCuspKernel
+#print axioms PoetFormal.EndogenousSpotCuspKernel.triangle_power_integral
+#print axioms PoetFormal.EndogenousSpotCuspKernel.triangularBias_eq
+#print axioms PoetFormal.EndogenousSpotCuspKernel.triangle_power_integral_one_third
+#print axioms PoetFormal.EndogenousSpotCuspKernel.normalized_triangularBias_tendsto_atTop
+#print axioms PoetFormal.EndogenousSpotCuspKernel.calendarBias_eq_triangularBias
+#print axioms PoetFormal.EndogenousSpotCuspKernel.normalized_calendarBias_tendsto_atTop
+#print axioms PoetFormal.EndogenousSpotCuspKernel.calendarBias_one_third_eq
+#print axioms PoetFormal.EndogenousSpotCuspKernel.calendarBias_div_logPower_tendsto
+
+-- EndogenousSpotEmpiricalTail
+#print axioms PoetFormal.EndogenousSpotEmpiricalTail.exp_sub_sq_le_one_add
+#print axioms PoetFormal.EndogenousSpotEmpiricalTail.condExp_empirical_step
+#print axioms PoetFormal.EndogenousSpotEmpiricalTail.wealth_supermartingale
+#print axioms PoetFormal.EndogenousSpotEmpiricalTail.integral_wealth_le_one
+#print axioms PoetFormal.EndogenousSpotEmpiricalTail.upper_tail
+#print axioms PoetFormal.EndogenousSpotEmpiricalTail.two_sided_tail
+#print axioms PoetFormal.EndogenousSpotEmpiricalTail.empirical_bernstein
+
+-- EndogenousSpotEndpointAudit
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.triangle_left
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.triangle_right
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.retained_mass
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.sampled_full_mass
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.sampled_last_mass
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.floor_grid
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.last_return_weight
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.concrete_weight
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.inactive_last_return
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.inactive_first_return
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.lipschitz_last_weight
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.smallerGramRoot_characteristic
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.smallerGramRoot_lower
+#print axioms PoetFormal.EndogenousSpotEndpointAudit.diagonal_diverges
+
+-- EndogenousSpotEndpointPath
+#print axioms PoetFormal.EndogenousSpotEndpointPath.width_in_nodes
+#print axioms PoetFormal.EndogenousSpotEndpointPath.centres_on_grid
+#print axioms PoetFormal.EndogenousSpotEndpointPath.published_floor
+#print axioms PoetFormal.EndogenousSpotEndpointPath.lastPrice_limit
+#print axioms PoetFormal.EndogenousSpotEndpointPath.prevPrice_limit
+#print axioms PoetFormal.EndogenousSpotEndpointPath.weight_scale
+#print axioms PoetFormal.EndogenousSpotEndpointPath.observedPrice_eq_weighted_right_endpoints
+#print axioms PoetFormal.EndogenousSpotEndpointPath.reindex_price
+#print axioms PoetFormal.EndogenousSpotEndpointPath.observed_last_eq
+#print axioms PoetFormal.EndogenousSpotEndpointPath.observed_prev_eq
+#print axioms PoetFormal.EndogenousSpotEndpointPath.observed_limits
+#print axioms PoetFormal.EndogenousSpotEndpointPath.last_return_le_raw
+#print axioms PoetFormal.EndogenousSpotEndpointPath.rawDiagonal_diverges
+#print axioms PoetFormal.EndogenousSpotEndpointPath.bounded_shrinkage_diverges
+#print axioms PoetFormal.EndogenousSpotEndpointPath.observed_limits_within
+#print axioms PoetFormal.EndogenousSpotEndpointPath.bounded_shrinkage_diverges_within
+#print axioms PoetFormal.EndogenousSpotEndpointPath.poet_diagonal_diverges
+#print axioms PoetFormal.EndogenousSpotEndpointPath.brownian_diagonal_diverges_ae
+#print axioms PoetFormal.EndogenousSpotEndpointPath.brownian_poet_diverges_ae
+
+-- EndogenousSpotPredictableVariance
+#print axioms PoetFormal.EndogenousSpotPredictableVariance.chordSlope_nonneg
+#print axioms PoetFormal.EndogenousSpotPredictableVariance.chordSlope_le_one
+#print axioms PoetFormal.EndogenousSpotPredictableVariance.exp_neg_le_chord
+#print axioms PoetFormal.EndogenousSpotPredictableVariance.condExp_exp_neg_le
+#print axioms PoetFormal.EndogenousSpotPredictableVariance.wealth_supermartingale
+#print axioms PoetFormal.EndogenousSpotPredictableVariance.integral_exp_predictable_sub_realized_le_one
+#print axioms PoetFormal.EndogenousSpotPredictableVariance.small_realized_large_predictable
+#print axioms PoetFormal.EndogenousSpotPredictableVariance.small_realized_large_predictable_squares
+
+-- EndogenousSpotRelativeRate
+#print axioms PoetFormal.EndogenousSpotRelativeRate.relative_rate_lower
+#print axioms PoetFormal.EndogenousSpotRelativeRate.relative_rate_diverges
+
+-- EndogenousSpotMarketSplit
+#print axioms PoetFormal.EndogenousSpotMarketSplit.signExperiment_one
+#print axioms PoetFormal.EndogenousSpotMarketSplit.signExperiment_nonneg
+#print axioms PoetFormal.EndogenousSpotMarketSplit.signExperiment_mean_v
+#print axioms PoetFormal.EndogenousSpotMarketSplit.duration_pair_valid
+#print axioms PoetFormal.EndogenousSpotMarketSplit.quote_pair_law
+#print axioms PoetFormal.EndogenousSpotMarketSplit.duration_pair_law
+#print axioms PoetFormal.EndogenousSpotMarketSplit.mean_block_quote_error
+#print axioms PoetFormal.EndogenousSpotMarketSplit.equal_marginals_different_bias
+#print axioms PoetFormal.EndogenousSpotMarketSplit.varianceMultiplier_eq_price_derivative_sq
+#print axioms PoetFormal.EndogenousSpotMarketSplit.variance_one_iff_translation_or_reflection
+#print axioms PoetFormal.EndogenousSpotMarketSplit.bounded_variance_one_iff_constant
+#print axioms PoetFormal.EndogenousSpotMarketSplit.nonconstant_gap_on_interval
+#print axioms PoetFormal.EndogenousSpotMarketSplit.nonconstant_gap_positive_measure
+#print axioms PoetFormal.EndogenousSpotMarketSplit.responses_admissible
+#print axioms PoetFormal.EndogenousSpotMarketSplit.common_bias_at_zero
+#print axioms PoetFormal.EndogenousSpotMarketSplit.variance_A
+#print axioms PoetFormal.EndogenousSpotMarketSplit.variance_B
+#print axioms PoetFormal.EndogenousSpotMarketSplit.variance_B_gt_A
+
+-- EndogenousSpotBreadth
+#print axioms PoetFormal.EndogenousSpotBreadth.sum_centered_eq_zero
+#print axioms PoetFormal.EndogenousSpotBreadth.squares_about
+#print axioms PoetFormal.EndogenousSpotBreadth.total_squares_decomposition
+#print axioms PoetFormal.EndogenousSpotBreadth.within_squares_le_total
+#print axioms PoetFormal.EndogenousSpotBreadth.total_squares_supported
+#print axioms PoetFormal.EndogenousSpotBreadth.centered_is_orthogonal_projection
+#print axioms PoetFormal.EndogenousSpotBreadth.centered_norm_sq
+#print axioms PoetFormal.EndogenousSpotBreadth.centered_norm_le
+#print axioms PoetFormal.EndogenousSpotBreadth.centered_perturbation_lower
+#print axioms PoetFormal.EndogenousSpotBreadth.baseline_inverse
+#print axioms PoetFormal.EndogenousSpotBreadth.inverse_factor_trace
+#print axioms PoetFormal.EndogenousSpotBreadth.affected_breadth_trace_lower
+#print axioms PoetFormal.EndogenousSpotBreadth.affected_breadth_relative_lower_of_psd
+#print axioms PoetFormal.EndogenousSpotBreadth.affected_breadth_relative_lower
+
+-- Rotation of the common loading under the spot kernel
+#print axioms PoetFormal.EndogenousSpotKernelRotation.integral_quadratic
+#print axioms PoetFormal.EndogenousSpotKernelRotation.kernel_variance
+#print axioms PoetFormal.EndogenousSpotKernelRotation.kernel_variance_nonneg
+#print axioms PoetFormal.EndogenousSpotKernelRotation.kernel_covariance_entry
+#print axioms PoetFormal.EndogenousSpotKernelRotation.balanced_shift_mean
+#print axioms PoetFormal.EndogenousSpotKernelRotation.balanced_shift_energy
+#print axioms PoetFormal.EndogenousSpotKernelRotation.balanced_relative_lower
+#print axioms PoetFormal.EndogenousSpotKernelRotation.positive_diagonal_error
+
+-- Uniform sampling and the causal quote-duration lower bound
+#print axioms PoetFormal.EndogenousSpotUniformSampling.quote_level_envelope
+#print axioms PoetFormal.EndogenousSpotUniformSampling.covariance_amplitude_envelope
+#print axioms PoetFormal.EndogenousSpotUniformSampling.clock_displacement_bound
+#print axioms PoetFormal.EndogenousSpotUniformSampling.clock_block_mean
+#print axioms PoetFormal.EndogenousSpotUniformSampling.signed_return_covariance
+#print axioms PoetFormal.EndogenousSpotUniformSampling.one_asset_decomposition
+#print axioms PoetFormal.EndogenousSpotUniformSampling.idiosyncratic_bias_bounds
+#print axioms PoetFormal.EndogenousSpotUniformSampling.idiosyncratic_bias_rate_iff
+
+-- Heterogeneous quote amplitudes and the original discontinuous threshold
+#print axioms PoetFormal.EndogenousSpotHeterogeneousTransfer.shrink_small_reference
+#print axioms PoetFormal.EndogenousSpotHeterogeneousTransfer.sparse_frobenius_sq_transfer
+#print axioms PoetFormal.EndogenousSpotHeterogeneousTransfer.portfolio_displacement
+#print axioms PoetFormal.EndogenousSpotHeterogeneousTransfer.shrink_preserves_nominal_sign
+#print axioms PoetFormal.EndogenousSpotHeterogeneousTransfer.large_amplitude_mass
+
+-- Strict threshold certificates and signed edge bounds
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.strict_threshold_iff_certificate
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.no_certificate_of_abs_le
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.no_certificate_at_equality
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.certified_weight_error
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.hard_error_with_critical_band
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.lipschitz_shrink_error
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.opNorm_sub_le_card_mul
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.sum_sq_error_le_card_mul
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.certified_weight_opNorm
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.first_order_lipschitz_frobenius_sq
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.hard_critical_frobenius_sq
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.opNorm_le_of_abs_entrywise
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.hard_critical_opNorm
+#print axioms PoetFormal.EndogenousSpotHedgeCertificate.signed_path_product_error
+
+-- Portfolio hedges from raw Gram minors and independent-basket disagreement
+#print axioms PoetFormal.EndogenousSpotBasketTrace.power_reference_minor_sum
+#print axioms PoetFormal.EndogenousSpotBasketTrace.raw_reference_minor_sum
+#print axioms PoetFormal.EndogenousSpotBasketTrace.power_weighted_hedge_sum
+#print axioms PoetFormal.EndogenousSpotBasketTrace.power_weighted_hedge_of_gram
+#print axioms PoetFormal.EndogenousSpotBasketTrace.marginal_rounding_error
+#print axioms PoetFormal.EndogenousSpotBasketTrace.marginal_rounding_rank_certificate
+#print axioms PoetFormal.EndogenousSpotBasketTrace.payoff_disagreement_certificate_sq
+#print axioms PoetFormal.EndogenousSpotBasketTrace.independent_basket_disagreement

@@ -1,0 +1,464 @@
+'PoetFormal.EndogenousSpotClock.firstSuccessful_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.firstSuccessful_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.firstSuccessful_isStoppingTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotClock.earlier_sign_selects_stopping_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBrownianPanels.exists_brownian_panels_with_spot_risk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotClock.weights_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.block_noise_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.duration_weighted_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.equal_weighted_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.effectivePrice_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.effectiveLoading_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.spot_entry_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.spot_variance_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.variance_gap_of_cosh_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.threshold_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.weighted_covariance_perturbation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotClock.trade_block_abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.trade_block_oscillation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotClock.trade_block_variation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.inverse_scale_noise_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.coupled_quote_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.exact_positive_scale_quotes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.common_shift_portfolio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.two_law_risk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.indistinguishable_covariance_risk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotClock.exact_market_panel_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotDay.exists_intraday_encoded_stopping_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpot.CantorPiece.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.CantorPiece.nowhereDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.CantorPiece.exists_subset_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.CantorPiece.exists_pairwise_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpot.exists_continuous_path_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.exists_price_window_encoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.EncodesPriceWindows.abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.intradayPrice_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.continuous_intradayPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.exists_intraday_window_encoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.isCompact_modulusPriceFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.isCompact_holderPriceFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.nonempty_holderPriceFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.exists_intraday_holder_encoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.transformed_variance_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.halfWindowMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.halfWindowMass_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.brownian_half_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.brownian_target_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.brownian_target_separation_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.brownian_two_law_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.identical_panels_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotGaussian.identical_panels_max_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.jitter_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.jitter_le_quarter_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.tradeWindow_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.tradeWindow_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.nominalTime_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.nominalTime_in_day' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.tradeWindow_in_day' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.gap_error_of_left_right_jitter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotClock.quasi_uniform_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.intradayWeight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.positive_scale_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotClock.midpoint_covariance_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotHitting.hitTimes_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotHitting.firstHit_eq_top_of_no_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotHitting.firstHit_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotHitting.measurableSet_hit_by' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotHitting.firstHit_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotHitting.isStoppingTime_firstHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotHitting.isStoppingTime_firstHit_capped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHitting.firstHit_capped_of_no_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotHitting.firstHit_capped_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotIdentification.exists_indistinguishable_market_panels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.scaledSquare_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.gaussian_local_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.plateauPrice_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.plateauPrice_lipschitz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.plateau_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.brownian_conditional_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.brownian_plateau_local_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.brownian_identity_conditional_second_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotLocalVariance.brownian_bumped_local_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotSampling.knownSign_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotSampling.knownSign_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotSampling.exists_encoded_stopping_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpot.exists_compact_cover_ae_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.exists_intraday_compact_cover_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpot.exists_intraday_compact_cover_ae_of_measurable_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCalendar.fixed_calendar_subgaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCalendar.abs_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotCalendar.selected_calendar_noise_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCalendar.simultaneous_llz_noise_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCalendar.reference_calendar_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotCalendar.dependent_calendar_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotCovarianceCriterion.return_error_from_levels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCovarianceCriterion.gram_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCovarianceCriterion.gram_entry_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCovarianceCriterion.primitiveBias_eq_finite_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCovarianceCriterion.proxy_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCovarianceCriterion.output_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCovarianceCriterion.bias_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotCovarianceCriterion.covariance_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCuspKernel.triangle_power_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotCuspKernel.triangularBias_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotCuspKernel.triangle_power_integral_one_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCuspKernel.normalized_triangularBias_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCuspKernel.calendarBias_eq_triangularBias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCuspKernel.normalized_calendarBias_tendsto_atTop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCuspKernel.calendarBias_one_third_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotCuspKernel.calendarBias_div_logPower_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEmpiricalTail.exp_sub_sq_le_one_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEmpiricalTail.condExp_empirical_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEmpiricalTail.wealth_supermartingale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEmpiricalTail.integral_wealth_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEmpiricalTail.upper_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEmpiricalTail.two_sided_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEmpiricalTail.empirical_bernstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.triangle_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.triangle_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.retained_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.sampled_full_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.sampled_last_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.floor_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.last_return_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.concrete_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.inactive_last_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.inactive_first_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.lipschitz_last_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.smallerGramRoot_characteristic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.smallerGramRoot_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointAudit.diagonal_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.width_in_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.centres_on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.published_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.lastPrice_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.prevPrice_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.weight_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.observedPrice_eq_weighted_right_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.reindex_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.observed_last_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.observed_prev_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.observed_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.last_return_le_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.rawDiagonal_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.bounded_shrinkage_diverges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.observed_limits_within' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.bounded_shrinkage_diverges_within' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.poet_diagonal_diverges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.brownian_diagonal_diverges_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotEndpointPath.brownian_poet_diverges_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotPredictableVariance.chordSlope_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotPredictableVariance.chordSlope_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotPredictableVariance.exp_neg_le_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotPredictableVariance.condExp_exp_neg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotPredictableVariance.wealth_supermartingale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotPredictableVariance.integral_exp_predictable_sub_realized_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotPredictableVariance.small_realized_large_predictable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotPredictableVariance.small_realized_large_predictable_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotRelativeRate.relative_rate_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotRelativeRate.relative_rate_diverges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.signExperiment_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.signExperiment_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.signExperiment_mean_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.duration_pair_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.quote_pair_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.duration_pair_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.mean_block_quote_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.equal_marginals_different_bias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.varianceMultiplier_eq_price_derivative_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.variance_one_iff_translation_or_reflection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.bounded_variance_one_iff_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.nonconstant_gap_on_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.nonconstant_gap_positive_measure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.responses_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.common_bias_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.variance_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.variance_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotMarketSplit.variance_B_gt_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.sum_centered_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.squares_about' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.total_squares_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.within_squares_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.total_squares_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.centered_is_orthogonal_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.centered_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.centered_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.centered_perturbation_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.baseline_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.inverse_factor_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.affected_breadth_trace_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.affected_breadth_relative_lower_of_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBreadth.affected_breadth_relative_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotKernelRotation.integral_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotKernelRotation.kernel_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotKernelRotation.kernel_variance_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotKernelRotation.kernel_covariance_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotKernelRotation.balanced_shift_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotKernelRotation.balanced_shift_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotKernelRotation.balanced_relative_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotKernelRotation.positive_diagonal_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotUniformSampling.quote_level_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotUniformSampling.covariance_amplitude_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotUniformSampling.clock_displacement_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotUniformSampling.clock_block_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.EndogenousSpotUniformSampling.signed_return_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotUniformSampling.one_asset_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotUniformSampling.idiosyncratic_bias_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotUniformSampling.idiosyncratic_bias_rate_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHeterogeneousTransfer.shrink_small_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHeterogeneousTransfer.sparse_frobenius_sq_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHeterogeneousTransfer.portfolio_displacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHeterogeneousTransfer.shrink_preserves_nominal_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHeterogeneousTransfer.large_amplitude_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.strict_threshold_iff_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.no_certificate_of_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.no_certificate_at_equality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.certified_weight_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.hard_error_with_critical_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.lipschitz_shrink_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.opNorm_sub_le_card_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.sum_sq_error_le_card_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.certified_weight_opNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.first_order_lipschitz_frobenius_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.hard_critical_frobenius_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.opNorm_le_of_abs_entrywise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.hard_critical_opNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotHedgeCertificate.signed_path_product_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBasketTrace.power_reference_minor_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBasketTrace.raw_reference_minor_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBasketTrace.power_weighted_hedge_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBasketTrace.power_weighted_hedge_of_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBasketTrace.marginal_rounding_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBasketTrace.marginal_rounding_rank_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBasketTrace.payoff_disagreement_certificate_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.EndogenousSpotBasketTrace.independent_basket_disagreement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

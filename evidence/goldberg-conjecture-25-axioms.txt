@@ -1,0 +1,65 @@
+def PoetFormal.Goldberg.WhiteSpectralLaw : ℕ → Prop :=
+fun k =>
+  let p := k + 2;
+  have hp := ⋯;
+  have b := trueDirection p;
+  have m := inner ℝ b (PoetFormal.normalizedBudget p);
+  ∃ ν,
+    ∃ (_ : MeasureTheory.IsProbabilityMeasure ν),
+      ∃ q,
+        q ≠ 0 ∧
+          q ^ 2 = 1 - m ^ 2 ∧
+            (∀ᵐ (s : ℝ) ∂ν, s ∈ Set.Ioo 0 1) ∧
+              ProbabilityTheory.HasLaw (panelStats hp b)
+                (MeasureTheory.Measure.map (sphereStats m q) (ν.prod (sphereLaw k))) (white (Fin p × Fin 6))
+PoetFormal.Goldberg.whiteSpectralLaw_seven : WhiteSpectralLaw 5
+PoetFormal.Goldberg.gaussianSecondMoment_seven : gaussianSecondMoment 7 ⋯ = ⊤
+def PoetFormal.Goldberg.GaussianCounterexample : Prop :=
+∀ (p : ℕ) (hp : 6 < p), gaussianSecondMoment p ⋯ = ⊤
+PoetFormal.Goldberg.gaussianCounterexample : GaussianCounterexample
+PoetFormal.Goldberg.manuscript25_supremum_infinite : ⨆ p, scaledMeanSquare ↑p ⋯ = ⊤
+'PoetFormal.Goldberg.seeds_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.seeds_standard_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.seed_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.seed_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.distinct_seed_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.market_coordinate_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.exposure_mean_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.exposure_dispersion_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.uniform_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.six_day_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.six_day_inverse_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.witness_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.leading_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.leading_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.leading_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.leading_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.sampleBias_eq23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.raw_loss_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.gaussianSphereBias_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.white_to_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.gaussianSecondMoment_of_white_panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.gaussianSecondMoment_of_whiteSpectralLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.Goldberg.divergent_for_every_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.gaussianCounterexample_of_whiteSpectralLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.Goldberg.refutes_paper_bound_of_whiteSpectralLaw_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PoetFormal.Goldberg.polynomial_ae_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.white_top_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.rotate_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.leading_rotate_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.sphere_probability_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.joint_sphere_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.signed_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.whiteSpectralLaw_of_six_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.whiteSpectralLaw_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.gaussianSecondMoment_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.gaussianCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.paper_bound_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.manuscript25_supremum_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PoetFormal.Goldberg.paper_denominators_regular' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+import PoetFormal.EndogenousSpotIdentification
+import PoetFormal.EndogenousSpotBrownianPanels
+import PoetFormal.EndogenousSpotCalendar
+import PoetFormal.EndogenousSpotCovarianceCriterion
+import PoetFormal.EndogenousSpotCuspKernel
+import PoetFormal.EndogenousSpotEmpiricalTail
+import PoetFormal.EndogenousSpotEndpointAudit
+import PoetFormal.EndogenousSpotEndpointPath
+import PoetFormal.EndogenousSpotPredictableVariance
+import PoetFormal.EndogenousSpotRelativeRate
+import PoetFormal.EndogenousSpotMarketSplit
+import PoetFormal.EndogenousSpotBreadth
+import PoetFormal.EndogenousSpotKernelRotation
+import PoetFormal.EndogenousSpotUniformSampling
+import PoetFormal.EndogenousSpotHeterogeneousTransfer
+import PoetFormal.EndogenousSpotHedgeCertificate
+import PoetFormal.EndogenousSpotBasketTrace
+
+/-! Endogenous observation times for high-dimensional spot covariance.
+Mathematical statements and the literature comparison accompany this library
+in `research/endogenous-spot-poet`. -/

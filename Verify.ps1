@@ -55,6 +55,12 @@ try {
     Push-Location $projectRoot
     try {
         Invoke-Recorded 'build.txt' @('build')
+        Invoke-Recorded 'goldberg-conjecture-25-axioms.txt' @('env', 'lean', '-DautoImplicit=false', 'Audit/GoldbergDispersion.lean')
+        Assert-Axioms 'goldberg-conjecture-25-axioms.txt' 39
+        Invoke-Recorded 'endogenous-spot-axioms.txt' @('env', 'lean', '-DautoImplicit=false', 'Audit/EndogenousSpot.lean')
+        Assert-Axioms 'endogenous-spot-axioms.txt' 234
+        Invoke-Recorded 'screened-sharpe-axioms.txt' @('env', 'lean', '-DautoImplicit=false', 'Audit/ScreenedSharpe.lean')
+        Assert-Axioms 'screened-sharpe-axioms.txt' 5
         $dynamicAuditCount = (Select-String -LiteralPath 'Audit/DynamicTheorems.lean' -Pattern '^#print axioms ').Count
         if ($dynamicAuditCount -eq 0) { throw 'Dynamic theorem audit contains no declarations.' }
         Invoke-Recorded 'dynamic-theorems-axioms.txt' @('env', 'lean', 'Audit/DynamicTheorems.lean')
@@ -273,6 +279,9 @@ try {
         outer_confidence_example_checks = 9
         stats_included = [bool]$IncludeStats
         dynamic_theorems_axiom_checks = $dynamicAuditCount
+        goldberg_dispersion_axiom_checks = 39
+        endogenous_spot_axiom_checks = 234
+        screened_sharpe_axiom_checks = 5
         stats_axiom_checks = $(if ($IncludeStats) { 4 } else { 0 })
         allowed_axioms = @('propext', 'Classical.choice', 'Quot.sound')
     } | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $evidenceRoot 'verification-summary.json') -Encoding utf8

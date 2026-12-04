@@ -1,0 +1,7 @@
+import PoetFormal.POETScreenedSharpe
+
+#print axioms PoetFormal.ScreenedSharpe.total_spectral_error
+#print axioms PoetFormal.ScreenedSharpe.fringe_of_blocks
+#print axioms PoetFormal.ScreenedSharpe.budget_lower_of_coercive
+#print axioms PoetFormal.ScreenedSharpe.screened_sharpe_spectral
+#print axioms PoetFormal.FixedFactorSource.selected_POET_screened_sharpe_approximate_sparse

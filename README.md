@@ -8,6 +8,12 @@
 
 **形式化成果与实例。** 当资产数和观测期数一起增长时，项目构造的稠密随机模型超出了旧直接稀疏定理的一致性适用范围，而实际 POET 的逆估计误差在同一模型中依概率趋零。定理保留论文的时间依赖、维数增长条件和实际因子数选择。公开查新与验收材料记录了已有工作的范围和项目的机器复验证据。[范围分离证明](PoetFormal/DenseBaselineSeparation.lean) · [完整实例](PoetFormal/TernaryPOETInstance.lean) · [查新记录](POET-NOVELTY-AUDIT.md) · [核心证明验收](POET-FINAL-REVIEW.md)
 
+## 2026 年 12 月 4 日成果简报
+
+**这段时间，两个论文作者明确写下的猜想有了反例。** Goldberg 等猜想校正后的组合优化偏差有有限的平均平方上界。一个满足全部假设的六天收益模型中，从七只股票起这个期望就是无穷大，完整反例已通过 Lean。Yu 等对两种动态估计器的排序猜想也在强信号模型的一个参数方向上反转，已于 12 月 1 日公开。[三分钟成果简报](RESULTS.md) · [Goldberg 原文与证明](docs/goldberg-conjecture-25.md) · [Yu 反例](research/dynamic-matrix-factor-counterexample/反例与修正.md)
+
+**日内风险和筛股是两条直接接到 POET 的研究线。** 成交可以随行情变化、报价噪声幅度未知且可剧烈变化时，两套完全相同的逐笔记录可以对应相差 $9/16$ 的日中组合方差。另在股票名单嵌套且共享同一估计矩阵块等条件下，POET 误差界足以保证筛股后平方夏普比率的相对误差趋零。[日内市场的具体条件](research/endogenous-spot-poet/README.md) · [筛股条件与证明](SCREENED-SHARPE.md) · [本次验证记录](evidence/2026-12-04-publication-checks.json)
+
 ## 2026 年 12 月 1 日公开的研究结果
 
 - **静态最小方差组合直接使用 POET 的误差界。** 设 $p$ 是资产数，$r$ 是 POET 逆协方差估计的误差率。在原定理条件和预算分母有统一正下界时，估计权重的误差为 $O_P(r/\sqrt p)$，同一组权重在真实协方差下的绝对超额方差为 $O_P(r^2)$。固定真实因子敞口还可控制相对风险。[预算约束证明](PORTFOLIO-RESULTS.md) · [固定敞口证明](FIXED-EXPOSURE-RESULTS.md)
@@ -19,7 +25,7 @@
 
 ## 基线与历史记录
 
-以下保留 Bickel–Levina 基线与分阶段进度。当前状态见上面的主定理与验收文件。
+以下记录写于 2026 年 11 月。各段中的待办指当日状态。项目目前已完成的部分见[成果简报](RESULTS.md)和[主定理验收](POET-FINAL-REVIEW.md)。
 
 目标成果是 Bickel–Levina 的**高维近似稀疏协方差估计定理**：从真实高斯样本出发，证明去均值、阈值化后的矩阵误差概率阶，并在额外的收敛条件下证明逆矩阵收敛。来源为 *Covariance regularization by thresholding*，2007 年 10 月投稿、2008 年 2 月修订，发表于 **Annals of Statistics，2008 年 12 月**。[原文 Theorem 1](https://arxiv.org/pdf/0901.3079)
 

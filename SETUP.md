@@ -56,6 +56,9 @@ lake env lean -DautoImplicit=false Audit/TernarySource.lean
 lake env lean -DautoImplicit=false Audit/Portfolio.lean
 lake env lean -DautoImplicit=false Audit/FixedExposurePortfolio.lean
 lake env lean -DautoImplicit=false Audit/DynamicTheorems.lean
+lake env lean -DautoImplicit=false Audit/GoldbergDispersion.lean
+lake env lean -DautoImplicit=false Audit/EndogenousSpot.lean
+lake env lean -DautoImplicit=false Audit/ScreenedSharpe.lean
 ```
 
 以上是源码获取、构建及关键审计命令。完整 `Verify.ps1 -IncludeStats` 仍按上文要求使用 `work/tools/lean-4.35.0-windows/bin` 的 Windows 便携工具链。记录中的历史哈希和计数对应此前实际验收，不表示这份公开快照已在新的机器上重建。
